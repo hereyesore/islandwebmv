@@ -52,6 +52,16 @@ section{padding:clamp(40px,6vw,80px) 0}
 .lang-sec .note{color:#33443f}
 .contact{background:var(--g);color:#fff}
 .contact p{color:var(--lime)}
+.contact a{color:#fff}.contact .sub a{color:var(--lime)}
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+.big.mail{font-size:clamp(18px,2.6vw,24px);margin-top:18px;overflow-wrap:anywhere}
+.cform{background:#fff;color:#0c1714;border-radius:14px;padding:22px;display:grid;gap:8px}
+.cform label{font-weight:600;font-size:14px;margin-top:4px}
+.cform input,.cform select,.cform textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid #c9d6d0;border-radius:8px;width:100%;background:#fff;color:#0c1714}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:3px solid var(--co);outline-offset:1px}
+.cform button{font:700 16px Inter,sans-serif;min-height:48px;margin-top:8px;border:0;border-radius:999px;background:var(--co);color:#fff;cursor:pointer}
+.cform .fine{font-size:13px;color:#4a5a55;margin:4px 0 0}
 .big{font:900 clamp(24px,4vw,36px) "Inter Display",Inter,sans-serif;color:#fff}
 footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
 </style></head><body>
@@ -97,10 +107,29 @@ footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
 <p class="note" style="margin-top:18px" data-en="I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid. Everything you share stays private." data-pt="Não dou orientação jurídica ou de imigração e não preencho formulários de imigração. Nesses casos, indico um advogado ou assistência jurídica. Tudo o que você compartilhar fica em sigilo."></p>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap">
-<h2 data-en="Text or WhatsApp me" data-pt="Me chame por mensagem ou WhatsApp"></h2>
-<div class="big"><a href="https://wa.me/15082122496" style="color:#fff">Fernando · 508-212-2496</a></div><p style="margin-top:8px"><a href="sms:+15082122496" style="color:#e6f5c8" data-en="Text me" data-pt="Mandar mensagem"></a></p>
-<p style="margin-top:12px" data-en="Send your business name and I'll reply with a free check of your Google listing within a day." data-pt="Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google."></p>
+<section class="contact" id="contact"><div class="wrap cgrid">
+<div>
+<h2 data-en="Get in touch" data-pt="Fale comigo"></h2>
+<p data-en="Send your business name and I'll reply with a free check of your Google listing within a day." data-pt="Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google."></p>
+<div class="big"><a href="https://wa.me/15082122496">508-212-2496</a></div>
+<p class="sub"><a href="https://wa.me/15082122496">WhatsApp</a> · <a href="sms:+15082122496" data-en="Text me" data-pt="Mandar mensagem"></a></p>
+<div class="big mail"><a href="mailto:hello@islandwebmv.com">hello@islandwebmv.com</a></div>
+</div>
+<form class="cform" action="https://formsubmit.co/hello@islandwebmv.com" method="POST">
+<input type="hidden" name="_subject" value="New request from islandwebmv.com">
+<input type="hidden" name="_next" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label for="f-name" data-en="Your name" data-pt="Seu nome"></label><input id="f-name" name="name" required autocomplete="name">
+<label for="f-biz" data-en="Business name (if you have one)" data-pt="Nome do negócio (se tiver)"></label><input id="f-biz" name="business" autocomplete="organization">
+<label for="f-phone" data-en="Phone or WhatsApp" data-pt="Telefone ou WhatsApp"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+<label for="f-email" data-en="Email" data-pt="E-mail"></label><input id="f-email" name="email" type="email" autocomplete="email">
+<label for="f-need" data-en="What do you need?" data-pt="Do que você precisa?"></label>
+<select id="f-need" name="service"><option data-en="Free Google listing check" data-pt="Análise grátis do perfil no Google"></option><option data-en="Website" data-pt="Site"></option><option data-en="Missed-call text back and booking" data-pt="Resposta automática e agendamento"></option><option data-en="Social media posts" data-pt="Posts para redes sociais"></option><option data-en="Help with English paperwork" data-pt="Ajuda com papelada em inglês"></option><option data-en="Something else" data-pt="Outra coisa"></option></select>
+<label for="f-msg" data-en="Message" data-pt="Mensagem"></label><textarea id="f-msg" name="message" rows="4"></textarea>
+<button type="submit" data-en="Send" data-pt="Enviar"></button>
+<p class="fine" data-en="I reply within a day. Your details are only used to answer you." data-pt="Respondo em até um dia. Seus dados só são usados para te responder."></p>
+</form>
 </div></section>
 <footer><div class="wrap">Island Web Co · Fernando · islandwebmv.com · Martha's Vineyard, MA · English · Português · Español</div></footer>
 
