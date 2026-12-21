@@ -1,152 +1,400 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Island Web Co · Martha's Vineyard</title>
-<meta name="description" content="Island Web Co helps Martha's Vineyard businesses get found and booked: Google listing fixes, simple bilingual websites, missed-call text back and booking. Also help with English paperwork in Portuguese and Spanish. Text or WhatsApp 508-212-2496.">
+<title>Island Web Co · Websites & Google listings on Martha's Vineyard</title>
+<meta name="description" content="Island Web Co builds bilingual websites, fixes Google listings and sets up booking and auto-replies for Martha's Vineyard businesses. English, Português, Español. Text or WhatsApp 508-212-2496.">
 <meta property="og:title" content="Island Web Co · Martha's Vineyard">
-<meta property="og:description" content="Google listings, simple websites and booking tools for Martha's Vineyard businesses. English, Português, Español.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<meta property="og:description" content="Websites and Google listings that bring island customers to your door. English · Português · Español.">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300463c'/%3E%3Cpath d='M12 40c6-5 12-5 18 0s12 5 18 0' stroke='%23e6f5c8' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='40' cy='22' r='7' fill='%23ff6f59'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#06120f);--ink:light-dark(#0c1714,#e8f2ee);--mut:light-dark(#4a5a55,#9fb4ac);--g:#00463c;--lime:#e6f5c8;--co:#ff6f59;--ln:light-dark(#d5dfdb,#1f3a33);--card:light-dark(#f3f8f2,#0c1f1a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--ink:#0d1a17;--mut:#52625d;--ln:#e3ebe7;--bg:#fbfcfa;--card:#fff;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Display",Inter,system-ui,sans-serif;font-weight:900;line-height:1.05;margin:0 0 .45em;text-wrap:balance}
-h1{font-size:clamp(36px,6vw,60px)}h2{font-size:clamp(26px,3.5vw,38px)}h3{font-size:20px;line-height:1.2;font-weight:800}
-p{max-width:62ch;margin:0 0 1em}
-.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
-.bar{background:var(--g);color:#fff}
-.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-.brand{font-weight:900;font-size:20px}.brand span{color:var(--lime)}
-.lang{display:flex;gap:6px;flex-wrap:wrap}
-.lang button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--lime);background:none;color:var(--lime);cursor:pointer}
-.lang button.on{background:var(--lime);color:var(--g)}
-button:focus-visible,a:focus-visible{outline:3px solid var(--co);outline-offset:2px}
-.hero{background:var(--g);color:#fff;padding:clamp(24px,5vw,64px) 0 clamp(36px,6vw,80px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:center}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
-.hero p{color:var(--lime);font-size:18px}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
-.cta a{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--co);color:#fff}
-.cta a+a{background:none;border:2px solid #fff}
-.phone{background:#0b1f1a;border:10px solid #13332b;border-radius:36px;padding:18px 14px;max-width:320px;margin:0 auto;width:100%;min-height:440px;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 60px #0006}
-.phone .top{color:#9fb4ac;font-size:13px;text-align:center;margin-bottom:6px}
-.msg{max-width:85%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.4;opacity:0;transform:translateY(8px);transition:.4s}
-.msg.show{opacity:1;transform:none}
-.sys{align-self:center;background:#2b1a17;color:#ffb3a6;font-size:13px;border-radius:999px}
-.out{align-self:flex-end;background:var(--lime);color:#0c1714}
-.in{align-self:flex-start;background:#fff;color:#0c1714}
-.pt{align-self:flex-end;background:#1f3a33;color:#e8f2ee;font-size:13px}
-.msg small{display:block;font-size:11px;opacity:.7;margin-bottom:2px}
-@media (prefers-reduced-motion:reduce){.msg{transition:none}}
-.cap{font-size:13px;color:#cfe3d9;text-align:center;margin-top:12px}
-section{padding:clamp(40px,6vw,80px) 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
-.card{background:var(--card);border-radius:12px;padding:22px}
-.card .pr{font-weight:800;color:var(--co);font-size:18px;margin-top:6px}
-.lang-sec{background:var(--lime);color:#0c1714}
-.lang-sec .card{background:#fff}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
-.steps div{border-top:3px solid var(--g);padding-top:12px}
-.steps div:before{counter-increment:s;content:counter(s);font:900 34px "Inter Display",Inter,sans-serif;color:var(--co);display:block}
-.note{font-size:14px;color:var(--mut)}
-.lang-sec .note{color:#33443f}
-.contact{background:var(--g);color:#fff}
-.contact p{color:var(--lime)}
-.contact a{color:#fff}.contact .sub a{color:var(--lime)}
-.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:start}
-@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
-.big.mail{font-size:clamp(18px,2.6vw,24px);margin-top:18px;overflow-wrap:anywhere}
-.cform{background:#fff;color:#0c1714;border-radius:14px;padding:22px;display:grid;gap:8px}
-.cform label{font-weight:600;font-size:14px;margin-top:4px}
-.cform input,.cform select,.cform textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid #c9d6d0;border-radius:8px;width:100%;background:#fff;color:#0c1714}
-.cform input:focus,.cform select:focus,.cform textarea:focus{outline:3px solid var(--co);outline-offset:1px}
-.cform button{font:700 16px Inter,sans-serif;min-height:48px;margin-top:8px;border:0;border-radius:999px;background:var(--co);color:#fff;cursor:pointer}
-.cform .fine{font-size:13px;color:#4a5a55;margin:4px 0 0}
-.big{font:900 clamp(24px,4vw,36px) "Inter Display",Inter,sans-serif;color:#fff}
-footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
-</style></head><body>
-<div class="bar"><div class="wrap"><div class="brand">Island Web Co <span>· Martha's Vineyard</span></div>
-<div class="lang"><button data-l="en" class="on">English</button><button data-l="pt">Português</button><button data-l="es">Español</button></div></div></div>
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.02;font-weight:800}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.05;font-weight:800}
+h3{font-size:19px;line-height:1.25;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.k{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 "Plus Jakarta Sans",sans-serif;color:var(--g3);background:#e9f3ee;border-radius:999px;padding:8px 14px;margin-bottom:18px}
+.k:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--co)}
+.lead{font-size:18px;color:var(--mut);max-width:58ch;margin-top:16px}
+section{padding:clamp(72px,10vw,128px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn.p{background:var(--co);color:#fff;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:var(--co2);transform:translateY(-2px)}
+.btn.s{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn.s:hover{background:rgba(255,255,255,.16)}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px;border-radius:8px}
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 19px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;flex:none}
+.logo svg{width:34px;height:34px}
+.nav nav{display:flex;gap:4px;margin-left:auto}
+.nav nav a{color:#d6e8df;text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px}
+.nav nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.seg{display:flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px;flex:none}
+.seg button{font:700 13px "Plus Jakarta Sans",sans-serif;color:#cfe3d9;background:none;border:0;border-radius:999px;padding:0 11px;min-height:34px;cursor:pointer}
+.seg button.on{background:var(--lime);color:var(--g)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px;flex:none}
+@media(max-width:980px){.nav nav{display:none}.seg{margin-left:auto}}
+@media(max-width:520px){.nav .btn{display:none}.logo span{font-size:17px}}
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,#0d6b5a 0,transparent 60%),radial-gradient(900px 500px at -10% 110%,#0a5446 0,transparent 55%),var(--g);color:#fff;padding:clamp(56px,8vw,104px) 0 clamp(80px,10vw,132px);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center}
+@media(max-width:940px){.hero .wrap{grid-template-columns:1fr}}
+.hero .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .lead{color:#cfe3d9}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;color:#cfe3d9;font-size:14.5px}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--lime)}
+/* devices */
+.stage{position:relative;height:clamp(420px,46vw,520px)}
+.browser{position:absolute;left:0;top:4%;width:86%;background:#fff;border-radius:16px;box-shadow:0 40px 80px -24px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);overflow:hidden;transform:rotate(-1.5deg)}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#f1f4f2;border-bottom:1px solid #e3e9e6}
+.bbar i{width:9px;height:9px;border-radius:50%;background:#d5dcd8}
+.bbar b{margin-left:10px;flex:1;background:#fff;border-radius:6px;font:500 11px Inter;color:#6b7a75;padding:4px 10px}
+.site{color:#2a1b14}
+.site .top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:800 13px "Plus Jakarta Sans";color:#7a3313}
+.site .top small{font:600 10px Inter;color:#8b6b5c;display:flex;gap:10px}
+.site .bn{display:grid;grid-template-columns:1.2fr 1fr;min-height:170px;background:#fff4ea}
+.site .bn div:first-child{padding:18px 16px}
+.site .bn h4{margin:0 0 8px;font:800 21px/1.05 "Plus Jakarta Sans";color:#2a1b14}
+.site .bn p{font-size:10.5px;color:#7b5f52;margin-bottom:12px}
+.site .pill{display:inline-block;background:#c2410c;color:#fff;font:700 10px Inter;padding:7px 12px;border-radius:999px}
+.site .ph{background:radial-gradient(circle at 35% 40%,#f6b04a 0 24%,transparent 25%),radial-gradient(circle at 68% 62%,#fde3a7 0 22%,transparent 23%),radial-gradient(circle at 70% 25%,#c2410c 0 12%,transparent 13%),#f8cfb3}
+.site .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 16px 16px}
+.site .row div{background:#fbefe6;border-radius:8px;height:46px;padding:7px 8px;font:700 9.5px Inter;color:#7a3313}
+.phone{position:absolute;right:2%;bottom:0;width:min(240px,46%);height:410px;overflow:hidden;justify-content:flex-end;background:#0b1916;border:9px solid #1b302b;border-radius:38px;padding:40px 10px 18px;box-shadow:0 40px 80px -20px rgba(0,0,0,.6);transform:rotate(3deg);display:flex;flex-direction:column;gap:8px}
+.phone:before{content:"";width:70px;height:18px;background:#1b302b;border-radius:0 0 12px 12px;align-self:center;margin:-14px 0 4px}
+.phone .lbl{position:absolute;top:0;left:0;right:0;padding:14px 10px 8px;background:#0b1916;z-index:1;font:600 10.5px Inter;color:#8fb3a6;text-align:center}
+.msg{max-width:88%;padding:8px 11px;border-radius:14px;font-size:11.5px;line-height:1.38;display:none}
+.msg.show{display:block;animation:pop .45s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.msg small{display:block;font-size:9.5px;opacity:.7;margin-bottom:2px}
+.m-sys{align-self:center;background:#3a1d18;color:#ffb3a6;font-size:10.5px;border-radius:999px;text-align:center}
+.m-out{align-self:flex-end;background:var(--lime);color:#10201b;border-bottom-right-radius:4px}
+.m-in{align-self:flex-start;background:#fff;color:#10201b;border-bottom-left-radius:4px}
+.m-tr{align-self:flex-end;background:#174339;color:#e6f5c8;border-bottom-right-radius:4px}
+.badge{position:absolute;left:4%;bottom:4%;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:var(--sh);display:flex;gap:12px;align-items:center;font-size:13px}
+.badge b{display:block;font:800 22px "Plus Jakarta Sans";color:var(--g)}
+.badge svg{width:34px;height:34px}
+@media(max-width:560px){.stage{height:430px;margin-top:8px}.browser{width:92%;top:0}.phone{width:58%;height:340px}.badge{display:none}}
+/* strip */
+.strip{background:#fff;border-bottom:1px solid var(--ln);padding:28px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;justify-content:space-between}
+.strip p{font:700 14px "Plus Jakarta Sans";color:var(--mut)}
+.strip ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.strip li{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--g);background:#f1f7f3;border-radius:999px;padding:8px 14px}
+.strip li svg{width:16px;height:16px}
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:48px}
+.head .lead{margin:0}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1020px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+.svc{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:26px;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,30,25,.06),0 24px 48px -16px rgba(0,40,32,.25)}
+.ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--g);color:var(--lime);margin-bottom:20px}
+.ico svg{width:26px;height:26px}
+.svc p{color:var(--mut);margin-top:10px;font-size:15.5px}
+/* work */
+.work{background:var(--g2);color:#fff;position:relative;overflow:hidden}
+.work .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.work .lead{color:#b9d3c8}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:980px){.grid3{grid-template-columns:1fr;max-width:520px}}
+.shot{background:#0d2a25;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:14px;transition:transform .3s}
+.shot:hover{transform:translateY(-6px)}
+.shot .scr{border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:4/3.1;position:relative}
+.shot figcaption{padding:16px 6px 6px}
+.shot figcaption b{display:block;font:700 17px "Plus Jakarta Sans"}
+.shot figcaption span{color:#9fc0b3;font-size:14px}
+figure{margin:0}
+/* mini sites */
+.ms{position:absolute;inset:0;display:flex;flex-direction:column;font-family:Inter}
+.ms .t{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font:800 12px "Plus Jakarta Sans"}
+.ms .t i{display:flex;gap:6px}.ms .t i:before,.ms .t i:after{content:"";width:22px;height:5px;border-radius:3px;background:currentColor;opacity:.3}
+.ms .h{flex:1;padding:14px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.ms .h b{font:800 19px/1.05 "Plus Jakarta Sans";max-width:12ch}
+.ms .h s{text-decoration:none;font-size:9.5px;opacity:.75;max-width:30ch}
+.ms .h u{text-decoration:none;align-self:flex-start;font:700 9.5px Inter;padding:6px 11px;border-radius:999px}
+.ms .c{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:0 14px 14px}
+.ms .c div{height:34px;border-radius:7px}
+.ms1{background:linear-gradient(135deg,#fff4ea 0 55%,#f8cfb3 55%);color:#7a3313}.ms1 .h b{color:#2a1b14}.ms1 .h u{background:#c2410c;color:#fff}.ms1 .c div{background:#fbe3d1}
+.ms2{background:linear-gradient(160deg,#0369a1 0 58%,#f0f9ff 58%);color:#fff}.ms2 .h u{background:#f97316;color:#fff}.ms2 .c div{background:#dbeefa}
+.ms3{background:linear-gradient(160deg,#f3d2d6,#d8949f);color:#2a1b22}.ms3 .h b{font-family:Georgia,serif;font-weight:700}.ms3 .h u{background:#2a1b22;color:#fff}.ms3 .c div{background:rgba(255,255,255,.6)}
+/* before/after */
+.ba{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.ba{grid-template-columns:1fr}}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:relative}
+@media(max-width:560px){.cmp{grid-template-columns:1fr}}
+.lst{background:#fff;border:1px solid var(--ln);border-radius:22px;padding:22px;box-shadow:var(--sh)}
+.lst.after{border:2px solid var(--g)}
+.lst .tag{display:inline-block;font:800 12px "Plus Jakarta Sans";padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.before .tag{background:#fdecea;color:#b4321f}.after .tag{background:var(--g);color:var(--lime)}
+.gl{border-bottom:1px solid var(--ln);padding-bottom:14px;margin-bottom:12px}
+.gl b{font:700 15px "Plus Jakarta Sans";display:block}
+.gl .st{color:#f5a623;letter-spacing:2px;font-size:13px}
+.gl .st em{font-style:normal;color:var(--mut);letter-spacing:0;font-size:12.5px;margin-left:6px}
+.lst ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px}
+.lst li{display:flex;gap:10px;align-items:flex-start}
+.lst li svg{flex:none;width:18px;height:18px;margin-top:2px}
+.before li svg{color:#d9442e}.after li svg{color:#0b8a5f}
+.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+/* process */
+.proc{background:#fff;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s;position:relative}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{position:relative;padding:26px 24px;border-radius:22px;background:var(--bg);border:1px solid var(--ln)}
+.step:before{counter-increment:s;content:"0" counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans";color:var(--co);margin-bottom:18px;letter-spacing:-.03em}
+.step p{color:var(--mut);margin-top:8px;font-size:15.5px}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+@media(max-width:1060px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plans{grid-template-columns:1fr}}
+.plan{position:relative;background:#fff;border:1px solid var(--ln);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.plan.pop{background:var(--g);color:#fff;border-color:var(--g);transform:translateY(-8px)}
+.plan .bd{position:absolute;top:-13px;left:24px;background:var(--co);color:#fff;font:800 12px "Plus Jakarta Sans";padding:6px 12px;border-radius:999px}
+.plan .pr{font:800 42px/1 "Plus Jakarta Sans";letter-spacing:-.03em;margin:18px 0 4px}
+.plan .pr small{font-size:22px}
+.plan .u{font-size:14px;color:var(--mut)}
+.plan.pop .u{color:#b9d3c8}
+.plan ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:11px;font-size:15px}
+.plan li{display:flex;gap:10px}
+.plan li svg{flex:none;width:18px;height:18px;margin-top:3px;color:#0b8a5f}
+.plan.pop li svg{color:var(--lime)}
+.extra{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#fff;border:1px dashed #c8d7d0;border-radius:18px;padding:18px 22px;color:var(--mut);font-size:15px}
+.extra .btn{min-height:46px}
+/* paperwork */
+.pw{background:var(--lime)}
+.pw .k{background:#fff}
+.pwg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+@media(max-width:900px){.pwg{grid-template-columns:1fr}}
+.pw .lead{color:#3c4f49}
+.pwl{background:#fff;border-radius:24px;padding:10px 26px;box-shadow:var(--sh)}
+.pwl div{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--ln);font-weight:600}
+.pwl div:last-of-type{border:0}
+.pwl span{color:var(--g);font:800 16px "Plus Jakarta Sans";text-align:right;flex:0 0 auto;max-width:42%}
+.pwg>*,.pwl div>*{min-width:0}
+.pw .note{color:#4b5d57;margin-top:18px;font-size:13.5px}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+@media(max-width:900px){.faq{grid-template-columns:1fr}}
+details{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:0 22px;margin-bottom:12px;transition:box-shadow .2s}
+details[open]{box-shadow:var(--sh)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:700 17px "Plus Jakarta Sans"}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#eef5f1;color:var(--g);font:700 20px/1 Inter;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:20px}
+/* contact */
+.contact{background:radial-gradient(900px 500px at 100% 0,#0d6b5a 0,transparent 60%),var(--g);color:#fff}
+.contact .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.cg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(36px,5vw,72px);align-items:start}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+.contact .lead{color:#cfe3d9}
+.ways{display:grid;gap:12px;margin-top:32px}
+.way{display:flex;gap:16px;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:16px 18px;transition:background .2s}
+a.way:hover{background:rgba(255,255,255,.11)}
+.way .ico{margin:0;width:46px;height:46px;background:var(--lime);color:var(--g);border-radius:13px;flex:none}
+.way small{display:block;color:#a9c7bb;font-size:13px}
+.way b{font:700 18px "Plus Jakarta Sans";overflow-wrap:anywhere}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:14px 14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+form .f{display:grid;gap:6px}
+form .w{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+label{font:600 13.5px Inter;color:#33433e}
+input,select,textarea{font:16px Inter,sans-serif;padding:13px 14px;border:1.5px solid #d5e0db;border-radius:12px;width:100%;background:#fbfcfb;color:var(--ink);transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g);background:#fff;box-shadow:0 0 0 4px rgba(0,70,60,.12)}
+form .btn{width:100%;margin-top:4px}
+.fine{font-size:13px;color:var(--mut);text-align:center}
+/* footer */
+footer{background:#00241f;color:#9fbab0;padding:48px 0 36px;font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+footer .logo{margin-bottom:12px}
+footer h4{color:#fff;font:700 14px "Plus Jakarta Sans";margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.msg{opacity:1;transform:none;transition:none}.svc,.shot,.btn{transition:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.6" fill="currentColor"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10.5h18" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6c0 1.7-1.3 3-3 3s-3-1.3-3-3c0 1.7-1.3 3-3 3s-3-1.3-3-3c0 1.7-1.3 3-3 3s-3-1.3-3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2"/><circle cx="6.5" cy="6.5" r=".9" fill="currentColor"/><circle cx="9.5" cy="6.5" r=".9" fill="currentColor"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 8-7 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M13 21l4-9 4 9M14.5 18h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#e6f5c8"/><path d="M11 41c7-6 14-6 21 0s14 6 21 0" stroke="#00463c" stroke-width="5.5" fill="none" stroke-linecap="round"/><path d="M11 50c7-6 14-6 21 0s14 6 21 0" stroke="#00463c" stroke-width="5.5" fill="none" stroke-linecap="round" opacity=".35"/><circle cx="42" cy="21" r="8" fill="#ff6f59"/></symbol>
+</svg>
 
-<div class="hero"><div class="wrap">
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top" aria-label="Island Web Co"><svg><use href="#i-logo"/></svg><span>Island Web Co</span></a>
+<nav aria-label="Main"><a href="#services" data-i="nav.services">Services</a><a href="#work" data-i="nav.work">Work</a><a href="#process" data-i="nav.process">Process</a><a href="#pricing" data-i="nav.pricing">Pricing</a><a href="#faq" data-i="nav.faq">FAQ</a></nav>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+<a class="btn p" href="#contact" data-i="nav.cta">Free check</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
 <div>
-<h1 data-en="Get found, get booked, never miss a customer" data-es="Que te encuentren, que te reserven, no pierdas ningún cliente" data-pt="Seja encontrado, receba pedidos e nunca perca um cliente"></h1>
-<p data-en="I fix Google listings, build simple websites and set up booking and auto-reply tools for island businesses. In English, Portuguese and Spanish. Local, fast, and you only pay when it's done." data-es="Arreglo perfiles de Google, hago sitios web sencillos y configuro reservas y respuestas automáticas para negocios de la isla. En inglés, español y portugués. Local, rápido, y solo pagas cuando está listo." data-pt="Arrumo perfis no Google, faço sites simples e monto agendamento e resposta automática para negócios da ilha. Em inglês, português e espanhol. Local, rápido, e você só paga quando estiver pronto."></p>
-<div class="cta"><a href="#contact" data-en="Get a free check of your listing" data-es="Revisión gratis de tu perfil" data-pt="Análise grátis do seu perfil"></a><a href="#prices" data-en="See prices" data-es="Ver precios" data-pt="Ver preços"></a></div>
+<div class="k" data-i="hero.kicker">Web studio · Martha's Vineyard</div>
+<h1 data-i="hero.h1">Websites and Google listings that bring island customers to your door.</h1>
+<p class="lead" data-i="hero.p">Island Web Co builds fast, bilingual websites, fixes Google listings and sets up booking and auto-replies for local businesses. Local, quick, and you only pay when it's done.</p>
+<div class="cta"><a class="btn p" href="#contact"><span data-i="hero.cta1">Get a free listing check</span><svg><use href="#i-arrow"/></svg></a><a class="btn s" href="#pricing" data-i="hero.cta2">See pricing</a></div>
+<div class="trust"><span><svg><use href="#i-pin"/></svg><span data-i="hero.t1">Year-round on the island</span></span><span><svg><use href="#i-globe"/></svg><span data-i="hero.t2">English · Português · Español</span></span><span><svg><use href="#i-card"/></svg><span data-i="hero.t3">Pay when it's done</span></span></div>
 </div>
-<div><div class="phone" id="ph"><div class="top" data-en="Demo: missed-call text back" data-es="Demo: respuesta automática" data-pt="Demo: resposta automática"></div></div>
-<p class="cap" data-en="What your customer and you see when you can't pick up." data-es="Lo que ven tu cliente y tú cuando no puedes contestar." data-pt="O que o cliente e você veem quando você não pode atender."></p></div>
-</div></div>
+<div class="stage" aria-hidden="true">
+<div class="browser"><div class="bbar"><i></i><i></i><i></i><b>harborlightbakery.com</b></div>
+<div class="site"><div class="top">Harbor Light Bakery<small><span>Menu</span><span>Order</span><span>Visit</span></small></div>
+<div class="bn"><div><h4>Fresh bread & pastries, baked every morning</h4><p>Open daily 6 am · Holiday hours posted</p><span class="pill">Order for pickup</span></div><div class="ph"></div></div>
+<div class="row"><div>Croissants</div><div>Holiday cookies</div><div>Gift cards</div></div></div></div>
+<div class="phone" id="ph"><div class="lbl" data-i="mock.demo">Live demo: missed-call text back</div></div>
+<div class="badge"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#e6f5c8"/><path d="M12 21l5 5 11-12" stroke="#00463c" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>EN · PT · ES</b>harborlightbakery.com</div></div>
+</div>
+</div></section>
 
-<section id="prices"><div class="wrap">
-<h2 data-en="For businesses" data-es="Para negocios" data-pt="Para negócios"></h2>
-<div class="grid">
-<div class="card"><h3 data-en="Google listing fix" data-es="Arreglo del perfil de Google" data-pt="Ajuste do perfil no Google"></h3><p data-en="Correct and holiday hours, photos, menu or services link, categories, and replies to reviews." data-es="Horario correcto y de días festivos, fotos, enlace al menú o servicios, categorías y respuestas a reseñas." data-pt="Horário certo e de feriados, fotos, link do cardápio ou serviços, categorias e respostas às avaliações."></p><div class="pr" data-en="$150 · upkeep $100/month" data-es="$150 · mantenimiento $100/mes" data-pt="$150 · manutenção $100/mês"></div></div>
-<div class="card"><h3 data-en="One-page website" data-es="Sitio web de una página" data-pt="Site de uma página"></h3><p data-en="Mobile-first, English and Portuguese, call and map buttons, hours, menu or services, quote form." data-es="Hecho para el celular, en inglés y español o portugués, botones de llamar y mapa, horario, menú o servicios, formulario de cotización." data-pt="Feito para celular, inglês e português, botões de ligar e mapa, horário, cardápio ou serviços, formulário de orçamento."></p><div class="pr" data-en="$600 · hosting and updates $60/month" data-es="$600 · hosting y actualizaciones $60/mes" data-pt="$600 · hospedagem e atualizações $60/mês"></div></div>
-<div class="card"><h3 data-en="Bigger website" data-es="Sitio web más grande" data-pt="Site maior"></h3><p data-en="Up to 5 pages with booking or online quotes. Your domain stays in your name." data-es="Hasta 5 páginas con reservas o cotizaciones en línea. El dominio queda a tu nombre." data-pt="Até 5 páginas com agendamento ou orçamento online. O domínio fica no seu nome."></p><div class="pr" data-en="$1,200 to $1,500" data-es="$1,200 a $1,500" data-pt="$1.200 a $1.500"></div></div>
-<div class="card"><h3 data-en="Missed-call text back + booking" data-es="Respuesta automática + reservas" data-pt="Resposta automática + agendamento"></h3><p data-en="Every missed call gets a text and a booking link. Quote requests reach you translated." data-es="Cada llamada perdida recibe un mensaje y un enlace para reservar. Las solicitudes de cotización te llegan traducidas." data-pt="Toda ligação perdida recebe uma mensagem e um link para agendar. Pedidos de orçamento chegam traduzidos."></p><div class="pr" data-en="$400 setup · $120/month" data-es="$400 instalación · $120/mes" data-pt="$400 instalação · $120/mês"></div></div>
-<div class="card"><h3 data-en="Bilingual menu or price list" data-es="Menú o lista de precios bilingüe" data-pt="Cardápio ou tabela bilíngue"></h3><p data-en="Print and online, English and Portuguese or Spanish." data-es="Impreso y en línea, en inglés y español o portugués." data-pt="Impresso e online, inglês e português ou espanhol."></p><div class="pr" data-en="$150 to $300" data-es="$150 a $300" data-pt="$150 a $300"></div></div>
-<div class="card"><h3 data-en="Social posts in two languages" data-es="Publicaciones en dos idiomas" data-pt="Posts em dois idiomas"></h3><p data-en="12 posts a month for Instagram and Facebook." data-es="12 publicaciones al mes para Instagram y Facebook." data-pt="12 posts por mês para Instagram e Facebook."></p><div class="pr" data-en="$400/month" data-es="$400/mes" data-pt="$400/mês"></div></div>
-</div>
-<h3 style="margin-top:36px" data-en="How it works" data-es="Cómo funciona" data-pt="Como funciona"></h3>
+<div class="strip"><div class="wrap"><p data-i="strip.l">Built for the businesses that keep the island running</p>
+<ul><li><svg><use href="#i-store"/></svg><span data-i="strip.1">Restaurants &amp; cafés</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.2">Contractors</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.3">Cleaning crews</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.4">Salons &amp; barbers</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.5">Shops</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.6">Inns &amp; rentals</span></li></ul></div></div>
+
+<section id="services"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="sv.k">Services</div><h2 data-i="sv.h">Everything you need to get found and booked.</h2></div><p class="lead" data-i="sv.p">Most customers decide in seconds, on their phone. These four things decide whether they call you or the next place.</p></div>
+<div class="grid4">
+<article class="svc rv"><div class="ico"><svg><use href="#i-pin"/></svg></div><h3 data-i="sv1.t">Google listing tune-up</h3><p data-i="sv1.d">Correct and holiday hours, fresh photos, menu and booking links, the right categories, and replies to every review.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-web"/></svg></div><h3 data-i="sv2.t">Websites that work on phones</h3><p data-i="sv2.d">Fast, clean and bilingual, with call and map buttons, your hours, your menu or services, and a quote form.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-chat"/></svg></div><h3 data-i="sv3.t">Booking and auto-replies</h3><p data-i="sv3.d">Every missed call gets a text back with a booking link. Requests reach you translated into your language.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-lang"/></svg></div><h3 data-i="sv4.t">Bilingual menus and posts</h3><p data-i="sv4.d">Menus, price lists and social posts in English, Portuguese and Spanish, so every customer feels welcome.</p></article>
+</div></div></section>
+
+<section class="work" id="work"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="wk.k">Sample designs</div><h2 data-i="wk.h">What your site could look like.</h2></div><p class="lead" data-i="wk.p">Concept designs with sample businesses. Yours gets your real name, photos, menu and reviews.</p></div>
+<div class="grid3">
+<figure class="shot rv"><div class="scr"><div class="ms ms1"><div class="t">Harbor Light Bakery<i></i></div><div class="h"><b>Baked fresh every morning</b><s>Croissants, sourdough and holiday cookies in Vineyard Haven.</s><u>Order for pickup</u></div><div class="c"><div></div><div></div><div></div></div></div></div><figcaption><b>Harbor Light Bakery</b><span data-i="wk1">Bakery &amp; café · online orders, holiday hours, gift cards</span></figcaption></figure>
+<figure class="shot rv"><div class="scr"><div class="ms ms2"><div class="t">IlhaPro Cleaning<i></i></div><div class="h"><b>Spotless homes, island-wide</b><s>Weekly cleans, rental turnovers and move-outs. English · Português.</s><u>Free quote</u></div><div class="c"><div></div><div></div><div></div></div></div></div><figcaption><b>IlhaPro Cleaning</b><span data-i="wk2">Cleaning company · bilingual, quote form, call button</span></figcaption></figure>
+<figure class="shot rv"><div class="scr"><div class="ms ms3"><div class="t">Tide &amp; Thread<i></i></div><div class="h"><b>Hair, nails and bridal makeup</b><s>Book in a minute. Reminders by text the day before.</s><u>Book now</u></div><div class="c"><div></div><div></div><div></div></div></div></div><figcaption><b>Tide &amp; Thread Salon</b><span data-i="wk3">Salon · online booking, reminders, price list</span></figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap ba">
+<div class="rv"><div class="k" data-i="ba.k">Google listing</div><h2 data-i="ba.h">Small fixes, more calls.</h2><p class="lead" data-i="ba.p">Your Google listing is often the first thing people see, before your website. Here's what a typical tune-up changes.</p></div>
+<div class="rv"><div class="cmp">
+<div class="lst before"><span class="tag" data-i="ba.before">Before</span><div class="gl"><b>Harbor Light Bakery</b><span class="st">★★★☆☆<em>3.6 · 41</em></span></div><ul><li><svg><use href="#i-x"/></svg><span data-i="ba.b1">No holiday hours, so people show up to a locked door</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b2">A few old, dark photos</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b3">No website, menu or booking link</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b4">Reviews left unanswered</span></li></ul></div>
+<div class="lst after"><span class="tag" data-i="ba.after">After</span><div class="gl"><b>Harbor Light Bakery</b><span class="st">★★★★★<em>4.8 · 126</em></span></div><ul><li><svg><use href="#i-check"/></svg><span data-i="ba.a1">Holiday hours set through New Year</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a2">Bright, current photos of the place and the food</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a3">Website, menu and booking buttons</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a4">Every review answered, in the customer's language</span></li></ul></div>
+</div><p class="note" data-i="ba.note">Example listing</p></div>
+</div></section>
+
+<section class="proc" id="process"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="pr.k">Process</div><h2 data-i="pr.h">Four steps. No surprises.</h2></div></div>
 <div class="steps">
-<div data-en="I check your Google listing and website for free and send you what's wrong." data-es="Reviso gratis tu perfil de Google y tu sitio web y te digo qué está mal." data-pt="Eu analiso seu perfil no Google e seu site de graça e te mando o que está errado."></div>
-<div data-en="You get a fixed price by text before I start." data-es="Recibes un precio fijo por mensaje antes de empezar." data-pt="Você recebe um preço fechado por mensagem antes de eu começar."></div>
-<div data-en="I do the work and show you. Half upfront for jobs over $300, the rest when it's done." data-es="Hago el trabajo y te lo muestro. La mitad por adelantado en trabajos de más de $300, el resto al terminar." data-pt="Eu faço e te mostro. Metade antes para serviços acima de $300, o resto quando estiver pronto."></div>
-<div data-en="You own everything: your domain, your listing, your accounts." data-es="Todo queda a tu nombre: dominio, perfil y cuentas." data-pt="Tudo fica no seu nome: domínio, perfil e contas."></div>
+<div class="step rv"><h3 data-i="pr1.t">Free check</h3><p data-i="pr1.d">I look at your Google listing and website and send you a short list of what's costing you customers.</p></div>
+<div class="step rv"><h3 data-i="pr2.t">Fixed price</h3><p data-i="pr2.d">You get one clear price by text before any work starts.</p></div>
+<div class="step rv"><h3 data-i="pr3.t">Build and review</h3><p data-i="pr3.d">I build it, show it to you on your phone, and change what you want.</p></div>
+<div class="step rv"><h3 data-i="pr4.t">Live and yours</h3><p data-i="pr4.d">It goes live, and you own everything: domain, listing and accounts.</p></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="pc.k">Pricing</div><h2 data-i="pc.h">Simple, fixed prices.</h2></div><p class="lead" data-i="pc.p">No contracts. Half upfront on jobs over $300, the rest when you're happy.</p></div>
+<div class="plans">
+<div class="plan rv"><h3 data-i="pc1.t">Listing tune-up</h3><div class="pr"><small>$</small>150</div><div class="u" data-i="pc1.u">one-time</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc1.f1">Hours, holiday hours, categories</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f2">New photos and links</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f3">Replies to reviews</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f4">Optional upkeep $100/month</span></li></ul></div>
+<div class="plan pop rv"><span class="bd" data-i="pc2.b">Most popular</span><h3 data-i="pc2.t">Website</h3><div class="pr"><small>$</small>600</div><div class="u" data-i="pc2.u">one page</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc2.f1">Designed for phones first</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f2">Two or three languages</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f3">Call, map and quote buttons</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f4">Hosting and updates $60/month</span></li></ul></div>
+<div class="plan rv"><h3 data-i="pc3.t">Growth site</h3><div class="pr"><small>$</small>1,200+</div><div class="u" data-i="pc3.u">up to 5 pages</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc3.f1">Online booking or quotes</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f2">Menu, gallery and reviews</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f3">Your own domain and email</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f4">Google listing included</span></li></ul></div>
+<div class="plan rv"><h3 data-i="pc4.t">Never miss a call</h3><div class="pr"><small>$</small>400</div><div class="u" data-i="pc4.u">setup, then $120/month</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc4.f1">Auto text on every missed call</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f2">Booking link and reminders</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f3">Requests translated for you</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f4">Review requests after each job</span></li></ul></div>
 </div>
+<div class="extra rv"><span data-i="pc.extra">Also: bilingual menus or price lists $150 to $300 · social posts in two languages, 12 a month, $400/month.</span><a class="btn p" href="#contact" data-i="pc.cta">Start with a free check</a></div>
 </div></section>
 
-<section class="lang-sec"><div class="wrap">
-<h2 data-en="For people: help with English paperwork" data-es="Para personas: ayuda con papeles en inglés" data-pt="Para pessoas: ajuda com papelada em inglês"></h2>
-<div class="grid">
-<div class="card"><h3 data-en="Letters, bills and forms" data-es="Cartas, facturas y formularios" data-pt="Cartas, contas e formulários"></h3><div class="pr" data-en="from $40 per task" data-es="desde $40 por trámite" data-pt="a partir de $40 por tarefa"></div></div>
-<div class="card"><h3 data-en="Phone calls for you" data-es="Llamadas por ti" data-pt="Ligações por você"></h3><p data-en="Insurance, school, RMV, doctor's office, landlord." data-es="Seguro, escuela, RMV, consultorio médico, casero." data-pt="Seguro, escola, RMV, consultório, aluguel."></p><div class="pr" data-en="from $40" data-es="desde $40" data-pt="a partir de $40"></div></div>
-<div class="card"><h3 data-en="Document translation" data-es="Traducción de documentos" data-pt="Tradução de documentos"></h3><p data-en="Not certified." data-es="No certificada." data-pt="Não certificada."></p><div class="pr" data-en="$30 to $50 per page" data-es="$30 a $50 por página" data-pt="$30 a $50 por página"></div></div>
-</div>
-<p class="note" style="margin-top:18px" data-en="I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid. Everything you share stays private." data-es="No doy asesoría legal ni de inmigración y no lleno formularios de inmigración. Para eso, te recomiendo un abogado o ayuda legal. Todo lo que compartas es confidencial." data-pt="Não dou orientação jurídica ou de imigração e não preencho formulários de imigração. Nesses casos, indico um advogado ou assistência jurídica. Tudo o que você compartilhar fica em sigilo."></p>
+<section class="pw"><div class="wrap pwg">
+<div class="rv"><div class="k" data-i="pw.k">For people</div><h2 data-i="pw.h">Help with English paperwork.</h2><p class="lead" data-i="pw.p">Letters, bills, forms and phone calls in English, handled in Portuguese or Spanish. Fixed price before I start, and fully confidential.</p></div>
+<div class="rv"><div class="pwl"><div><p data-i="pw1">Letters, bills and forms</p><span data-i="pw1.p">from $40</span></div><div><p data-i="pw2">Phone calls: insurance, school, RMV, doctor, landlord</p><span data-i="pw2.p">from $40</span></div><div><p data-i="pw3">Document translation (not certified)</p><span data-i="pw3.p">$30 to $50 / page</span></div></div><p class="note" data-i="pw.note">I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid.</p></div>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap cgrid">
-<div>
-<h2 data-en="Get in touch" data-es="Contáctame" data-pt="Fale comigo"></h2>
-<p data-en="Send your business name and I'll reply with a free check of your Google listing within a day." data-es="Mándame el nombre de tu negocio y te respondo en un día con una revisión gratis de tu perfil de Google." data-pt="Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google."></p>
-<div class="big"><a href="https://wa.me/15082122496">508-212-2496</a></div>
-<p class="sub"><a href="https://wa.me/15082122496">WhatsApp</a> · <a href="sms:+15082122496" data-en="Text me" data-es="Mándame un mensaje" data-pt="Mandar mensagem"></a></p>
-<div class="big mail"><a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></div>
-</div>
-<form class="cform" action="https://formsubmit.co/contact@islandwebmv.com" method="POST">
+<section id="faq"><div class="wrap faq">
+<div class="rv"><div class="k" data-i="fq.k">FAQ</div><h2 data-i="fq.h">Questions people ask.</h2></div>
+<div class="rv">
+<details open><summary data-i="fq1.q">Do I need to know anything technical?</summary><p data-i="fq1.a">No. You send photos and answer a few questions by text. I handle the rest and show you everything before it goes live.</p></details>
+<details><summary data-i="fq2.q">Who owns the website?</summary><p data-i="fq2.a">You do. The domain, the Google listing and every account are in your name. If you ever stop working with me, everything stays yours.</p></details>
+<details><summary data-i="fq3.q">How long does it take?</summary><p data-i="fq3.a">A listing tune-up usually takes a day. A one-page website is usually ready within a week once I have your photos and info.</p></details>
+<details><summary data-i="fq4.q">Can my site be in Portuguese or Spanish?</summary><p data-i="fq4.a">Yes. Any mix of English, Portuguese and Spanish, with a language switch like the one on this page.</p></details>
+<details><summary data-i="fq5.q">I already have a website. Can you help?</summary><p data-i="fq5.a">Yes. I can fix what's broken, update hours and menus, or rebuild it if it's outdated. The free check tells you which makes sense.</p></details>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap cg">
+<div class="rv"><div class="k" data-i="ct.k">Contact</div><h2 data-i="ct.h">Let's get you more customers.</h2><p class="lead" data-i="ct.p">Send your business name and I'll reply within a day with a free check of your Google listing and website.</p>
+<div class="ways">
+<a class="way" href="https://wa.me/15082122496"><span class="ico"><svg><use href="#i-phone"/></svg></span><span><small data-i="ct.call">Text or WhatsApp</small><b>508-212-2496</b></span></a>
+<a class="way" href="mailto:contact@islandwebmv.com"><span class="ico"><svg><use href="#i-mail"/></svg></span><span><small data-i="ct.mail">Email</small><b>contact@islandwebmv.com</b></span></a>
+<div class="way"><span class="ico"><svg><use href="#i-pin"/></svg></span><span><small>Martha's Vineyard, MA</small><b data-i="ct.area">Serving all six towns, year-round</b></span></div>
+</div></div>
+<form class="rv" action="https://formsubmit.co/contact@islandwebmv.com" method="POST">
 <input type="hidden" name="_subject" value="New request from islandwebmv.com">
 <input type="hidden" name="_next" value="https://islandwebmv.com/thanks.html">
 <input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<label for="f-name" data-en="Your name" data-es="Tu nombre" data-pt="Seu nome"></label><input id="f-name" name="name" required autocomplete="name">
-<label for="f-biz" data-en="Business name (if you have one)" data-es="Nombre del negocio (si tienes)" data-pt="Nome do negócio (se tiver)"></label><input id="f-biz" name="business" autocomplete="organization">
-<label for="f-phone" data-en="Phone or WhatsApp" data-es="Teléfono o WhatsApp" data-pt="Telefone ou WhatsApp"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
-<label for="f-email" data-en="Email" data-es="Correo electrónico" data-pt="E-mail"></label><input id="f-email" name="email" type="email" autocomplete="email">
-<label for="f-need" data-en="What do you need?" data-es="¿Qué necesitas?" data-pt="Do que você precisa?"></label>
-<select id="f-need" name="service"><option data-en="Free Google listing check" data-es="Revisión gratis del perfil de Google" data-pt="Análise grátis do perfil no Google"></option><option data-en="Website" data-es="Sitio web" data-pt="Site"></option><option data-en="Missed-call text back and booking" data-es="Respuesta automática y reservas" data-pt="Resposta automática e agendamento"></option><option data-en="Social media posts" data-es="Publicaciones para redes sociales" data-pt="Posts para redes sociais"></option><option data-en="Help with English paperwork" data-es="Ayuda con papeles en inglés" data-pt="Ajuda com papelada em inglês"></option><option data-en="Something else" data-es="Otra cosa" data-pt="Outra coisa"></option></select>
-<label for="f-msg" data-en="Message" data-es="Mensaje" data-pt="Mensagem"></label><textarea id="f-msg" name="message" rows="4"></textarea>
-<button type="submit" data-en="Send" data-es="Enviar" data-pt="Enviar"></button>
-<p class="fine" data-en="I reply within a day. Your details are only used to answer you." data-es="Respondo en un día. Tus datos solo se usan para responderte." data-pt="Respondo em até um dia. Seus dados só são usados para te responder."></p>
+<input type="hidden" name="language" id="f-lang" value="en">
+<input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="f-name" data-i="f.name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="f-biz" data-i="f.biz">Business name (if you have one)</label><input id="f-biz" name="business" autocomplete="organization"></div>
+<div class="f"><label for="f-phone" data-i="f.phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div class="f"><label for="f-email" data-i="f.email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+<div class="f w"><label for="f-need" data-i="f.need">What do you need?</label><select id="f-need" name="service"><option data-i="f.o1">Free Google listing check</option><option data-i="f.o2">Website</option><option data-i="f.o3">Missed-call text back and booking</option><option data-i="f.o4">Bilingual menu or social posts</option><option data-i="f.o5">Help with English paperwork</option><option data-i="f.o6">Something else</option></select></div>
+<div class="f w"><label for="f-msg" data-i="f.msg">Message</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+<div class="w"><button class="btn p" type="submit"><span data-i="f.send">Send request</span><svg><use href="#i-arrow"/></svg></button></div>
+<p class="fine w" data-i="f.fine">I reply within a day. Your details are only used to answer you.</p>
 </form>
 </div></section>
-<footer><div class="wrap">Island Web Co · Fernando · islandwebmv.com · Martha's Vineyard, MA · English · Português · Español</div></footer>
+</main>
+
+<footer><div class="wrap">
+<div><a class="logo" href="#top"><svg><use href="#i-logo"/></svg><span>Island Web Co</span></a><p data-i="ft.tag">Websites, Google listings and booking tools for Martha's Vineyard businesses.</p></div>
+<div><h4 data-i="nav.services">Services</h4><ul><li><a href="#services" data-i="sv1.t">Google listing tune-up</a></li><li><a href="#services" data-i="sv2.t">Websites that work on phones</a></li><li><a href="#services" data-i="sv3.t">Booking and auto-replies</a></li><li><a href="#pricing" data-i="nav.pricing">Pricing</a></li></ul></div>
+<div><h4 data-i="ct.k">Contact</h4><ul><li><a href="https://wa.me/15082122496">508-212-2496</a></li><li><a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></li><li>Martha's Vineyard, MA</li></ul></div>
+<div class="legal"><span>© 2026 Island Web Co</span><span data-i="ft.made">Designed and built on the island.</span></div>
+</div></footer>
 
 <script>
 {
-let L='en';
-const chat={en:[["sys","Missed call · (508) 555-0142 · 9:41 am"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book",""],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para você: Cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Translated for the owner"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]],
-es:[["sys","Llamada perdida · (508) 555-0142 · 9:41"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book","Enviado en inglés al cliente"],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para ti: El cliente quiere limpieza de mudanza el día 30, 3 habitaciones en Oak Bluffs.","Traducido para el dueño"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]],
-pt:[["sys","Ligação perdida · (508) 555-0142 · 9:41"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book","Enviado em inglês para o cliente"],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para você: Cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Traduzido para o dono"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]]};
-const ph=document.getElementById('ph');let timers=[];
+const I18N={"en": {"nav.services": "Services", "nav.work": "Work", "nav.process": "Process", "nav.pricing": "Pricing", "nav.faq": "FAQ", "nav.cta": "Free check", "hero.kicker": "Web studio · Martha's Vineyard", "hero.h1": "Websites and Google listings that bring island customers to your door.", "hero.p": "Island Web Co builds fast, bilingual websites, fixes Google listings and sets up booking and auto-replies for local businesses. Local, quick, and you only pay when it's done.", "hero.cta1": "Get a free listing check", "hero.cta2": "See pricing", "hero.t1": "Year-round on the island", "hero.t2": "English · Português · Español", "hero.t3": "Pay when it's done", "mock.demo": "Live demo: missed-call text back", "strip.l": "Built for the businesses that keep the island running", "strip.1": "Restaurants & cafés", "strip.2": "Contractors", "strip.3": "Cleaning crews", "strip.4": "Salons & barbers", "strip.5": "Shops", "strip.6": "Inns & rentals", "sv.k": "Services", "sv.h": "Everything you need to get found and booked.", "sv.p": "Most customers decide in seconds, on their phone. These four things decide whether they call you or the next place.", "sv1.t": "Google listing tune-up", "sv1.d": "Correct and holiday hours, fresh photos, menu and booking links, the right categories, and replies to every review.", "sv2.t": "Websites that work on phones", "sv2.d": "Fast, clean and bilingual, with call and map buttons, your hours, your menu or services, and a quote form.", "sv3.t": "Booking and auto-replies", "sv3.d": "Every missed call gets a text back with a booking link. Requests reach you translated into your language.", "sv4.t": "Bilingual menus and posts", "sv4.d": "Menus, price lists and social posts in English, Portuguese and Spanish, so every customer feels welcome.", "wk.k": "Sample designs", "wk.h": "What your site could look like.", "wk.p": "Concept designs with sample businesses. Yours gets your real name, photos, menu and reviews.", "wk1": "Bakery & café · online orders, holiday hours, gift cards", "wk2": "Cleaning company · bilingual, quote form, call button", "wk3": "Salon · online booking, reminders, price list", "ba.k": "Google listing", "ba.h": "Small fixes, more calls.", "ba.p": "Your Google listing is often the first thing people see, before your website. Here's what a typical tune-up changes.", "ba.before": "Before", "ba.after": "After", "ba.b1": "No holiday hours, so people show up to a locked door", "ba.b2": "A few old, dark photos", "ba.b3": "No website, menu or booking link", "ba.b4": "Reviews left unanswered", "ba.a1": "Holiday hours set through New Year", "ba.a2": "Bright, current photos of the place and the food", "ba.a3": "Website, menu and booking buttons", "ba.a4": "Every review answered, in the customer's language", "ba.note": "Example listing", "pr.k": "Process", "pr.h": "Four steps. No surprises.", "pr1.t": "Free check", "pr1.d": "I look at your Google listing and website and send you a short list of what's costing you customers.", "pr2.t": "Fixed price", "pr2.d": "You get one clear price by text before any work starts.", "pr3.t": "Build and review", "pr3.d": "I build it, show it to you on your phone, and change what you want.", "pr4.t": "Live and yours", "pr4.d": "It goes live, and you own everything: domain, listing and accounts.", "pc.k": "Pricing", "pc.h": "Simple, fixed prices.", "pc.p": "No contracts. Half upfront on jobs over $300, the rest when you're happy.", "pc1.t": "Listing tune-up", "pc1.u": "one-time", "pc1.f1": "Hours, holiday hours, categories", "pc1.f2": "New photos and links", "pc1.f3": "Replies to reviews", "pc1.f4": "Optional upkeep $100/month", "pc2.t": "Website", "pc2.b": "Most popular", "pc2.u": "one page", "pc2.f1": "Designed for phones first", "pc2.f2": "Two or three languages", "pc2.f3": "Call, map and quote buttons", "pc2.f4": "Hosting and updates $60/month", "pc3.t": "Growth site", "pc3.u": "up to 5 pages", "pc3.f1": "Online booking or quotes", "pc3.f2": "Menu, gallery and reviews", "pc3.f3": "Your own domain and email", "pc3.f4": "Google listing included", "pc4.t": "Never miss a call", "pc4.u": "setup, then $120/month", "pc4.f1": "Auto text on every missed call", "pc4.f2": "Booking link and reminders", "pc4.f3": "Requests translated for you", "pc4.f4": "Review requests after each job", "pc.extra": "Also: bilingual menus or price lists $150 to $300 · social posts in two languages, 12 a month, $400/month.", "pc.cta": "Start with a free check", "pw.k": "For people", "pw.h": "Help with English paperwork.", "pw.p": "Letters, bills, forms and phone calls in English, handled in Portuguese or Spanish. Fixed price before I start, and fully confidential.", "pw1": "Letters, bills and forms", "pw1.p": "from $40", "pw2": "Phone calls: insurance, school, RMV, doctor, landlord", "pw2.p": "from $40", "pw3": "Document translation (not certified)", "pw3.p": "$30 to $50 / page", "pw.note": "I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid.", "fq.k": "FAQ", "fq.h": "Questions people ask.", "fq1.q": "Do I need to know anything technical?", "fq1.a": "No. You send photos and answer a few questions by text. I handle the rest and show you everything before it goes live.", "fq2.q": "Who owns the website?", "fq2.a": "You do. The domain, the Google listing and every account are in your name. If you ever stop working with me, everything stays yours.", "fq3.q": "How long does it take?", "fq3.a": "A listing tune-up usually takes a day. A one-page website is usually ready within a week once I have your photos and info.", "fq4.q": "Can my site be in Portuguese or Spanish?", "fq4.a": "Yes. Any mix of English, Portuguese and Spanish, with a language switch like the one on this page.", "fq5.q": "I already have a website. Can you help?", "fq5.a": "Yes. I can fix what's broken, update hours and menus, or rebuild it if it's outdated. The free check tells you which makes sense.", "ct.k": "Contact", "ct.h": "Let's get you more customers.", "ct.p": "Send your business name and I'll reply within a day with a free check of your Google listing and website.", "ct.call": "Text or WhatsApp", "ct.mail": "Email", "ct.area": "Serving all six towns, year-round", "f.name": "Your name", "f.biz": "Business name (if you have one)", "f.phone": "Phone or WhatsApp", "f.email": "Email", "f.need": "What do you need?", "f.o1": "Free Google listing check", "f.o2": "Website", "f.o3": "Missed-call text back and booking", "f.o4": "Bilingual menu or social posts", "f.o5": "Help with English paperwork", "f.o6": "Something else", "f.msg": "Message", "f.send": "Send request", "f.fine": "I reply within a day. Your details are only used to answer you.", "ft.tag": "Websites, Google listings and booking tools for Martha's Vineyard businesses.", "ft.made": "Designed and built on the island."}, "pt": {"nav.services": "Serviços", "nav.work": "Trabalhos", "nav.process": "Como funciona", "nav.pricing": "Preços", "nav.faq": "Dúvidas", "nav.cta": "Análise grátis", "hero.kicker": "Estúdio web · Martha's Vineyard", "hero.h1": "Sites e perfis no Google que trazem clientes da ilha até a sua porta.", "hero.p": "A Island Web Co cria sites rápidos e bilíngues, arruma perfis no Google e monta agendamento e respostas automáticas para negócios locais. Local, rápido, e você só paga quando estiver pronto.", "hero.cta1": "Análise grátis do seu perfil", "hero.cta2": "Ver preços", "hero.t1": "O ano todo na ilha", "hero.t2": "English · Português · Español", "hero.t3": "Pague quando estiver pronto", "mock.demo": "Demo ao vivo: resposta automática", "strip.l": "Feito para os negócios que fazem a ilha funcionar", "strip.1": "Restaurantes e cafés", "strip.2": "Construção e reformas", "strip.3": "Empresas de limpeza", "strip.4": "Salões e barbearias", "strip.5": "Lojas", "strip.6": "Pousadas e aluguéis", "sv.k": "Serviços", "sv.h": "Tudo o que você precisa para ser encontrado e receber pedidos.", "sv.p": "A maioria dos clientes decide em segundos, no celular. Essas quatro coisas decidem se ligam para você ou para o concorrente.", "sv1.t": "Ajuste do perfil no Google", "sv1.d": "Horário certo e de feriados, fotos novas, links de cardápio e agendamento, categorias certas e resposta a todas as avaliações.", "sv2.t": "Sites que funcionam no celular", "sv2.d": "Rápidos, bonitos e bilíngues, com botões de ligar e mapa, horário, cardápio ou serviços e formulário de orçamento.", "sv3.t": "Agendamento e respostas automáticas", "sv3.d": "Toda ligação perdida recebe uma mensagem com link de agendamento. Os pedidos chegam traduzidos para o seu idioma.", "sv4.t": "Cardápios e posts bilíngues", "sv4.d": "Cardápios, tabelas de preço e posts em inglês, português e espanhol, para todo cliente se sentir em casa.", "wk.k": "Modelos", "wk.h": "Como o seu site pode ficar.", "wk.p": "Modelos com empresas de exemplo. O seu leva seu nome, fotos, cardápio e avaliações de verdade.", "wk1": "Padaria e café · pedidos online, horário de feriados, vale-presente", "wk2": "Empresa de limpeza · bilíngue, orçamento, botão de ligar", "wk3": "Salão · agendamento online, lembretes, tabela de preços", "ba.k": "Perfil no Google", "ba.h": "Pequenos ajustes, mais ligações.", "ba.p": "Seu perfil no Google costuma ser a primeira coisa que as pessoas veem, antes do site. Veja o que um ajuste típico muda.", "ba.before": "Antes", "ba.after": "Depois", "ba.b1": "Sem horário de feriado, e o cliente encontra a porta fechada", "ba.b2": "Poucas fotos, velhas e escuras", "ba.b3": "Sem link de site, cardápio ou agendamento", "ba.b4": "Avaliações sem resposta", "ba.a1": "Horário de feriados até o Ano Novo", "ba.a2": "Fotos novas e claras do lugar e da comida", "ba.a3": "Botões de site, cardápio e agendamento", "ba.a4": "Toda avaliação respondida, no idioma do cliente", "ba.note": "Perfil de exemplo", "pr.k": "Processo", "pr.h": "Quatro passos. Sem surpresas.", "pr1.t": "Análise grátis", "pr1.d": "Eu analiso seu perfil no Google e seu site e te mando uma lista curta do que está te fazendo perder clientes.", "pr2.t": "Preço fechado", "pr2.d": "Você recebe um preço claro por mensagem antes de começar.", "pr3.t": "Faço e você aprova", "pr3.d": "Eu faço, te mostro no celular e mudo o que você quiser.", "pr4.t": "No ar e no seu nome", "pr4.d": "Vai ao ar, e tudo fica no seu nome: domínio, perfil e contas.", "pc.k": "Preços", "pc.h": "Preços simples e fechados.", "pc.p": "Sem contrato. Metade antes em serviços acima de $300, o resto quando você aprovar.", "pc1.t": "Ajuste do perfil", "pc1.u": "uma vez", "pc1.f1": "Horários, feriados, categorias", "pc1.f2": "Fotos e links novos", "pc1.f3": "Respostas às avaliações", "pc1.f4": "Manutenção opcional $100/mês", "pc2.t": "Site", "pc2.b": "Mais pedido", "pc2.u": "uma página", "pc2.f1": "Feito primeiro para celular", "pc2.f2": "Dois ou três idiomas", "pc2.f3": "Botões de ligar, mapa e orçamento", "pc2.f4": "Hospedagem e atualizações $60/mês", "pc3.t": "Site completo", "pc3.u": "até 5 páginas", "pc3.f1": "Agendamento ou orçamento online", "pc3.f2": "Cardápio, galeria e avaliações", "pc3.f3": "Domínio e e-mail próprios", "pc3.f4": "Perfil no Google incluso", "pc4.t": "Nunca perca uma ligação", "pc4.u": "instalação, depois $120/mês", "pc4.f1": "Mensagem automática em toda ligação perdida", "pc4.f2": "Link de agendamento e lembretes", "pc4.f3": "Pedidos traduzidos para você", "pc4.f4": "Pedido de avaliação após cada serviço", "pc.extra": "Também: cardápios ou tabelas bilíngues de $150 a $300 · posts em dois idiomas, 12 por mês, $400/mês.", "pc.cta": "Comece com uma análise grátis", "pw.k": "Para pessoas", "pw.h": "Ajuda com papelada em inglês.", "pw.p": "Cartas, contas, formulários e ligações em inglês, resolvidos em português ou espanhol. Preço fechado antes de começar e tudo em sigilo.", "pw1": "Cartas, contas e formulários", "pw1.p": "a partir de $40", "pw2": "Ligações: seguro, escola, RMV, médico, aluguel", "pw2.p": "a partir de $40", "pw3": "Tradução de documentos (não certificada)", "pw3.p": "$30 a $50 / página", "pw.note": "Não dou orientação jurídica ou de imigração e não preencho formulários de imigração. Nesses casos, indico um advogado ou assistência jurídica.", "fq.k": "Dúvidas", "fq.h": "Perguntas frequentes.", "fq1.q": "Preciso entender de tecnologia?", "fq1.a": "Não. Você manda fotos e responde algumas perguntas por mensagem. Eu cuido do resto e te mostro tudo antes de publicar.", "fq2.q": "De quem é o site?", "fq2.a": "Seu. O domínio, o perfil no Google e todas as contas ficam no seu nome. Se um dia parar de trabalhar comigo, tudo continua seu.", "fq3.q": "Quanto tempo demora?", "fq3.a": "O ajuste do perfil costuma levar um dia. Um site de uma página fica pronto em geral em uma semana, depois que recebo fotos e informações.", "fq4.q": "Meu site pode ser em português ou espanhol?", "fq4.a": "Sim. Qualquer combinação de inglês, português e espanhol, com um seletor de idioma como o desta página.", "fq5.q": "Já tenho um site. Você pode ajudar?", "fq5.a": "Sim. Posso arrumar o que está quebrado, atualizar horários e cardápios ou refazer se estiver ultrapassado. A análise grátis mostra o que vale a pena.", "ct.k": "Contato", "ct.h": "Vamos trazer mais clientes para você.", "ct.p": "Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google e do seu site.", "ct.call": "Mensagem ou WhatsApp", "ct.mail": "E-mail", "ct.area": "Atendo as seis cidades, o ano todo", "f.name": "Seu nome", "f.biz": "Nome do negócio (se tiver)", "f.phone": "Telefone ou WhatsApp", "f.email": "E-mail", "f.need": "Do que você precisa?", "f.o1": "Análise grátis do perfil no Google", "f.o2": "Site", "f.o3": "Resposta automática e agendamento", "f.o4": "Cardápio bilíngue ou posts", "f.o5": "Ajuda com papelada em inglês", "f.o6": "Outra coisa", "f.msg": "Mensagem", "f.send": "Enviar pedido", "f.fine": "Respondo em até um dia. Seus dados só são usados para te responder.", "ft.tag": "Sites, perfis no Google e agendamento para negócios de Martha's Vineyard.", "ft.made": "Criado e feito na ilha."}, "es": {"nav.services": "Servicios", "nav.work": "Trabajos", "nav.process": "Cómo funciona", "nav.pricing": "Precios", "nav.faq": "Preguntas", "nav.cta": "Revisión gratis", "hero.kicker": "Estudio web · Martha's Vineyard", "hero.h1": "Sitios web y perfiles de Google que traen clientes de la isla a tu puerta.", "hero.p": "Island Web Co crea sitios web rápidos y bilingües, arregla perfiles de Google y configura reservas y respuestas automáticas para negocios locales. Local, rápido, y solo pagas cuando está listo.", "hero.cta1": "Revisión gratis de tu perfil", "hero.cta2": "Ver precios", "hero.t1": "Todo el año en la isla", "hero.t2": "English · Português · Español", "hero.t3": "Pagas cuando está listo", "mock.demo": "Demo en vivo: respuesta automática", "strip.l": "Hecho para los negocios que mantienen viva la isla", "strip.1": "Restaurantes y cafés", "strip.2": "Construcción y reformas", "strip.3": "Empresas de limpieza", "strip.4": "Salones y barberías", "strip.5": "Tiendas", "strip.6": "Posadas y alquileres", "sv.k": "Servicios", "sv.h": "Todo lo que necesitas para que te encuentren y te reserven.", "sv.p": "La mayoría de los clientes decide en segundos, en el celular. Estas cuatro cosas deciden si te llaman a ti o al siguiente.", "sv1.t": "Ajuste del perfil de Google", "sv1.d": "Horario correcto y de días festivos, fotos nuevas, enlaces de menú y reservas, categorías correctas y respuesta a cada reseña.", "sv2.t": "Sitios que funcionan en el celular", "sv2.d": "Rápidos, limpios y bilingües, con botones de llamar y mapa, horario, menú o servicios y formulario de cotización.", "sv3.t": "Reservas y respuestas automáticas", "sv3.d": "Cada llamada perdida recibe un mensaje con enlace para reservar. Las solicitudes te llegan traducidas a tu idioma.", "sv4.t": "Menús y publicaciones bilingües", "sv4.d": "Menús, listas de precios y publicaciones en inglés, portugués y español, para que todo cliente se sienta bienvenido.", "wk.k": "Diseños de muestra", "wk.h": "Cómo podría verse tu sitio.", "wk.p": "Diseños de concepto con negocios de ejemplo. El tuyo lleva tu nombre, fotos, menú y reseñas reales.", "wk1": "Panadería y café · pedidos en línea, horario festivo, tarjetas de regalo", "wk2": "Empresa de limpieza · bilingüe, cotización, botón de llamar", "wk3": "Salón · reservas en línea, recordatorios, lista de precios", "ba.k": "Perfil de Google", "ba.h": "Pequeños ajustes, más llamadas.", "ba.p": "Tu perfil de Google suele ser lo primero que la gente ve, antes que tu sitio web. Esto es lo que cambia un ajuste típico.", "ba.before": "Antes", "ba.after": "Después", "ba.b1": "Sin horario festivo, y el cliente encuentra la puerta cerrada", "ba.b2": "Pocas fotos, viejas y oscuras", "ba.b3": "Sin enlace de sitio, menú o reservas", "ba.b4": "Reseñas sin responder", "ba.a1": "Horario festivo hasta Año Nuevo", "ba.a2": "Fotos nuevas y claras del lugar y la comida", "ba.a3": "Botones de sitio, menú y reservas", "ba.a4": "Cada reseña respondida, en el idioma del cliente", "ba.note": "Perfil de ejemplo", "pr.k": "Proceso", "pr.h": "Cuatro pasos. Sin sorpresas.", "pr1.t": "Revisión gratis", "pr1.d": "Reviso tu perfil de Google y tu sitio y te mando una lista corta de lo que te está costando clientes.", "pr2.t": "Precio fijo", "pr2.d": "Recibes un precio claro por mensaje antes de empezar.", "pr3.t": "Construyo y revisas", "pr3.d": "Lo construyo, te lo muestro en tu celular y cambio lo que quieras.", "pr4.t": "En línea y a tu nombre", "pr4.d": "Se publica, y todo queda a tu nombre: dominio, perfil y cuentas.", "pc.k": "Precios", "pc.h": "Precios simples y fijos.", "pc.p": "Sin contratos. La mitad por adelantado en trabajos de más de $300, el resto cuando estés contento.", "pc1.t": "Ajuste del perfil", "pc1.u": "pago único", "pc1.f1": "Horarios, festivos, categorías", "pc1.f2": "Fotos y enlaces nuevos", "pc1.f3": "Respuestas a reseñas", "pc1.f4": "Mantenimiento opcional $100/mes", "pc2.t": "Sitio web", "pc2.b": "Más pedido", "pc2.u": "una página", "pc2.f1": "Diseñado primero para celular", "pc2.f2": "Dos o tres idiomas", "pc2.f3": "Botones de llamar, mapa y cotización", "pc2.f4": "Hosting y actualizaciones $60/mes", "pc3.t": "Sitio completo", "pc3.u": "hasta 5 páginas", "pc3.f1": "Reservas o cotizaciones en línea", "pc3.f2": "Menú, galería y reseñas", "pc3.f3": "Dominio y correo propios", "pc3.f4": "Perfil de Google incluido", "pc4.t": "Nunca pierdas una llamada", "pc4.u": "instalación, luego $120/mes", "pc4.f1": "Mensaje automático en cada llamada perdida", "pc4.f2": "Enlace de reservas y recordatorios", "pc4.f3": "Solicitudes traducidas para ti", "pc4.f4": "Pedido de reseña después de cada trabajo", "pc.extra": "También: menús o listas de precios bilingües de $150 a $300 · publicaciones en dos idiomas, 12 al mes, $400/mes.", "pc.cta": "Empieza con una revisión gratis", "pw.k": "Para personas", "pw.h": "Ayuda con papeles en inglés.", "pw.p": "Cartas, facturas, formularios y llamadas en inglés, resueltos en español o portugués. Precio fijo antes de empezar y todo confidencial.", "pw1": "Cartas, facturas y formularios", "pw1.p": "desde $40", "pw2": "Llamadas: seguro, escuela, RMV, médico, casero", "pw2.p": "desde $40", "pw3": "Traducción de documentos (no certificada)", "pw3.p": "$30 a $50 / página", "pw.note": "No doy asesoría legal ni de inmigración y no lleno formularios de inmigración. Para eso, te recomiendo un abogado o ayuda legal.", "fq.k": "Preguntas", "fq.h": "Preguntas frecuentes.", "fq1.q": "¿Necesito saber de tecnología?", "fq1.a": "No. Me mandas fotos y respondes unas preguntas por mensaje. Yo me encargo del resto y te muestro todo antes de publicarlo.", "fq2.q": "¿De quién es el sitio?", "fq2.a": "Tuyo. El dominio, el perfil de Google y todas las cuentas quedan a tu nombre. Si algún día dejas de trabajar conmigo, todo sigue siendo tuyo.", "fq3.q": "¿Cuánto tarda?", "fq3.a": "El ajuste del perfil suele tomar un día. Un sitio de una página suele estar listo en una semana, cuando tengo tus fotos e información.", "fq4.q": "¿Mi sitio puede estar en español o portugués?", "fq4.a": "Sí. Cualquier combinación de inglés, español y portugués, con un selector de idioma como el de esta página.", "fq5.q": "Ya tengo un sitio. ¿Me puedes ayudar?", "fq5.a": "Sí. Puedo arreglar lo que está roto, actualizar horarios y menús o rehacerlo si está viejo. La revisión gratis te dice qué conviene.", "ct.k": "Contacto", "ct.h": "Consigamos más clientes para ti.", "ct.p": "Mándame el nombre de tu negocio y te respondo en un día con una revisión gratis de tu perfil de Google y tu sitio.", "ct.call": "Mensaje o WhatsApp", "ct.mail": "Correo", "ct.area": "Atiendo los seis pueblos, todo el año", "f.name": "Tu nombre", "f.biz": "Nombre del negocio (si tienes)", "f.phone": "Teléfono o WhatsApp", "f.email": "Correo electrónico", "f.need": "¿Qué necesitas?", "f.o1": "Revisión gratis del perfil de Google", "f.o2": "Sitio web", "f.o3": "Respuesta automática y reservas", "f.o4": "Menú bilingüe o publicaciones", "f.o5": "Ayuda con papeles en inglés", "f.o6": "Otra cosa", "f.msg": "Mensaje", "f.send": "Enviar solicitud", "f.fine": "Respondo en un día. Tus datos solo se usan para responderte.", "ft.tag": "Sitios web, perfiles de Google y reservas para negocios de Martha's Vineyard.", "ft.made": "Diseñado y hecho en la isla."}};
+const chat={en:[["sys","Missed call · (508) 555-0142 · 9:41 am"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: ilhapro.com/book","Auto-reply"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","For you: customer wants a move-out clean on the 30th, 3 bedrooms, Oak Bluffs.","Owner's copy"],["out","Thanks! The 30th is open. Book here: ilhapro.com/book",""]],
+pt:[["sys","Ligação perdida · (508) 555-0142 · 9:41"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: ilhapro.com/book","Resposta automática, em inglês"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","Para você: cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Traduzido para o dono"],["out","Thanks! The 30th is open. Book here: ilhapro.com/book",""]],
+es:[["sys","Llamada perdida · (508) 555-0142 · 9:41"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: ilhapro.com/book","Respuesta automática, en inglés"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","Para ti: el cliente quiere limpieza de mudanza el día 30, 3 habitaciones en Oak Bluffs.","Traducido para el dueño"],["out","Thanks! The 30th is open. Book here: ilhapro.com/book",""]]};
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ph=document.getElementById('ph');let L='en',timers=[];
 const play=()=>{timers.forEach(clearTimeout);timers=[];ph.querySelectorAll('.msg').forEach(m=>m.remove());
- const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
- chat[L].forEach((c,i)=>{const d=document.createElement('div');d.className='msg '+c[0];if(c[2]){const s=document.createElement('small');s.textContent=c[2];d.append(s)}d.append(c[1]);ph.append(d);timers.push(setTimeout(()=>d.classList.add('show'),red?0:400+i*1300))});
- if(!red)timers.push(setTimeout(play,400+chat[L].length*1300+4000))};
-const set=l=>{L=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.documentElement.lang=l==='pt'?'pt-BR':l==='es'?'es':'en';play()};
-document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.l)});
-set('en');
+ chat[L].forEach((c,i)=>{const d=document.createElement('div');d.className='msg m-'+c[0];if(c[2]){const s=document.createElement('small');s.textContent=c[2];d.append(s)}d.append(c[1]);ph.append(d);timers.push(setTimeout(()=>d.classList.add('show'),red?0:500+i*1400))});
+ if(!red)timers.push(setTimeout(play,500+chat[L].length*1400+5000))};
+const set=l=>{if(!I18N[l])l='en';L=l;const t=I18N[l];
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=t[e.dataset.i];if(v!=null)e.textContent=v});
+ document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+ document.documentElement.lang=l==='pt'?'pt-BR':l;document.getElementById('f-lang').value=l;
+ try{localStorage.setItem('iwc-lang',l)}catch(_){}play()};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.l)});
+let start='en';try{start=localStorage.getItem('iwc-lang')||''}catch(_){}
+if(!start){const n=(navigator.language||'en').slice(0,2);start=n==='pt'||n==='es'?n:'en'}
+set(start);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';red?el.classList.add('in'):io.observe(el)});
 }
 </script>
 </body></html>
