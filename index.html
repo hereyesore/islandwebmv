@@ -17,7 +17,7 @@ p{max-width:62ch;margin:0 0 1em}
 .bar{background:var(--g);color:#fff}
 .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .brand{font-weight:900;font-size:20px}.brand span{color:var(--lime)}
-.lang{display:flex;gap:6px}
+.lang{display:flex;gap:6px;flex-wrap:wrap}
 .lang button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--lime);background:none;color:var(--lime);cursor:pointer}
 .lang button.on{background:var(--lime);color:var(--g)}
 button:focus-visible,a:focus-visible{outline:3px solid var(--co);outline-offset:2px}
@@ -66,53 +66,53 @@ section{padding:clamp(40px,6vw,80px) 0}
 footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
 </style></head><body>
 <div class="bar"><div class="wrap"><div class="brand">Island Web Co <span>· Martha's Vineyard</span></div>
-<div class="lang"><button data-l="en" class="on">English</button><button data-l="pt">Português</button></div></div></div>
+<div class="lang"><button data-l="en" class="on">English</button><button data-l="pt">Português</button><button data-l="es">Español</button></div></div></div>
 
 <div class="hero"><div class="wrap">
 <div>
-<h1 data-en="Get found, get booked, never miss a customer" data-pt="Seja encontrado, receba pedidos e nunca perca um cliente"></h1>
-<p data-en="I fix Google listings, build simple websites and set up booking and auto-reply tools for island businesses. In English, Portuguese and Spanish. Local, fast, and you only pay when it's done." data-pt="Arrumo perfis no Google, faço sites simples e monto agendamento e resposta automática para negócios da ilha. Em inglês, português e espanhol. Local, rápido, e você só paga quando estiver pronto."></p>
-<div class="cta"><a href="#contact" data-en="Get a free check of your listing" data-pt="Análise grátis do seu perfil"></a><a href="#prices" data-en="See prices" data-pt="Ver preços"></a></div>
+<h1 data-en="Get found, get booked, never miss a customer" data-es="Que te encuentren, que te reserven, no pierdas ningún cliente" data-pt="Seja encontrado, receba pedidos e nunca perca um cliente"></h1>
+<p data-en="I fix Google listings, build simple websites and set up booking and auto-reply tools for island businesses. In English, Portuguese and Spanish. Local, fast, and you only pay when it's done." data-es="Arreglo perfiles de Google, hago sitios web sencillos y configuro reservas y respuestas automáticas para negocios de la isla. En inglés, español y portugués. Local, rápido, y solo pagas cuando está listo." data-pt="Arrumo perfis no Google, faço sites simples e monto agendamento e resposta automática para negócios da ilha. Em inglês, português e espanhol. Local, rápido, e você só paga quando estiver pronto."></p>
+<div class="cta"><a href="#contact" data-en="Get a free check of your listing" data-es="Revisión gratis de tu perfil" data-pt="Análise grátis do seu perfil"></a><a href="#prices" data-en="See prices" data-es="Ver precios" data-pt="Ver preços"></a></div>
 </div>
-<div><div class="phone" id="ph"><div class="top" data-en="Demo: missed-call text back" data-pt="Demo: resposta automática"></div></div>
-<p class="cap" data-en="What your customer and you see when you can't pick up." data-pt="O que o cliente e você veem quando você não pode atender."></p></div>
+<div><div class="phone" id="ph"><div class="top" data-en="Demo: missed-call text back" data-es="Demo: respuesta automática" data-pt="Demo: resposta automática"></div></div>
+<p class="cap" data-en="What your customer and you see when you can't pick up." data-es="Lo que ven tu cliente y tú cuando no puedes contestar." data-pt="O que o cliente e você veem quando você não pode atender."></p></div>
 </div></div>
 
 <section id="prices"><div class="wrap">
-<h2 data-en="For businesses" data-pt="Para negócios"></h2>
+<h2 data-en="For businesses" data-es="Para negocios" data-pt="Para negócios"></h2>
 <div class="grid">
-<div class="card"><h3 data-en="Google listing fix" data-pt="Ajuste do perfil no Google"></h3><p data-en="Correct and holiday hours, photos, menu or services link, categories, and replies to reviews." data-pt="Horário certo e de feriados, fotos, link do cardápio ou serviços, categorias e respostas às avaliações."></p><div class="pr" data-en="$150 · upkeep $100/month" data-pt="$150 · manutenção $100/mês"></div></div>
-<div class="card"><h3 data-en="One-page website" data-pt="Site de uma página"></h3><p data-en="Mobile-first, English and Portuguese, call and map buttons, hours, menu or services, quote form." data-pt="Feito para celular, inglês e português, botões de ligar e mapa, horário, cardápio ou serviços, formulário de orçamento."></p><div class="pr" data-en="$600 · hosting and updates $60/month" data-pt="$600 · hospedagem e atualizações $60/mês"></div></div>
-<div class="card"><h3 data-en="Bigger website" data-pt="Site maior"></h3><p data-en="Up to 5 pages with booking or online quotes. Your domain stays in your name." data-pt="Até 5 páginas com agendamento ou orçamento online. O domínio fica no seu nome."></p><div class="pr" data-en="$1,200 to $1,500" data-pt="$1.200 a $1.500"></div></div>
-<div class="card"><h3 data-en="Missed-call text back + booking" data-pt="Resposta automática + agendamento"></h3><p data-en="Every missed call gets a text and a booking link. Quote requests reach you translated." data-pt="Toda ligação perdida recebe uma mensagem e um link para agendar. Pedidos de orçamento chegam traduzidos."></p><div class="pr" data-en="$400 setup · $120/month" data-pt="$400 instalação · $120/mês"></div></div>
-<div class="card"><h3 data-en="Bilingual menu or price list" data-pt="Cardápio ou tabela bilíngue"></h3><p data-en="Print and online, English and Portuguese or Spanish." data-pt="Impresso e online, inglês e português ou espanhol."></p><div class="pr" data-en="$150 to $300" data-pt="$150 a $300"></div></div>
-<div class="card"><h3 data-en="Social posts in two languages" data-pt="Posts em dois idiomas"></h3><p data-en="12 posts a month for Instagram and Facebook." data-pt="12 posts por mês para Instagram e Facebook."></p><div class="pr" data-en="$400/month" data-pt="$400/mês"></div></div>
+<div class="card"><h3 data-en="Google listing fix" data-es="Arreglo del perfil de Google" data-pt="Ajuste do perfil no Google"></h3><p data-en="Correct and holiday hours, photos, menu or services link, categories, and replies to reviews." data-es="Horario correcto y de días festivos, fotos, enlace al menú o servicios, categorías y respuestas a reseñas." data-pt="Horário certo e de feriados, fotos, link do cardápio ou serviços, categorias e respostas às avaliações."></p><div class="pr" data-en="$150 · upkeep $100/month" data-es="$150 · mantenimiento $100/mes" data-pt="$150 · manutenção $100/mês"></div></div>
+<div class="card"><h3 data-en="One-page website" data-es="Sitio web de una página" data-pt="Site de uma página"></h3><p data-en="Mobile-first, English and Portuguese, call and map buttons, hours, menu or services, quote form." data-es="Hecho para el celular, en inglés y español o portugués, botones de llamar y mapa, horario, menú o servicios, formulario de cotización." data-pt="Feito para celular, inglês e português, botões de ligar e mapa, horário, cardápio ou serviços, formulário de orçamento."></p><div class="pr" data-en="$600 · hosting and updates $60/month" data-es="$600 · hosting y actualizaciones $60/mes" data-pt="$600 · hospedagem e atualizações $60/mês"></div></div>
+<div class="card"><h3 data-en="Bigger website" data-es="Sitio web más grande" data-pt="Site maior"></h3><p data-en="Up to 5 pages with booking or online quotes. Your domain stays in your name." data-es="Hasta 5 páginas con reservas o cotizaciones en línea. El dominio queda a tu nombre." data-pt="Até 5 páginas com agendamento ou orçamento online. O domínio fica no seu nome."></p><div class="pr" data-en="$1,200 to $1,500" data-es="$1,200 a $1,500" data-pt="$1.200 a $1.500"></div></div>
+<div class="card"><h3 data-en="Missed-call text back + booking" data-es="Respuesta automática + reservas" data-pt="Resposta automática + agendamento"></h3><p data-en="Every missed call gets a text and a booking link. Quote requests reach you translated." data-es="Cada llamada perdida recibe un mensaje y un enlace para reservar. Las solicitudes de cotización te llegan traducidas." data-pt="Toda ligação perdida recebe uma mensagem e um link para agendar. Pedidos de orçamento chegam traduzidos."></p><div class="pr" data-en="$400 setup · $120/month" data-es="$400 instalación · $120/mes" data-pt="$400 instalação · $120/mês"></div></div>
+<div class="card"><h3 data-en="Bilingual menu or price list" data-es="Menú o lista de precios bilingüe" data-pt="Cardápio ou tabela bilíngue"></h3><p data-en="Print and online, English and Portuguese or Spanish." data-es="Impreso y en línea, en inglés y español o portugués." data-pt="Impresso e online, inglês e português ou espanhol."></p><div class="pr" data-en="$150 to $300" data-es="$150 a $300" data-pt="$150 a $300"></div></div>
+<div class="card"><h3 data-en="Social posts in two languages" data-es="Publicaciones en dos idiomas" data-pt="Posts em dois idiomas"></h3><p data-en="12 posts a month for Instagram and Facebook." data-es="12 publicaciones al mes para Instagram y Facebook." data-pt="12 posts por mês para Instagram e Facebook."></p><div class="pr" data-en="$400/month" data-es="$400/mes" data-pt="$400/mês"></div></div>
 </div>
-<h3 style="margin-top:36px" data-en="How it works" data-pt="Como funciona"></h3>
+<h3 style="margin-top:36px" data-en="How it works" data-es="Cómo funciona" data-pt="Como funciona"></h3>
 <div class="steps">
-<div data-en="I check your Google listing and website for free and send you what's wrong." data-pt="Eu analiso seu perfil no Google e seu site de graça e te mando o que está errado."></div>
-<div data-en="You get a fixed price by text before I start." data-pt="Você recebe um preço fechado por mensagem antes de eu começar."></div>
-<div data-en="I do the work and show you. Half upfront for jobs over $300, the rest when it's done." data-pt="Eu faço e te mostro. Metade antes para serviços acima de $300, o resto quando estiver pronto."></div>
-<div data-en="You own everything: your domain, your listing, your accounts." data-pt="Tudo fica no seu nome: domínio, perfil e contas."></div>
+<div data-en="I check your Google listing and website for free and send you what's wrong." data-es="Reviso gratis tu perfil de Google y tu sitio web y te digo qué está mal." data-pt="Eu analiso seu perfil no Google e seu site de graça e te mando o que está errado."></div>
+<div data-en="You get a fixed price by text before I start." data-es="Recibes un precio fijo por mensaje antes de empezar." data-pt="Você recebe um preço fechado por mensagem antes de eu começar."></div>
+<div data-en="I do the work and show you. Half upfront for jobs over $300, the rest when it's done." data-es="Hago el trabajo y te lo muestro. La mitad por adelantado en trabajos de más de $300, el resto al terminar." data-pt="Eu faço e te mostro. Metade antes para serviços acima de $300, o resto quando estiver pronto."></div>
+<div data-en="You own everything: your domain, your listing, your accounts." data-es="Todo queda a tu nombre: dominio, perfil y cuentas." data-pt="Tudo fica no seu nome: domínio, perfil e contas."></div>
 </div>
 </div></section>
 
 <section class="lang-sec"><div class="wrap">
-<h2 data-en="For people: help with English paperwork" data-pt="Para pessoas: ajuda com papelada em inglês"></h2>
+<h2 data-en="For people: help with English paperwork" data-es="Para personas: ayuda con papeles en inglés" data-pt="Para pessoas: ajuda com papelada em inglês"></h2>
 <div class="grid">
-<div class="card"><h3 data-en="Letters, bills and forms" data-pt="Cartas, contas e formulários"></h3><div class="pr" data-en="from $40 per task" data-pt="a partir de $40 por tarefa"></div></div>
-<div class="card"><h3 data-en="Phone calls for you" data-pt="Ligações por você"></h3><p data-en="Insurance, school, RMV, doctor's office, landlord." data-pt="Seguro, escola, RMV, consultório, aluguel."></p><div class="pr" data-en="from $40" data-pt="a partir de $40"></div></div>
-<div class="card"><h3 data-en="Document translation" data-pt="Tradução de documentos"></h3><p data-en="Not certified." data-pt="Não certificada."></p><div class="pr" data-en="$30 to $50 per page" data-pt="$30 a $50 por página"></div></div>
+<div class="card"><h3 data-en="Letters, bills and forms" data-es="Cartas, facturas y formularios" data-pt="Cartas, contas e formulários"></h3><div class="pr" data-en="from $40 per task" data-es="desde $40 por trámite" data-pt="a partir de $40 por tarefa"></div></div>
+<div class="card"><h3 data-en="Phone calls for you" data-es="Llamadas por ti" data-pt="Ligações por você"></h3><p data-en="Insurance, school, RMV, doctor's office, landlord." data-es="Seguro, escuela, RMV, consultorio médico, casero." data-pt="Seguro, escola, RMV, consultório, aluguel."></p><div class="pr" data-en="from $40" data-es="desde $40" data-pt="a partir de $40"></div></div>
+<div class="card"><h3 data-en="Document translation" data-es="Traducción de documentos" data-pt="Tradução de documentos"></h3><p data-en="Not certified." data-es="No certificada." data-pt="Não certificada."></p><div class="pr" data-en="$30 to $50 per page" data-es="$30 a $50 por página" data-pt="$30 a $50 por página"></div></div>
 </div>
-<p class="note" style="margin-top:18px" data-en="I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid. Everything you share stays private." data-pt="Não dou orientação jurídica ou de imigração e não preencho formulários de imigração. Nesses casos, indico um advogado ou assistência jurídica. Tudo o que você compartilhar fica em sigilo."></p>
+<p class="note" style="margin-top:18px" data-en="I don't give legal or immigration advice and don't fill in immigration forms. For those, I'll point you to a lawyer or legal aid. Everything you share stays private." data-es="No doy asesoría legal ni de inmigración y no lleno formularios de inmigración. Para eso, te recomiendo un abogado o ayuda legal. Todo lo que compartas es confidencial." data-pt="Não dou orientação jurídica ou de imigração e não preencho formulários de imigração. Nesses casos, indico um advogado ou assistência jurídica. Tudo o que você compartilhar fica em sigilo."></p>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap cgrid">
 <div>
-<h2 data-en="Get in touch" data-pt="Fale comigo"></h2>
-<p data-en="Send your business name and I'll reply with a free check of your Google listing within a day." data-pt="Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google."></p>
+<h2 data-en="Get in touch" data-es="Contáctame" data-pt="Fale comigo"></h2>
+<p data-en="Send your business name and I'll reply with a free check of your Google listing within a day." data-es="Mándame el nombre de tu negocio y te respondo en un día con una revisión gratis de tu perfil de Google." data-pt="Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google."></p>
 <div class="big"><a href="https://wa.me/15082122496">508-212-2496</a></div>
-<p class="sub"><a href="https://wa.me/15082122496">WhatsApp</a> · <a href="sms:+15082122496" data-en="Text me" data-pt="Mandar mensagem"></a></p>
+<p class="sub"><a href="https://wa.me/15082122496">WhatsApp</a> · <a href="sms:+15082122496" data-en="Text me" data-es="Mándame un mensaje" data-pt="Mandar mensagem"></a></p>
 <div class="big mail"><a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></div>
 </div>
 <form class="cform" action="https://formsubmit.co/contact@islandwebmv.com" method="POST">
@@ -120,15 +120,15 @@ footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
 <input type="hidden" name="_next" value="https://islandwebmv.com/thanks.html">
 <input type="hidden" name="_template" value="table">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<label for="f-name" data-en="Your name" data-pt="Seu nome"></label><input id="f-name" name="name" required autocomplete="name">
-<label for="f-biz" data-en="Business name (if you have one)" data-pt="Nome do negócio (se tiver)"></label><input id="f-biz" name="business" autocomplete="organization">
-<label for="f-phone" data-en="Phone or WhatsApp" data-pt="Telefone ou WhatsApp"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
-<label for="f-email" data-en="Email" data-pt="E-mail"></label><input id="f-email" name="email" type="email" autocomplete="email">
-<label for="f-need" data-en="What do you need?" data-pt="Do que você precisa?"></label>
-<select id="f-need" name="service"><option data-en="Free Google listing check" data-pt="Análise grátis do perfil no Google"></option><option data-en="Website" data-pt="Site"></option><option data-en="Missed-call text back and booking" data-pt="Resposta automática e agendamento"></option><option data-en="Social media posts" data-pt="Posts para redes sociais"></option><option data-en="Help with English paperwork" data-pt="Ajuda com papelada em inglês"></option><option data-en="Something else" data-pt="Outra coisa"></option></select>
-<label for="f-msg" data-en="Message" data-pt="Mensagem"></label><textarea id="f-msg" name="message" rows="4"></textarea>
-<button type="submit" data-en="Send" data-pt="Enviar"></button>
-<p class="fine" data-en="I reply within a day. Your details are only used to answer you." data-pt="Respondo em até um dia. Seus dados só são usados para te responder."></p>
+<label for="f-name" data-en="Your name" data-es="Tu nombre" data-pt="Seu nome"></label><input id="f-name" name="name" required autocomplete="name">
+<label for="f-biz" data-en="Business name (if you have one)" data-es="Nombre del negocio (si tienes)" data-pt="Nome do negócio (se tiver)"></label><input id="f-biz" name="business" autocomplete="organization">
+<label for="f-phone" data-en="Phone or WhatsApp" data-es="Teléfono o WhatsApp" data-pt="Telefone ou WhatsApp"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+<label for="f-email" data-en="Email" data-es="Correo electrónico" data-pt="E-mail"></label><input id="f-email" name="email" type="email" autocomplete="email">
+<label for="f-need" data-en="What do you need?" data-es="¿Qué necesitas?" data-pt="Do que você precisa?"></label>
+<select id="f-need" name="service"><option data-en="Free Google listing check" data-es="Revisión gratis del perfil de Google" data-pt="Análise grátis do perfil no Google"></option><option data-en="Website" data-es="Sitio web" data-pt="Site"></option><option data-en="Missed-call text back and booking" data-es="Respuesta automática y reservas" data-pt="Resposta automática e agendamento"></option><option data-en="Social media posts" data-es="Publicaciones para redes sociales" data-pt="Posts para redes sociais"></option><option data-en="Help with English paperwork" data-es="Ayuda con papeles en inglés" data-pt="Ajuda com papelada em inglês"></option><option data-en="Something else" data-es="Otra cosa" data-pt="Outra coisa"></option></select>
+<label for="f-msg" data-en="Message" data-es="Mensaje" data-pt="Mensagem"></label><textarea id="f-msg" name="message" rows="4"></textarea>
+<button type="submit" data-en="Send" data-es="Enviar" data-pt="Enviar"></button>
+<p class="fine" data-en="I reply within a day. Your details are only used to answer you." data-es="Respondo en un día. Tus datos solo se usan para responderte." data-pt="Respondo em até um dia. Seus dados só são usados para te responder."></p>
 </form>
 </div></section>
 <footer><div class="wrap">Island Web Co · Fernando · islandwebmv.com · Martha's Vineyard, MA · English · Português · Español</div></footer>
@@ -137,13 +137,14 @@ footer{background:#002a24;color:#9fb4ac;font-size:13px;padding:20px 0}
 {
 let L='en';
 const chat={en:[["sys","Missed call · (508) 555-0142 · 9:41 am"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book",""],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para você: Cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Translated for the owner"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]],
+es:[["sys","Llamada perdida · (508) 555-0142 · 9:41"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book","Enviado en inglés al cliente"],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para ti: El cliente quiere limpieza de mudanza el día 30, 3 habitaciones en Oak Bluffs.","Traducido para el dueño"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]],
 pt:[["sys","Ligação perdida · (508) 555-0142 · 9:41"],["out","Hi, this is Ilha Pro Cleaning. Sorry we missed you, we're on a job. What can we help with? You can also book here: ilhapro.com/book","Enviado em inglês para o cliente"],["in","Hi! I need a move-out clean on the 30th, 3 bedrooms in Oak Bluffs."],["pt","Para você: Cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Traduzido para o dono"],["out","Thanks! We have the 30th open. Booking link: ilhapro.com/book",""]]};
 const ph=document.getElementById('ph');let timers=[];
 const play=()=>{timers.forEach(clearTimeout);timers=[];ph.querySelectorAll('.msg').forEach(m=>m.remove());
  const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
  chat[L].forEach((c,i)=>{const d=document.createElement('div');d.className='msg '+c[0];if(c[2]){const s=document.createElement('small');s.textContent=c[2];d.append(s)}d.append(c[1]);ph.append(d);timers.push(setTimeout(()=>d.classList.add('show'),red?0:400+i*1300))});
  if(!red)timers.push(setTimeout(play,400+chat[L].length*1300+4000))};
-const set=l=>{L=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.documentElement.lang=l==='pt'?'pt-BR':'en';play()};
+const set=l=>{L=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.documentElement.lang=l==='pt'?'pt-BR':l==='es'?'es':'en';play()};
 document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.l)});
 set('en');
 }
