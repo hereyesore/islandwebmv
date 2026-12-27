@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Island Turnovers · Rental cleanings on Martha's Vineyard</title>
+<meta name="description" content="Rental cleanings between guests on Martha's Vineyard. Owners: tell us when guests leave and arrive. Cleaners: sign up to get turnover jobs near you. English, Português, Español.">
+<link rel="canonical" href="https://islandwebmv.com/cleaning/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sky:#cfe6ef;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(36px,5.2vw,60px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:pointer}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;text-align:center}
+.btn.p{background:var(--co);color:#fff;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:var(--co2)}
+.btn.l{background:var(--lime);color:var(--g)}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,6vw,80px) 0 clamp(40px,6vw,84px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.hero p.lead{font-size:18px;color:#d5e9df;max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative}
+.art svg.scene{width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.ready{position:absolute;right:-6px;bottom:-18px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 16px;box-shadow:var(--sh);width:min(250px,62%)}
+.ready b{display:flex;align-items:center;gap:8px;font:800 16px "Plus Jakarta Sans",sans-serif}
+.ready b i{width:24px;height:24px;border-radius:50%;background:#1fa463;color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px;flex:none}
+.ready span{font-size:13px;color:var(--mut)}
+.ready .ph{display:flex;gap:6px;margin-top:8px}.ready .ph div{flex:1;height:38px;border-radius:8px}
+.job{position:absolute;left:-6px;top:18px;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;box-shadow:var(--sh);font-size:13px;max-width:60%}
+.job b{display:block;font-size:14px}
+section.band{padding:clamp(48px,7vw,92px) 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.side{border-radius:24px;padding:clamp(22px,3vw,34px);background:#fff;box-shadow:var(--sh)}
+.side.c{background:var(--lime)}
+.side .tag{font-weight:700;font-size:14px;color:var(--co2)}
+.side.c .tag{color:var(--g)}
+.side ol{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:14px}
+.side li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.side li i{width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:800 15px "Plus Jakarta Sans";font-style:normal}
+.side li b{display:block}
+.side li span{color:var(--mut);font-size:15px}
+.forms{background:var(--g2);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 22px}
+.tabs button{font:700 16px "Plus Jakarta Sans",sans-serif;min-height:50px;padding:0 22px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:var(--g)}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px}
+form[hidden]{display:none}
+form h3{grid-column:1/-1;font-size:22px;margin:0}
+form .sub{grid-column:1/-1;color:var(--mut);margin:-8px 0 0}
+.f{display:grid;gap:6px;align-content:start}
+.f.w,.w{grid-column:1/-1}
+label,.lab{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid var(--ln);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;background:#f6f9f7;border:1.5px solid var(--ln);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.chips input{width:18px;height:18px;min-height:0;padding:0;accent-color:var(--g)}
+.chips label:has(input:checked){background:var(--lime);border-color:var(--g3)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.err{grid-column:1/-1;color:var(--co2);font-weight:600;margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:pointer;font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.art{margin:0 6px 20px}}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn{width:100%}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#e6f5c8"/><path d="M11 41c7-6 14-6 21 0s14 6 21 0" stroke="#00463c" stroke-width="5.5" fill="none" stroke-linecap="round"/><path d="M11 50c7-6 14-6 21 0s14 6 21 0" stroke="#00463c" stroke-width="5.5" fill="none" stroke-linecap="round" opacity=".35"/><circle cx="42" cy="21" r="8" fill="#ff6f59"/></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/cleaning/"><svg><use href="#i-logo"/></svg><span>Island Turnovers<small data-i="by">by Island Web Co</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<div>
+<span class="kick" data-i="kick">Rental cleanings · Martha's Vineyard</span>
+<h1 data-i="h1">Your rental cleaned between guests. Photos when it's ready.</h1>
+<p class="lead" data-i="lead">Tell us when guests leave and when the next ones arrive. We send a local cleaner we know, and you get photos when the house is ready. Cleaners looking for work can sign up too.</p>
+<div class="ctas">
+<a class="btn p" href="#forms" data-go="owner" data-i="cta1">I need a cleaning</a>
+<a class="btn o" href="#forms" data-go="cleaner" data-i="cta2">I'm a cleaner looking for work</a>
+</div>
+</div>
+<div class="art" aria-hidden="true">
+<svg class="scene" viewBox="0 0 560 400">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ec"/><stop offset="1" stop-color="#eaf5f2"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa7c2"/><stop offset="1" stop-color="#2f7f9c"/></linearGradient></defs>
+<rect width="560" height="400" fill="url(#sk)"/>
+<circle cx="452" cy="78" r="34" fill="#fff4d6"/>
+<path d="M0 238 Q140 222 280 236 T560 230 V280 H0Z" fill="url(#sea)"/>
+<path d="M0 262 Q140 250 280 262 T560 258 V400 H0Z" fill="#e9dcc0"/>
+<path d="M0 300 Q160 284 300 300 T560 296 V400 H0Z" fill="#8fbf7a"/>
+<path d="M0 330 Q180 316 330 332 T560 326 V400 H0Z" fill="#6ea85e"/>
+<g>
+<polygon points="118,190 250,104 382,190" fill="#5b6475"/>
+<polygon points="250,104 382,190 382,196 250,110" fill="#475061"/>
+<rect x="134" y="186" width="232" height="124" fill="#b9b2a2"/>
+<rect x="134" y="186" width="232" height="10" fill="#9e9787"/>
+<g fill="none" stroke="#a7a090" stroke-width="2">
+<path d="M134 210 H366 M134 232 H366 M134 254 H366 M134 276 H366 M134 298 H366"/></g>
+<rect x="300" y="128" width="26" height="46" fill="#7a5a4a"/><rect x="296" y="122" width="34" height="8" fill="#5e4438"/>
+<rect x="226" y="236" width="48" height="74" fill="#00463c"/><circle cx="264" cy="276" r="3" fill="#e6f5c8"/>
+<rect x="222" y="232" width="56" height="6" fill="#fff"/>
+<g fill="#fff"><rect x="156" y="216" width="46" height="44"/><rect x="298" y="216" width="46" height="44"/><rect x="230" y="140" width="40" height="34"/></g>
+<g fill="#cfe6ef"><rect x="160" y="220" width="18" height="17"/><rect x="180" y="220" width="18" height="17"/><rect x="160" y="239" width="18" height="17"/><rect x="180" y="239" width="18" height="17"/>
+<rect x="302" y="220" width="18" height="17"/><rect x="322" y="220" width="18" height="17"/><rect x="302" y="239" width="18" height="17"/><rect x="322" y="239" width="18" height="17"/>
+<rect x="234" y="144" width="15" height="12"/><rect x="251" y="144" width="15" height="12"/><rect x="234" y="158" width="15" height="12"/><rect x="251" y="158" width="15" height="12"/></g>
+<rect x="150" y="260" width="58" height="6" fill="#00463c"/><rect x="292" y="260" width="58" height="6" fill="#00463c"/>
+<path d="M150 266 q8 10 16 0 q8 10 16 0 q8 10 16 0 q5 6 10 0" fill="#ff8f7d"/>
+<path d="M292 266 q8 10 16 0 q8 10 16 0 q8 10 16 0 q5 6 10 0" fill="#ff8f7d"/>
+<ellipse cx="250" cy="314" rx="140" ry="8" fill="#4f8a43" opacity=".5"/>
+</g>
+<g><rect x="402" y="262" width="44" height="34" rx="4" fill="#fff"/><rect x="402" y="262" width="44" height="8" rx="3" fill="#e6f5c8"/><path d="M412 280 h24 M412 287 h18" stroke="#9db4ab" stroke-width="3"/>
+<rect x="452" y="270" width="30" height="26" rx="4" fill="#ff6f59"/><rect x="458" y="264" width="18" height="8" rx="3" fill="#f25540"/>
+<ellipse cx="442" cy="298" rx="46" ry="5" fill="#4f8a43" opacity=".5"/></g>
+<path d="M60 120 q10 -8 20 0 q10 -8 20 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M500 150 q8 -6 16 0 q8 -6 16 0" stroke="#fff" stroke-width="3" fill="none"/>
+</svg>
+<div class="job"><b data-i="art.job">Sat · out 10 AM, in 4 PM</b><span data-i="art.job2">Cleaner on the way</span></div>
+<div class="ready"><b><i>✓</i><span data-i="art.ready">Ready for guests</span></b><span data-i="art.done">Finished 2:40 PM · 6 photos</span>
+<div class="ph"><div style="background:#e9e3d6"></div><div style="background:#cfe6ef"></div><div style="background:#f3d6cf"></div></div></div>
+</div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+<h2 data-i="how.h">How it works</h2>
+<p style="color:var(--mut);max-width:60ch" data-i="how.p">Two simple sides: owners who need houses turned over between guests, and island cleaners who want the work.</p>
+<div class="two">
+<div class="side">
+<div class="tag" data-i="o.tag">For owners and property managers</div>
+<ol>
+<li><i>1</i><div><b data-i="o1">Tell us your dates</b><span data-i="o1d">When guests check out and when the next ones arrive. One house or many.</span></div></li>
+<li><i>2</i><div><b data-i="o2">We send a cleaner we know</b><span data-i="o2d">Someone local we've met and checked, who works in your town.</span></div></li>
+<li><i>3</i><div><b data-i="o3">Get photos when it's ready</b><span data-i="o3d">Rooms photographed, problems reported, like a broken lamp or missing towels.</span></div></li>
+</ol>
+<a class="btn p" href="#forms" data-go="owner" data-i="cta1">I need a cleaning</a>
+</div>
+<div class="side c">
+<div class="tag" data-i="c.tag">For cleaners</div>
+<ol>
+<li><i>1</i><div><b data-i="c1">Sign up in your language</b><span data-i="c1d">English, Português or Español. Tell us your towns and the days you're free.</span></div></li>
+<li><i>2</i><div><b data-i="c2">We meet you first</b><span data-i="c2d">A quick call or meeting before your first job, so owners can trust you.</span></div></li>
+<li><i>3</i><div><b data-i="c3">Get jobs near you</b><span data-i="c3d">We send turnover jobs that fit your schedule. You say yes or no to each one.</span></div></li>
+</ol>
+<a class="btn" style="background:var(--g);color:#fff" href="#forms" data-go="cleaner" data-i="cta2">I'm a cleaner looking for work</a>
+</div>
+</div>
+</div></section>
+
+<section class="band forms" id="forms"><div class="wrap">
+<h2 data-i="f.h">Sign up</h2>
+<p style="color:#d5e9df;max-width:60ch" data-i="f.p">It takes about 2 minutes. We'll text or call you within a day.</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="tab-owner" aria-controls="form-owner" aria-selected="true" data-tab="owner" data-i="t1">I need a cleaning</button>
+<button role="tab" id="tab-cleaner" aria-controls="form-cleaner" aria-selected="false" data-tab="cleaner" data-i="t2">I'm a cleaner</button>
+</div>
+
+<form id="form-owner" role="tabpanel" aria-labelledby="tab-owner" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Island Turnovers: new OWNER request">
+<input type="hidden" name="from_name" value="Island Turnovers">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="form" value="Owner">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<h3 data-i="fo.h">Tell us about your rental</h3>
+<div class="f"><label for="o-name" data-i="name">Your name</label><input id="o-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="o-phone" data-i="phone">Phone or WhatsApp</label><input id="o-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="o-email" data-i="email">Email</label><input id="o-email" name="email" type="email" autocomplete="email"></div>
+<div class="f"><label for="o-town" data-i="town">Town</label><select id="o-town" name="town" required>
+<option value="" data-i="pick">Choose one</option><option>Oak Bluffs</option><option>Edgartown</option><option>Vineyard Haven (Tisbury)</option><option>West Tisbury</option><option>Chilmark</option><option>Aquinnah</option></select></div>
+<div class="f"><label for="o-houses" data-i="houses">How many houses?</label><select id="o-houses" name="houses"><option>1</option><option>2</option><option>3–5</option><option>6+</option></select></div>
+<div class="f"><label for="o-beds" data-i="beds">Bedrooms <span class="opt" data-i="optional">(optional)</span></label><input id="o-beds" name="bedrooms" inputmode="numeric"></div>
+<div class="f"><label for="o-book" data-i="book">Where do guests book?</label><select id="o-book" name="booked_on">
+<option>Airbnb</option><option>VRBO</option><option value="Directly with me" data-i="book3">Directly with me</option><option value="A rental agency" data-i="book4">A rental agency</option><option value="Other" data-i="book5">Other</option></select></div>
+<div class="f"><label for="o-date" data-i="next">Next cleaning date <span class="opt" data-i="optional">(optional)</span></label><input id="o-date" name="next_cleaning" type="date"></div>
+<div class="f"><label for="o-out" data-i="out">Guests check out at</label><input id="o-out" name="checkout_time" type="time" value="10:00"></div>
+<div class="f"><label for="o-in" data-i="in">Next guests arrive at</label><input id="o-in" name="checkin_time" type="time" value="16:00"></div>
+<div class="f w"><label for="o-msg" data-i="omsg">Anything we should know? <span class="opt" data-i="optional">(optional)</span></label><textarea id="o-msg" name="message" data-ph="omsg.ph" placeholder="Linens on site, lockbox, pets, laundry, how often you need cleanings…"></textarea></div>
+<div class="w"><button class="btn p" type="submit" data-i="send">Send</button></div>
+<p class="fine w" data-i="fine">We only use your details to reply to you.</p>
+</form>
+
+<form id="form-cleaner" role="tabpanel" aria-labelledby="tab-cleaner" action="https://api.web3forms.com/submit" method="POST" hidden>
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Island Turnovers: new CLEANER sign-up">
+<input type="hidden" name="from_name" value="Island Turnovers">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="form" value="Cleaner">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="hidden" name="towns" data-from="c-towns">
+<input type="hidden" name="languages_spoken" data-from="c-langs">
+<input type="hidden" name="days_free" data-from="c-days">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<h3 data-i="fc.h">Sign up for cleaning jobs</h3>
+<div class="f"><label for="c-name" data-i="name">Your name</label><input id="c-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="c-phone" data-i="phone">Phone or WhatsApp</label><input id="c-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f w"><label for="c-email" data-i="email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+<div class="f w"><span class="lab" id="l-towns" data-i="ctowns">Towns you can work in</span><div class="chips" id="c-towns" role="group" aria-labelledby="l-towns">
+<label><input type="checkbox" value="Oak Bluffs">Oak Bluffs</label><label><input type="checkbox" value="Edgartown">Edgartown</label><label><input type="checkbox" value="Vineyard Haven">Vineyard Haven</label><label><input type="checkbox" value="West Tisbury">West Tisbury</label><label><input type="checkbox" value="Chilmark">Chilmark</label><label><input type="checkbox" value="Aquinnah">Aquinnah</label></div></div>
+<div class="f w"><span class="lab" id="l-langs" data-i="clangs">Languages you speak</span><div class="chips" id="c-langs" role="group" aria-labelledby="l-langs">
+<label><input type="checkbox" value="English">English</label><label><input type="checkbox" value="Português">Português</label><label><input type="checkbox" value="Español">Español</label></div></div>
+<div class="f w"><span class="lab" id="l-days" data-i="cdays">Days you're usually free</span><div class="chips" id="c-days" role="group" aria-labelledby="l-days">
+<label><input type="checkbox" value="Mon"><span data-i="d1">Mon</span></label><label><input type="checkbox" value="Tue"><span data-i="d2">Tue</span></label><label><input type="checkbox" value="Wed"><span data-i="d3">Wed</span></label><label><input type="checkbox" value="Thu"><span data-i="d4">Thu</span></label><label><input type="checkbox" value="Fri"><span data-i="d5">Fri</span></label><label><input type="checkbox" value="Sat"><span data-i="d6">Sat</span></label><label><input type="checkbox" value="Sun"><span data-i="d7">Sun</span></label></div></div>
+<div class="f"><label for="c-car" data-i="car">Do you have a car?</label><select id="c-car" name="has_car"><option value="Yes" data-i="yes">Yes</option><option value="No" data-i="no">No</option></select></div>
+<div class="f"><label for="c-sup" data-i="sup">Do you have your own supplies?</label><select id="c-sup" name="own_supplies"><option value="Yes" data-i="yes">Yes</option><option value="Some" data-i="some">Some</option><option value="No" data-i="no">No</option></select></div>
+<div class="f"><label for="c-exp" data-i="exp">Cleaning experience</label><select id="c-exp" name="experience"><option value="New to it" data-i="e1">New to it</option><option value="Less than 1 year" data-i="e2">Less than 1 year</option><option value="1 to 3 years" data-i="e3">1 to 3 years</option><option value="More than 3 years" data-i="e4">More than 3 years</option></select></div>
+<div class="f"><label for="c-rate" data-i="rate">What you usually charge <span class="opt" data-i="optional">(optional)</span></label><input id="c-rate" name="usual_rate" data-ph="rate.ph" placeholder="For example $35/hour or $150 a house"></div>
+<div class="f w"><label for="c-msg" data-i="cmsg">Tell us about your work <span class="opt" data-i="optional">(optional)</span></label><textarea id="c-msg" name="message" data-ph="cmsg.ph" placeholder="Rentals or homes you've cleaned, a reference we can call, a team you work with…"></textarea></div>
+<p class="err w" id="c-err" hidden data-i="cerr">Please pick at least one town.</p>
+<div class="w"><button class="btn p" type="submit" data-i="csend">Sign me up</button></div>
+<p class="fine w" data-i="cfine">You'd work as an independent cleaner and choose which jobs to take. We'll call you to meet before your first job.</p>
+</form>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+<h2 data-i="q.h">Questions</h2>
+<div class="faq">
+<details><summary data-i="q1">How much does a cleaning cost?</summary><p data-i="a1">It depends on the size of the house and what's included, like laundry. Send the form and we'll give you a price for your house before anything is booked.</p></details>
+<details><summary data-i="q2">Who are the cleaners?</summary><p data-i="a2">Island cleaners who signed up here. We talk with each one and check references before they get a job.</p></details>
+<details><summary data-i="q3">What if a cleaner cancels?</summary><p data-i="a3">We find another cleaner from the list, so your guests still walk into a clean house.</p></details>
+<details><summary data-i="q4">I'm a cleaner. Does it cost me anything to sign up?</summary><p data-i="a4">No. Signing up is free, and you decide which jobs to take.</p></details>
+</div>
+<p style="margin-top:22px;color:var(--mut)"><span data-i="q.more">Questions? Text or WhatsApp</span> <a href="https://wa.me/15082122496">508-212-2496</a> · <a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></p>
+</div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Island Turnovers · <span data-i="ft">a service of</span> <a href="/">Island Web Co</a></span>
+<span>Martha's Vineyard, MA</span>
+</div></footer>
+
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"por Island Web Co","kick":"Limpeza de casas de aluguel · Martha's Vineyard","h1":"Sua casa de aluguel limpa entre hóspedes. Fotos quando estiver pronta.","lead":"Diga quando os hóspedes saem e quando os próximos chegam. Mandamos uma faxineira local que conhecemos, e você recebe fotos quando a casa estiver pronta. Quem procura trabalho de limpeza também pode se cadastrar.","cta1":"Preciso de uma limpeza","cta2":"Sou faxineira e procuro trabalho","art.job":"Sáb · saída 10h, entrada 16h","art.job2":"Faxineira a caminho","art.ready":"Pronta para hóspedes","art.done":"Terminou 14h40 · 6 fotos","how.h":"Como funciona","how.p":"Dois lados simples: donos que precisam da casa limpa entre hóspedes, e faxineiras da ilha que querem o trabalho.","o.tag":"Para donos e administradores","o1":"Diga suas datas","o1d":"Quando os hóspedes saem e quando os próximos chegam. Uma casa ou várias.","o2":"Mandamos alguém que conhecemos","o2d":"Uma pessoa local que já conhecemos e verificamos, que trabalha na sua cidade.","o3":"Receba fotos quando estiver pronta","o3d":"Fotos dos cômodos e aviso de problemas, como um abajur quebrado ou toalhas faltando.","c.tag":"Para faxineiras e faxineiros","c1":"Cadastre-se no seu idioma","c1d":"English, Português ou Español. Diga suas cidades e os dias livres.","c2":"Conhecemos você primeiro","c2d":"Uma conversa rápida antes do primeiro trabalho, para os donos confiarem em você.","c3":"Receba trabalhos perto de você","c3d":"Mandamos limpezas que cabem na sua agenda. Você aceita ou não cada uma.","f.h":"Cadastro","f.p":"Leva uns 2 minutos. Mandamos mensagem ou ligamos em até um dia.","t1":"Preciso de uma limpeza","t2":"Sou faxineira","fo.h":"Conte sobre sua casa de aluguel","name":"Seu nome","phone":"Telefone ou WhatsApp","email":"E-mail","town":"Cidade","pick":"Escolha uma","houses":"Quantas casas?","beds":"Quartos","optional":"(opcional)","book":"Onde os hóspedes reservam?","book3":"Direto comigo","book4":"Uma imobiliária","book5":"Outro","next":"Data da próxima limpeza","out":"Hóspedes saem às","in":"Próximos chegam às","omsg":"Algo que devemos saber?","omsg.ph":"Roupa de cama na casa, cofre de chave, animais, lavanderia, com que frequência…","send":"Enviar","fine":"Usamos seus dados só para responder você.","fc.h":"Cadastre-se para trabalhos de limpeza","ctowns":"Cidades onde você pode trabalhar","clangs":"Idiomas que você fala","cdays":"Dias em que você costuma estar livre","d1":"Seg","d2":"Ter","d3":"Qua","d4":"Qui","d5":"Sex","d6":"Sáb","d7":"Dom","car":"Você tem carro?","sup":"Tem seus próprios produtos?","yes":"Sim","no":"Não","some":"Alguns","exp":"Experiência com limpeza","e1":"Estou começando","e2":"Menos de 1 ano","e3":"De 1 a 3 anos","e4":"Mais de 3 anos","rate":"Quanto você costuma cobrar","rate.ph":"Por exemplo $35/hora ou $150 por casa","cmsg":"Conte sobre seu trabalho","cmsg.ph":"Casas de aluguel ou residências que já limpou, uma referência, uma equipe com quem trabalha…","cerr":"Escolha pelo menos uma cidade.","csend":"Quero me cadastrar","cfine":"Você trabalharia como faxineira independente e escolhe quais trabalhos aceitar. Vamos ligar para conhecer você antes do primeiro trabalho.","q.h":"Perguntas","q1":"Quanto custa uma limpeza?","a1":"Depende do tamanho da casa e do que inclui, como lavanderia. Mande o formulário e passamos um preço para sua casa antes de marcar qualquer coisa.","q2":"Quem são as faxineiras?","a2":"Faxineiras da ilha que se cadastraram aqui. Conversamos com cada uma e checamos referências antes de mandar trabalho.","q3":"E se a faxineira cancelar?","a3":"Achamos outra pessoa da lista, para seus hóspedes chegarem numa casa limpa.","q4":"Sou faxineira. Pago alguma coisa para me cadastrar?","a4":"Não. O cadastro é grátis, e você decide quais trabalhos aceitar.","q.more":"Dúvidas? Mande mensagem ou WhatsApp","ft":"um serviço da"},
+es:{"by":"por Island Web Co","kick":"Limpieza de casas de alquiler · Martha's Vineyard","h1":"Tu casa de alquiler limpia entre huéspedes. Fotos cuando esté lista.","lead":"Dinos cuándo salen los huéspedes y cuándo llegan los próximos. Enviamos a una persona de limpieza local que conocemos, y recibes fotos cuando la casa esté lista. Quien busca trabajo de limpieza también puede registrarse.","cta1":"Necesito una limpieza","cta2":"Limpio casas y busco trabajo","art.job":"Sáb · salida 10 AM, entrada 4 PM","art.job2":"Limpieza en camino","art.ready":"Lista para huéspedes","art.done":"Terminó 2:40 PM · 6 fotos","how.h":"Cómo funciona","how.p":"Dos lados simples: dueños que necesitan la casa limpia entre huéspedes, y personas de limpieza de la isla que quieren el trabajo.","o.tag":"Para dueños y administradores","o1":"Dinos tus fechas","o1d":"Cuándo salen los huéspedes y cuándo llegan los próximos. Una casa o varias.","o2":"Enviamos a alguien que conocemos","o2d":"Una persona local que ya conocimos y verificamos, que trabaja en tu pueblo.","o3":"Recibe fotos cuando esté lista","o3d":"Fotos de los cuartos y aviso de problemas, como una lámpara rota o toallas que faltan.","c.tag":"Para personas de limpieza","c1":"Regístrate en tu idioma","c1d":"English, Português o Español. Dinos tus pueblos y los días libres.","c2":"Te conocemos primero","c2d":"Una llamada o reunión rápida antes del primer trabajo, para que los dueños confíen en ti.","c3":"Recibe trabajos cerca de ti","c3d":"Te enviamos limpiezas que encajan en tu horario. Tú dices sí o no a cada una.","f.h":"Registro","f.p":"Toma unos 2 minutos. Te escribimos o llamamos en un día.","t1":"Necesito una limpieza","t2":"Limpio casas","fo.h":"Cuéntanos sobre tu casa de alquiler","name":"Tu nombre","phone":"Teléfono o WhatsApp","email":"Correo","town":"Pueblo","pick":"Elige uno","houses":"¿Cuántas casas?","beds":"Habitaciones","optional":"(opcional)","book":"¿Dónde reservan los huéspedes?","book3":"Directamente conmigo","book4":"Una agencia de alquiler","book5":"Otro","next":"Fecha de la próxima limpieza","out":"Los huéspedes salen a las","in":"Los próximos llegan a las","omsg":"¿Algo que debamos saber?","omsg.ph":"Ropa de cama en la casa, caja de llaves, mascotas, lavandería, cada cuánto…","send":"Enviar","fine":"Solo usamos tus datos para responderte.","fc.h":"Regístrate para trabajos de limpieza","ctowns":"Pueblos donde puedes trabajar","clangs":"Idiomas que hablas","cdays":"Días que sueles estar libre","d1":"Lun","d2":"Mar","d3":"Mié","d4":"Jue","d5":"Vie","d6":"Sáb","d7":"Dom","car":"¿Tienes carro?","sup":"¿Tienes tus propios productos?","yes":"Sí","no":"No","some":"Algunos","exp":"Experiencia en limpieza","e1":"Estoy empezando","e2":"Menos de 1 año","e3":"De 1 a 3 años","e4":"Más de 3 años","rate":"Lo que sueles cobrar","rate.ph":"Por ejemplo $35/hora o $150 por casa","cmsg":"Cuéntanos sobre tu trabajo","cmsg.ph":"Casas de alquiler o residencias que has limpiado, una referencia, un equipo con el que trabajas…","cerr":"Elige al menos un pueblo.","csend":"Quiero registrarme","cfine":"Trabajarías como persona de limpieza independiente y eliges qué trabajos aceptar. Te llamaremos para conocerte antes del primer trabajo.","q.h":"Preguntas","q1":"¿Cuánto cuesta una limpieza?","a1":"Depende del tamaño de la casa y de lo que incluye, como lavandería. Envía el formulario y te damos un precio para tu casa antes de reservar nada.","q2":"¿Quiénes son las personas de limpieza?","a2":"Personas de la isla que se registraron aquí. Hablamos con cada una y revisamos referencias antes de darles trabajo.","q3":"¿Y si la persona cancela?","a3":"Buscamos a otra persona de la lista, para que tus huéspedes lleguen a una casa limpia.","q4":"Limpio casas. ¿Me cuesta algo registrarme?","a4":"No. El registro es gratis, y tú decides qué trabajos aceptar.","q.more":"¿Preguntas? Escribe por mensaje o WhatsApp","ft":"un servicio de"}};
+const els=[...document.querySelectorAll('[data-i]')];
+els.forEach(e=>{const k=e.dataset.i;if(!(k in I18N.en)){const c=e.cloneNode(true);c.querySelectorAll('.opt').forEach(o=>o.remove());I18N.en[k]=c.innerHTML.trim()}});
+const phs=[...document.querySelectorAll('[data-ph]')];phs.forEach(e=>{I18N.en[e.dataset.ph]=e.placeholder});
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>{const v=I18N[l][e.dataset.i]??I18N.en[e.dataset.i];const opt=e.querySelector('.opt');e.innerHTML=v;if(opt&&e.dataset.i!=='optional'){const o=document.createElement('span');o.className='opt';o.dataset.i='optional';o.textContent=' '+(I18N[l].optional||I18N.en.optional);e.append(o)}});
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]||I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+const tab=t=>{document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));document.getElementById('form-owner').hidden=t!=='owner';document.getElementById('form-cleaner').hidden=t!=='cleaner'};
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b)tab(b.dataset.tab)});
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>tab(a.dataset.go)));
+const cf=document.getElementById('form-cleaner');
+cf.addEventListener('submit',e=>{cf.querySelectorAll('input[data-from]').forEach(h=>{h.value=[...document.querySelectorAll('#'+h.dataset.from+' input:checked')].map(c=>c.value).join(', ')});
+const err=document.getElementById('c-err');if(!document.querySelector('#c-towns input:checked')){e.preventDefault();err.hidden=false;document.getElementById('c-towns').scrollIntoView({block:'center'})}else err.hidden=true});
+const q=new URLSearchParams(location.search);
+let l=q.get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+if(q.get('for')==='cleaner'||location.hash==='#cleaner')tab('cleaner');
+}
+</script>
+</body></html>
