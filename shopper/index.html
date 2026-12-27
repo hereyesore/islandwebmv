@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Island shopper on Martha's Vineyard · Island Web Co</title>
+<meta name="description" content="We stock your Martha's Vineyard house before you arrive, pick up store orders, and make winter shopping runs to the mainland. Clear prices in English, Portuguese and Spanish.">
+<meta property="og:title" content="Come home to a full fridge">
+<meta property="og:description" content="We shop, carry it in and put it away before you arrive on Martha's Vineyard.">
+<meta property="og:image" content="https://islandwebmv.com/shopper/share.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="canonical" href="https://islandwebmv.com/shopper/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--cot:#c33d29;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.025em;text-wrap:pretty}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
+.btn.p{background:var(--co);color:#2a0a04;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:#ff8370}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.g{background:var(--g);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,5vw,68px) 0 clamp(48px,6vw,84px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:18px;color:#d5e9df;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative;padding-bottom:clamp(44px,6vw,78px)}
+.art>img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.strip{position:absolute;left:6%;right:6%;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;padding:8px;border-radius:18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.band{padding:clamp(52px,7vw,96px) 0}
+.price{background:var(--lime)}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.plan.pop{background:var(--g);color:#fff}
+.amt{font:800 60px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:12px 0 4px;color:var(--g)}
+.pop .amt{color:#fff;font-size:76px}
+.amt small{font-size:.45em;vertical-align:.75em;margin-right:3px;letter-spacing:0}
+.unit{color:var(--mut);font-size:15px}.pop .unit{color:var(--lime2)}
+.plan ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border:solid var(--co);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.plan .btn{margin-top:auto}
+.also{margin-top:22px;max-width:80ch;color:#33473f}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans",sans-serif;color:var(--co);margin-bottom:10px}
+.steps span{color:var(--mut)}
+.who{background:var(--g2);color:#fff}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.split div{border-radius:24px;padding:28px;background:rgba(255,255,255,.07)}
+.split div+div{background:var(--lime);color:var(--ink)}
+.split ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
+.note{margin:24px 0 0;max-width:74ch;color:#d5e9df}
+.rules{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{padding:18px 0;border-bottom:1px solid var(--ln)}.rules li:first-child{padding-top:0}
+.rules li p{color:var(--mut);margin:0}
+.forms{background:var(--g);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px;margin-top:26px}
+.f{display:grid;gap:6px;align-content:start}
+.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid #c9d6d0;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g2);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:940px){.hero .wrap,.rules{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){form,.split{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn,.plan .btn{width:100%}.steps{grid-template-columns:minmax(0,1fr);gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px}.steps li::before{grid-row:span 2;font-size:32px}}
+.chk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.box{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.res{grid-column:1/-1;border-radius:14px;padding:16px 18px;background:#f0f4f2;color:var(--mut)}
+.res p{margin:0}.res p+p{margin-top:8px}
+.res.y{background:var(--lime);color:#17382b}.res.n{background:#ffe3dc;color:#5a1a0e}
+@media(max-width:940px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.box{grid-template-columns:minmax(0,1fr)}}
+.f[hidden]{display:none}.box .f{align-content:end}.box{grid-template-columns:repeat(2,minmax(0,1fr))}
+.strip.s3{grid-template-columns:repeat(3,1fr)}
+.plan{padding:0;overflow:hidden}.plan>img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.plan>div:last-child{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.plans{grid-template-columns:repeat(3,minmax(0,1fr))}.plan .amt,.pop .amt{font-size:60px}
+.sum{grid-column:1/-1;background:var(--lime);border-radius:14px;padding:16px 18px;display:grid;gap:8px}
+.sum p{display:flex;justify-content:space-between;gap:14px;margin:0;color:#33473f}.sum b{white-space:nowrap}
+.sum p:last-of-type{border-top:1.5px solid #bcd59a;padding-top:10px;color:var(--ink);font-weight:700;font-size:19px}
+.sum .fine{color:#33473f}
+@media(max-width:940px){.plans{grid-template-columns:minmax(0,1fr)}.plan>img{aspect-ratio:2/1}}
+@media(min-width:641px) and (max-width:940px){.plan{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.plan>img{height:100%;aspect-ratio:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Island Web Co<small data-i="by">Island shopper</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<span class="kick" data-i="kick">Island shopper · Martha's Vineyard</span>
+<h1 data-i="h1">Come home to a full fridge.</h1>
+<p class="lead" data-i="lead">We shop, carry it in and put it away before you arrive. In winter we also make shopping runs to the mainland, so you can skip the ferry.</p>
+<div class="ctas"><a class="btn p" href="#ask" data-i="cta1">Send my list</a><a class="btn o" href="#cost" data-i="cta2">See what it costs</a></div>
+</div>
+<div class="art" aria-hidden="true"><img src="/shopper/img/fridge.svg" alt=""><div class="strip s3"><img src="/shopper/img/door.svg" alt=""><img src="/shopper/img/ferry.svg" alt=""><img src="/cars/sample/img/trunk.svg" alt=""></div></div>
+</div></section>
+
+<section class="band price" id="price"><div class="wrap">
+<h2 data-i="p.h">Three ways we can help</h2>
+<p class="sub" style="color:#33473f" data-i="p.p">You pay what the store charged, with a photo of the receipt, plus our fee. We don't mark up your groceries.</p>
+<div class="plans">
+<div class="plan"><img src="/shopper/img/door.svg" alt=""><div><h3 data-i="p1">Pick up your order</h3><div class="amt"><small>$</small>50</div><div class="unit" data-i="p1u">flat, one store</div><ul><li data-i="p1a">You order online for store pickup</li><li data-i="p1b">We collect it and bring it to the house</li><li data-i="p1c">Cold food goes straight in the fridge</li></ul><a class="btn g" href="#ask" data-want="pickup" data-i="p1c2">Ask for a pickup</a></div></div>
+<div class="plan pop"><img src="/shopper/img/fridge.svg" alt=""><div><h3 data-i="p2">Stocked before you arrive</h3><div class="amt"><small>$</small>75</div><div class="unit" data-i="p2u">or 20% of the groceries, whichever is more</div><ul><li data-i="p2a">You send a list, we shop on the island</li><li data-i="p2b">Everything put away, cold things first</li><li data-i="p2c">A photo of the fridge and the receipt</li><li data-i="p2d">One store included, $15 for each extra</li></ul><a class="btn p" href="#ask" data-want="stock" data-i="p2c2">Ask for a full fridge</a></div></div>
+<div class="plan"><img src="/shopper/img/ferry.svg" alt=""><div><h3 data-i="p3">Mainland run</h3><div class="amt"><small>$</small>60</div><div class="unit" data-i="p3u">or 25% of the items, whichever is more</div><ul><li data-i="p3a">Target and Trader Joe's in Hyannis, Walmart in Falmouth</li><li data-i="p3b">Dropped at your door the same day</li><li data-i="p3c">November to March, when we have six orders</li></ul><a class="btn g" href="#ask" data-want="mainland" data-i="p3c2">Join the next run</a></div></div>
+</div>
+</div></section>
+
+<section class="band" id="cost"><div class="wrap chk">
+<div><h2 data-i="k.h">What will it cost?</h2><p class="sub" data-i="k.p">Put in a rough number for the shopping. We confirm the real price by text before we buy anything.</p></div>
+<div class="box">
+<div class="f w"><label for="k-svc" data-i="k1">What do you need?</label><select id="k-svc"><option value="stock" data-i="s.stock">Stocked before I arrive</option><option value="pickup" data-i="s.pick">Pick up my order</option><option value="mainland" data-i="s.main">Mainland run</option></select></div>
+<div class="f"><label for="k-amt" data-i="k2">Shopping, about</label><input id="k-amt" type="number" inputmode="numeric" min="0" max="5000" step="10" value="300"></div>
+<div class="f" id="k-xf"><label for="k-x" data-i="k3">Extra stores</label><select id="k-x"><option>0</option><option>1</option><option>2</option></select></div>
+<div class="sum" aria-live="polite"><p><span data-i="t1">Your shopping</span><b id="t-amt">$300</b></p><p><span data-i="t2">Our fee</span><b id="t-fee">$75</b></p><p><span data-i="t3">About</span><b id="t-all">$375</b></p></div>
+</div>
+</div></section>
+
+<section class="band price" style="background:#eaf3f5"><div class="wrap">
+<h2 data-i="h.h">How it works</h2>
+<ol class="steps">
+<li><h3 data-i="h1t">Send your list</h3><span data-i="h1d">Brands, sizes and anything you can't eat. A photo of a handwritten list is fine too.</span></li>
+<li><h3 data-i="h2t">We confirm the price</h3><span data-i="h2d">We text you the total. You pay for the shopping before we go to the store.</span></li>
+<li><h3 data-i="h3t">We shop</h3><span data-i="h3d">If something is out, we do what you chose: closest match, text you, or skip it.</span></li>
+<li><h3 data-i="h4t">You get photos</h3><span data-i="h4d">The receipt and the full fridge. If it cost less than we planned, we send the difference back.</span></li>
+</ol>
+</div></section>
+
+<section class="band who"><div class="wrap">
+<h2 data-i="w.h">What we can bring</h2>
+<div class="split">
+<div><h3 data-i="w2">We can bring</h3><ul><li data-i="w2a">Groceries, baby food and pet food</li><li data-i="w2b">Paper goods, cleaning supplies and coffee pods</li><li data-i="w2c">Beach chairs, towels and small kitchen things</li><li data-i="w2d">Local bread, fish and farm stand food, when they're open</li></ul></div>
+<div><h3 data-i="w1">We can't bring</h3><ul><li data-i="w1a">Beer, wine or liquor. State law needs a permit for that, and some island stores deliver their own</li><li data-i="w1b">Tobacco, vapes or cannabis</li><li data-i="w1c">Prescriptions</li><li data-i="w1d">Anything too big for one car</li></ul></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap rules">
+<div><h2 data-i="r.h">Good to know</h2><p class="sub" data-i="r.p">The small things that make a delivery go well.</p></div>
+<ul>
+<li><h3 data-i="r1">Getting into the house</h3><p data-i="r1d">Don't put a door code in the form. We'll ask for it by phone, and we lock up when we leave.</p></li>
+<li><h3 data-i="r2">Cold food</h3><p data-i="r2d">It rides in coolers with ice packs and goes in the fridge or freezer first.</p></li>
+<li><h3 data-i="r3">Mainland runs and the weather</h3><p data-i="r3d">If the boat is cancelled, we go on the next good day or give your money back. The same goes if we don't get six orders.</p></li>
+</ul>
+</div></section>
+
+<section class="band forms" id="ask"><div class="wrap">
+<h2 data-i="f.h">Send your list</h2>
+<p style="color:#d5e9df;max-width:60ch" data-i="f.p">This is a request, not a payment. We'll text or call you within a day to confirm the price and the time.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Island shopper: new ORDER request">
+<input type="hidden" name="from_name" value="Island Web Co shopper">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="r-name" data-i="name">Your name</label><input id="r-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="r-phone" data-i="phone">Phone or WhatsApp</label><input id="r-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="r-want" data-i="k1">What do you need?</label><select id="r-want" name="wants"><option value="stock" data-i="s.stock">Stocked before I arrive</option><option value="pickup" data-i="s.pick">Pick up my order</option><option value="mainland" data-i="s.main">Mainland run</option><option value="not sure" data-i="s.ns">Not sure yet</option></select></div>
+<div class="f"><label for="r-town" data-i="town">Town</label><select id="r-town" name="town" required><option value="" data-i="pick">Choose one</option><option>Oak Bluffs</option><option>Edgartown</option><option>Vineyard Haven (Tisbury)</option><option>West Tisbury</option><option>Chilmark</option><option>Aquinnah</option></select></div>
+<div class="f"><label for="r-date" data-i="date">Day you need it</label><input id="r-date" name="date_needed" type="date" required></div>
+<div class="f"><label for="r-out" data-i="out">If something is out</label><select id="r-out" name="if_out_of_stock"><option value="closest match" data-i="out1">Get the closest match</option><option value="text me" data-i="out2">Text me</option><option value="skip it" data-i="out3">Skip it</option></select></div>
+<div class="f w"><label for="r-list"><span data-i="list">Your list</span> <span class="opt" data-i="list.o">(or text it to us later)</span></label><textarea id="r-list" name="list" style="min-height:150px" data-ph="list.ph" placeholder="2 gallons of whole milk, 1 dozen eggs, sandwich bread… Tell us about allergies too."></textarea></div>
+<div class="w"><button class="btn p" type="submit" data-i="send">Send</button></div>
+<p class="fine w" data-i="fine">We only use your details to reply to you and do your shopping.</p>
+</form>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="q.h">Questions</h2>
+<div class="faq">
+<details><summary data-i="q1">How much notice do you need?</summary><p data-i="a1">Two days for a house. In July and August, a week is safer. For mainland runs, we'll tell you the date of the next one.</p></details>
+<details><summary data-i="q2">Why not use a delivery app?</summary><p data-i="a2">If an app reaches your house and you're there to take the bags, it may cost less. We go inside, put the food away before you land, and drive up-island too.</p></details>
+<details><summary data-i="q3">Can my rental guests use this?</summary><p data-i="a3">Yes, if the owner or manager says it's fine for us to go in. We'll check with them first.</p></details>
+<details><summary data-i="q4">What if something is wrong with my order?</summary><p data-i="a4">Text us a photo the same day. If it was our mistake, we fix it or give you the money back for that item.</p></details>
+</div>
+<p style="margin-top:22px;color:var(--mut)"><span data-i="q.more">Rather talk? Text or WhatsApp</span> <a href="https://wa.me/15082122496">508-212-2496</a> · <a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a> · <a href="/services/" data-i="ft.more">More island services</a></span>
+<span data-i="ft">Store names belong to their owners. We're not affiliated with them.</span>
+</div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"Compras na ilha","kick":"Compras na ilha · Martha's Vineyard","h1":"Chegue em casa com a geladeira cheia.","lead":"Fazemos as compras, levamos para dentro e guardamos tudo antes de você chegar. No inverno, também vamos às lojas do continente, para você não precisar pegar a balsa.","cta1":"Mandar minha lista","cta2":"Ver quanto custa","p.h":"Três jeitos de ajudar","p.p":"Você paga o que a loja cobrou, com foto do recibo, mais a nossa taxa. Não aumentamos o preço das compras.","p1":"Buscar seu pedido","p1u":"preço fixo, uma loja","p1a":"Você pede online para retirar na loja","p1b":"Nós buscamos e levamos até a casa","p1c":"O que é gelado vai direto para a geladeira","p1c2":"Pedir uma busca","p2":"Casa abastecida antes de chegar","p2u":"ou 20% das compras, o que for maior","p2a":"Você manda a lista, nós compramos na ilha","p2b":"Tudo guardado, primeiro o que é gelado","p2c":"Foto da geladeira e do recibo","p2d":"Uma loja incluída, $15 por loja extra","p2c2":"Quero a geladeira cheia","p3":"Compras no continente","p3u":"ou 25% dos produtos, o que for maior","p3a":"Target e Trader Joe's em Hyannis, Walmart em Falmouth","p3b":"Entrega na sua porta no mesmo dia","p3c":"De novembro a março, quando temos seis pedidos","p3c2":"Entrar na próxima viagem","k.h":"Quanto vai custar?","k.p":"Coloque um valor aproximado das compras. Confirmamos o preço certo por mensagem antes de comprar qualquer coisa.","k1":"Do que você precisa?","s.stock":"Casa abastecida antes de chegar","s.pick":"Buscar meu pedido","s.main":"Compras no continente","s.ns":"Ainda não sei","k2":"Compras, mais ou menos","k3":"Lojas extras","t1":"Suas compras","t2":"Nossa taxa","t3":"Total aproximado","h.h":"Como funciona","h1t":"Mande sua lista","h1d":"Marcas, tamanhos e o que você não pode comer. Foto de lista escrita à mão também serve.","h2t":"Confirmamos o preço","h2d":"Mandamos o total por mensagem. Você paga as compras antes de irmos à loja.","h3t":"Fazemos as compras","h3d":"Se faltar algo, fazemos o que você escolheu: o mais parecido, perguntar ou pular.","h4t":"Você recebe fotos","h4d":"Do recibo e da geladeira cheia. Se custou menos que o previsto, devolvemos a diferença.","w.h":"O que podemos levar","w1":"Não podemos levar","w1a":"Cerveja, vinho ou destilados. A lei estadual exige uma licença, e algumas lojas da ilha fazem a própria entrega","w1b":"Tabaco, vapes ou cannabis","w1c":"Remédios com receita","w1d":"O que não cabe em um carro","w2":"Podemos levar","w2a":"Comida, comida de bebê e ração","w2b":"Papel, produtos de limpeza e cápsulas de café","w2c":"Cadeiras de praia, toalhas e coisas pequenas de cozinha","w2d":"Pão, peixe e produtos de fazendas locais, quando estão abertos","r.h":"Bom saber","r.p":"Os detalhes que fazem a entrega dar certo.","r1":"Entrada na casa","r1d":"Não coloque o código da porta no formulário. Pedimos por telefone, e trancamos tudo ao sair.","r2":"Comida gelada","r2d":"Vai em coolers com gelo e entra primeiro na geladeira ou no freezer.","r3":"Viagens ao continente e o tempo","r3d":"Se a balsa for cancelada, vamos no próximo dia bom ou devolvemos seu dinheiro. O mesmo vale se não chegarmos a seis pedidos.","f.h":"Mande sua lista","f.p":"Isto é um pedido, não um pagamento. Escrevemos ou ligamos em até um dia para confirmar o preço e o horário.","name":"Seu nome","phone":"Telefone ou WhatsApp","town":"Cidade","pick":"Escolha","date":"Dia em que precisa","out":"Se faltar algum produto","out1":"Leve o mais parecido","out2":"Me mande mensagem","out3":"Pode pular","list":"Sua lista","list.o":"(ou mande por mensagem depois)","list.ph":"2 galões de leite integral, 1 dúzia de ovos, pão de forma… Conte também se há alergias.","send":"Enviar","fine":"Só usamos seus dados para responder e fazer suas compras.","q.h":"Perguntas","q1":"Com quanta antecedência preciso pedir?","a1":"Dois dias para uma casa. Em julho e agosto, uma semana é mais seguro. Para o continente, avisamos a data da próxima viagem.","q2":"Por que não usar um aplicativo de entrega?","a2":"Se um aplicativo chega até sua casa e você está lá para receber, pode sair mais barato. Nós entramos, guardamos tudo antes de você chegar e também vamos até up-island.","q3":"Os hóspedes do meu aluguel podem usar?","a3":"Sim, se o dono ou administrador deixar a gente entrar. Confirmamos com ele antes.","q4":"E se algo vier errado no pedido?","a4":"Mande uma foto no mesmo dia. Se o erro foi nosso, corrigimos ou devolvemos o valor daquele item.","q.more":"Prefere conversar? Mensagem ou WhatsApp","ft.more":"Mais serviços na ilha","ft":"Os nomes das lojas são dos seus donos. Não temos ligação com elas."},
+es:{"by":"Compras en la isla","kick":"Compras en la isla · Martha's Vineyard","h1":"Llega a casa con la nevera llena.","lead":"Hacemos las compras, las llevamos adentro y guardamos todo antes de que llegues. En invierno también vamos a las tiendas del continente, para que no tengas que tomar el ferry.","cta1":"Enviar mi lista","cta2":"Ver cuánto cuesta","p.h":"Tres formas de ayudarte","p.p":"Pagas lo que cobró la tienda, con foto del recibo, más nuestra tarifa. No subimos el precio de tus compras.","p1":"Recoger tu pedido","p1u":"precio fijo, una tienda","p1a":"Pides en línea para recoger en la tienda","p1b":"Lo recogemos y lo llevamos a la casa","p1c":"Lo frío va directo a la nevera","p1c2":"Pedir una recogida","p2":"Casa surtida antes de llegar","p2u":"o 20% de las compras, lo que sea mayor","p2a":"Envías la lista y compramos en la isla","p2b":"Todo guardado, primero lo frío","p2c":"Foto de la nevera y del recibo","p2d":"Una tienda incluida, $15 por cada extra","p2c2":"Quiero la nevera llena","p3":"Compras en el continente","p3u":"o 25% de los productos, lo que sea mayor","p3a":"Target y Trader Joe's en Hyannis, Walmart en Falmouth","p3b":"Entrega en tu puerta el mismo día","p3c":"De noviembre a marzo, cuando tenemos seis pedidos","p3c2":"Unirme al próximo viaje","k.h":"¿Cuánto va a costar?","k.p":"Pon un monto aproximado de las compras. Confirmamos el precio real por mensaje antes de comprar nada.","k1":"¿Qué necesitas?","s.stock":"Casa surtida antes de llegar","s.pick":"Recoger mi pedido","s.main":"Compras en el continente","s.ns":"Todavía no sé","k2":"Compras, más o menos","k3":"Tiendas extra","t1":"Tus compras","t2":"Nuestra tarifa","t3":"Total aproximado","h.h":"Cómo funciona","h1t":"Envía tu lista","h1d":"Marcas, tamaños y lo que no puedes comer. Una foto de una lista a mano también sirve.","h2t":"Confirmamos el precio","h2d":"Te enviamos el total por mensaje. Pagas las compras antes de que vayamos a la tienda.","h3t":"Compramos","h3d":"Si falta algo, hacemos lo que elegiste: lo más parecido, preguntarte o saltarlo.","h4t":"Recibes fotos","h4d":"Del recibo y de la nevera llena. Si costó menos de lo previsto, te devolvemos la diferencia.","w.h":"Lo que podemos llevar","w1":"No podemos llevar","w1a":"Cerveza, vino o licor. La ley estatal exige un permiso, y algunas tiendas de la isla hacen su propia entrega","w1b":"Tabaco, vapes o cannabis","w1c":"Medicinas con receta","w1d":"Lo que no cabe en un carro","w2":"Podemos llevar","w2a":"Comida, comida de bebé y de mascotas","w2b":"Papel, productos de limpieza y cápsulas de café","w2c":"Sillas de playa, toallas y cosas pequeñas de cocina","w2d":"Pan, pescado y productos de granjas locales, cuando están abiertos","r.h":"Bueno saberlo","r.p":"Los detalles que hacen que una entrega salga bien.","r1":"Entrar a la casa","r1d":"No pongas el código de la puerta en el formulario. Lo pedimos por teléfono y cerramos con llave al salir.","r2":"Comida fría","r2d":"Va en hieleras con hielo y entra primero a la nevera o al congelador.","r3":"Viajes al continente y el clima","r3d":"Si cancelan el ferry, vamos el próximo día bueno o te devolvemos el dinero. Lo mismo si no llegamos a seis pedidos.","f.h":"Envía tu lista","f.p":"Esto es una solicitud, no un pago. Te escribimos o llamamos en un día para confirmar el precio y la hora.","name":"Tu nombre","phone":"Teléfono o WhatsApp","town":"Pueblo","pick":"Elige","date":"Día en que lo necesitas","out":"Si falta algún producto","out1":"Lleva lo más parecido","out2":"Escríbeme","out3":"Sáltalo","list":"Tu lista","list.o":"(o envíala por mensaje después)","list.ph":"2 galones de leche entera, 1 docena de huevos, pan de molde… Cuéntanos también si hay alergias.","send":"Enviar","fine":"Solo usamos tus datos para responderte y hacer tus compras.","q.h":"Preguntas","q1":"¿Con cuánta anticipación debo pedir?","a1":"Dos días para una casa. En julio y agosto, una semana es más seguro. Para el continente, te avisamos la fecha del próximo viaje.","q2":"¿Por qué no usar una app de entregas?","a2":"Si una app llega a tu casa y estás ahí para recibir las bolsas, puede costar menos. Nosotros entramos, guardamos todo antes de que llegues y también vamos a up-island.","q3":"¿Mis huéspedes pueden usarlo?","a3":"Sí, si el dueño o administrador nos deja entrar. Primero lo confirmamos con ellos.","q4":"¿Y si algo está mal en mi pedido?","a4":"Envíanos una foto el mismo día. Si fue error nuestro, lo arreglamos o te devolvemos el dinero de ese producto.","q.more":"¿Prefieres hablar? Mensaje o WhatsApp","ft.more":"Más servicios en la isla","ft":"Los nombres de las tiendas son de sus dueños. No tenemos relación con ellas."}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+document.querySelectorAll('[data-want]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('r-want').value=a.dataset.want}));
+const $=i=>document.getElementById(i),usd=n=>'$'+n.toLocaleString('en-US');
+const sum=()=>{const v=$('k-svc').value,a=Math.min(Math.max(Math.round(+$('k-amt').value||0),0),5000);
+let fee=v==='pickup'?50:v==='mainland'?Math.max(60,Math.round(a*.25)):Math.max(75,Math.round(a*.2));
+if(v==='stock')fee+=15*$('k-x').value;$('k-xf').hidden=v!=='stock';
+$('t-amt').textContent=usd(a);$('t-fee').textContent=usd(fee);$('t-all').textContent=usd(a+fee)};
+['k-svc','k-amt','k-x'].forEach(i=>$(i).addEventListener('input',sum));sum();
+const d=new Date();$('r-date').min=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>
