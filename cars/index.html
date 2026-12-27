@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turo car listing setup on Martha's Vineyard · Island Web Co</title>
+<meta name="description" content="Photos, listing text in English, Portuguese and Spanish, a renter guide and help opening your Turo account. One flat price per car on Martha's Vineyard.">
+<meta property="og:title" content="Rent out the car you're not using">
+<meta property="og:description" content="Photos, listing text in three languages, a renter guide and help with your Turo account. One flat price.">
+<meta property="og:image" content="https://islandwebmv.com/cars/share.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="canonical" href="https://islandwebmv.com/cars/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--cot:#c33d29;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.025em;text-wrap:pretty}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
+.btn.p{background:var(--co);color:#2a0a04;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:#ff8370}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.g{background:var(--g);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,5vw,68px) 0 clamp(48px,6vw,84px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:18px;color:#d5e9df;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative;padding-bottom:clamp(44px,6vw,78px)}
+.art>img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.strip{position:absolute;left:6%;right:6%;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;padding:8px;border-radius:18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.band{padding:clamp(52px,7vw,96px) 0}
+.get{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:30px}
+.card{background:#fff;border-radius:24px;box-shadow:var(--sh);overflow:hidden;grid-column:span 2;display:flex;flex-direction:column}
+.card.big{grid-column:span 3}
+.card .pic{height:210px;overflow:hidden;background:#eaf2ee;display:grid}
+.card.big .pic{height:260px}
+.card .tx{padding:22px 24px 24px}.card p{color:var(--mut);margin:0}
+.pic.ph{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:0}
+.pic.ph img{width:100%;height:100%;object-fit:cover;display:block}.pic.ph img:first-child{grid-row:span 2}
+.pic.lg{background:var(--lime);align-content:center;gap:10px;padding:0 24px}
+.lg div{background:#fff;border-radius:14px;padding:10px 16px;font:600 15px/1.35 Inter;box-shadow:0 6px 16px -10px rgba(0,40,32,.4)}
+.lg div:nth-child(2){margin-left:22px}.lg div:nth-child(3){margin-left:44px}
+.lg i{font-style:normal;color:var(--cot);margin-right:8px;font-weight:700}
+.pic.gd{background:#cfe6ef;padding:22px 24px 0;align-content:end}
+.gd div{background:#fff;border-radius:16px 16px 0 0;padding:16px 18px 8px;font-size:14.5px}
+.gd p{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ln);padding:7px 0;color:var(--ink)}.gd p:last-child{border:0}.gd b{font-weight:600}
+.pic.pg{background:var(--g);padding:22px 24px 0;align-content:end}
+.pg div{background:#fff;border-radius:14px 14px 0 0;overflow:hidden;color:var(--ink)}
+.pg u{display:block;text-decoration:none;background:#eef3f0;color:var(--mut);font-size:12.5px;padding:7px 14px}
+.pg img{display:block;width:100%;height:150px;object-fit:cover;object-position:50% 60%}
+.pic.ac{background:#ffe3dc;align-content:center;gap:10px;padding:0 24px}
+.ac div{background:#fff;border-radius:14px;padding:11px 16px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:10px}.ac span{color:#17734a;font-weight:600}
+.price{background:var(--lime)}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.plan.pop{background:var(--g);color:#fff}
+.amt{font:800 60px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:12px 0 4px;color:var(--g)}
+.pop .amt{color:#fff;font-size:76px}
+.amt small{font-size:.45em;vertical-align:.75em;margin-right:3px;letter-spacing:0}
+.unit{color:var(--mut);font-size:15px}.pop .unit{color:var(--lime2)}
+.plan ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border:solid var(--co);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.plan .btn{margin-top:auto}
+.also{margin-top:22px;max-width:80ch;color:#33473f}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans",sans-serif;color:var(--co);margin-bottom:10px}
+.steps span{color:var(--mut)}
+.who{background:var(--g2);color:#fff}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.split div{border-radius:24px;padding:28px;background:rgba(255,255,255,.07)}
+.split div+div{background:var(--lime);color:var(--ink)}
+.split ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
+.note{margin:24px 0 0;max-width:74ch;color:#d5e9df}
+.rules{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{padding:18px 0;border-bottom:1px solid var(--ln)}.rules li:first-child{padding-top:0}
+.rules li p{color:var(--mut);margin:0}
+.forms{background:var(--g);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px;margin-top:26px}
+.f{display:grid;gap:6px;align-content:start}
+.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid #c9d6d0;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g2);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:940px){.hero .wrap,.rules{grid-template-columns:minmax(0,1fr)}.card,.card.big{grid-column:span 3}.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){form,.split{grid-template-columns:minmax(0,1fr)}.card,.card.big{grid-column:1/-1}.card.big .pic{height:220px}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn,.plan .btn{width:100%}.steps{grid-template-columns:minmax(0,1fr);gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px}.steps li::before{grid-row:span 2;font-size:32px}}
+.chk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.box{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.res{grid-column:1/-1;border-radius:14px;padding:16px 18px;background:#f0f4f2;color:var(--mut)}
+.res p{margin:0}.res p+p{margin-top:8px}
+.res.y{background:var(--lime);color:#17382b}.res.n{background:#ffe3dc;color:#5a1a0e}
+.keep{display:grid;gap:18px;margin-top:28px;max-width:980px}
+.kr{display:grid;grid-template-columns:200px minmax(0,1fr) 210px;gap:20px;align-items:center}
+.kr h3{margin:0}.bar{background:#d9e5e0;border-radius:12px;height:52px}
+.bar b{display:flex;align-items:center;height:100%;background:var(--g);color:#fff;border-radius:12px;padding-left:18px;font:800 22px "Plus Jakarta Sans",sans-serif}
+.kr p{margin:0;color:var(--mut)}
+@media(max-width:940px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.box{grid-template-columns:minmax(0,1fr)}.kr{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Island Web Co<small data-i="by">Car listing setup</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<span class="kick" data-i="kick">For car owners on Martha's Vineyard</span>
+<h1 data-i="h1">Rent out the car you're not using.</h1>
+<p class="lead" data-i="lead">We take the photos, write the listing in English, Portuguese and Spanish, make a guide for your renters, and help you open your Turo account. The account and the money stay yours.</p>
+<div class="ctas"><a class="btn p" href="#ask" data-i="cta1">Ask about my car</a><a class="btn o" href="/cars/sample/" data-i="cta2">See a sample car page</a></div>
+</div>
+<div class="art" aria-hidden="true"><img src="/cars/sample/img/side.svg" alt=""><div class="strip"><img src="/cars/sample/img/front.svg" alt=""><img src="/cars/sample/img/dash.svg" alt=""><img src="/cars/sample/img/seats.svg" alt=""><img src="/cars/sample/img/trunk.svg" alt=""></div></div>
+</div></section>
+
+<section class="band"><div class="wrap chk">
+<div><h2 data-i="k.h">Will Turo take your car?</h2><p class="sub" data-i="k.p">Pick three answers to check it against Turo's basic rules.</p></div>
+<div class="box">
+<div class="f"><label for="k-year" data-i="k1">Model year</label><select id="k-year"><option value="" data-i="pick">Choose one</option></select></div>
+<div class="f"><label for="k-mi" data-i="k2">Miles</label><select id="k-mi"><option value="" data-i="pick">Choose one</option><option value="y" data-i="k2a">Under 130,000</option><option value="n" data-i="k2b">130,000 or more</option></select></div>
+<div class="f"><label for="k-ti" data-i="k3">Title</label><select id="k-ti"><option value="" data-i="pick">Choose one</option><option value="y" data-i="k3a">Clean</option><option value="n" data-i="k3b">Salvage or total loss</option><option value="q" data-i="k3c">Not sure</option></select></div>
+<div class="res" id="k-res" aria-live="polite">
+<p id="m-wait" data-i="m.wait">Your answer shows here.</p>
+<p id="m-ok" hidden data-i="m.ok">It fits the basic rules. The car also has to be insured, registered to you or to someone who lets you list it, and worth $200,000 or less. You need to be 21 or older.</p>
+<p id="m-year" hidden data-i="m.year">Turo takes cars up to 12 years old. Some classics are allowed, so ask us if yours is one.</p>
+<p id="m-mi" hidden data-i="m.mi">Turo needs fewer than 130,000 miles when you list.</p>
+<p id="m-ti" hidden data-i="m.ti">Turo doesn't take cars with a salvage title or a total loss in their history.</p>
+<p id="m-q" hidden data-i="m.q">Look up the title first. A vehicle history report shows it.</p>
+</div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 data-i="g.h">What you get</h2>
+<p class="sub" data-i="g.p">Everything a good listing needs, made for your car and yours to keep.</p>
+<div class="get">
+<div class="card big"><div class="pic ph" aria-hidden="true"><img src="/cars/sample/img/front.svg" alt=""><img src="/cars/sample/img/dash.svg" alt=""><img src="/cars/sample/img/trunk.svg" alt=""></div><div class="tx"><h3 data-i="g1">Photos from every side</h3><p data-i="g1d">12 or more, outside and in. Real photos with nothing added or removed, because Turo doesn't allow altered ones.</p></div></div>
+<div class="card big"><div class="pic lg" aria-hidden="true"><div><i>EN</i>Room for five and all the beach chairs</div><div lang="pt"><i>PT</i>Cabem cinco e as cadeiras de praia</div><div lang="es"><i>ES</i>Caben cinco y las sillas de playa</div></div><div class="tx"><h3 data-i="g2">A listing in three languages</h3><p data-i="g2d">Description, features and your rules in English, Portuguese and Spanish, ready to paste into Turo.</p></div></div>
+<div class="card"><div class="pic gd" aria-hidden="true"><div><p><b data-i="gd1">Gas</b><span data-i="gd1v">Regular</span></p><p><b data-i="gd2">Beach driving</b><span data-i="gd2v">Not allowed</span></p><p><b data-i="gd3">Bring it back</b><span data-i="gd3v">Same gas level</span></p></div></div><div class="tx"><h3 data-i="g3">A renter guide</h3><p data-i="g3d">How to start it, gas, parking, sand and returns on one page, so renters message you less.</p></div></div>
+<div class="card"><div class="pic pg" aria-hidden="true"><div><u>islandwebmv.com/your-car</u><img src="/cars/sample/img/side.svg" alt=""></div></div><div class="tx"><h3 data-i="g4">A page for your car</h3><p data-i="g4d">One link to share with friends and house guests, with a button to your Turo listing.</p></div></div>
+<div class="card"><div class="pic ac" aria-hidden="true"><div>Turo <span data-i="ac">In your name</span></div><div><b style="font-weight:600" data-i="ac2">Payouts</b> <span data-i="ac2v">To your bank</span></div><div><b style="font-weight:600" data-i="ac3">Prices and dates</b> <span data-i="ac3v">You decide</span></div></div><div class="tx"><h3 data-i="g5">Help opening your account</h3><p data-i="g5d">We sit down with you while you open it. You hold the password, and Turo pays you directly.</p></div></div>
+</div>
+</div></section>
+
+<section class="band price" id="price"><div class="wrap">
+<h2 data-i="p.h">One flat price per car</h2>
+<p class="sub" style="color:#33473f" data-i="p.p">A second car on the same visit gets the full setup for $100. We never take a share of your trips.</p>
+<div class="plans">
+<div class="plan"><h3 data-i="p1">Photos only</h3><div class="amt"><small>$</small>75</div><div class="unit" data-i="p1u">one time</div><ul><li data-i="p1a">12 or more photos</li><li data-i="p1b">Outside, inside, trunk and extras</li><li data-i="p1c">Good for a listing that needs better pictures</li></ul><a class="btn g" href="#ask" data-want="photos" data-i="p1c2">Ask for photos</a></div>
+<div class="plan pop"><h3 data-i="p2">Full setup</h3><div class="amt"><small>$</small>150</div><div class="unit" data-i="p2u">one time</div><ul><li data-i="p2a">The full set of photos</li><li data-i="p2b">Listing text in English, Portuguese and Spanish</li><li data-i="p2c">Renter guide that opens on any phone</li><li data-i="p2d">A page for your car, first 3 months included</li><li data-i="p2e">Help opening your account and the owner checklist</li></ul><a class="btn p" href="#ask" data-want="full" data-i="p2c2">Ask for the full setup</a></div>
+<div class="plan"><h3 data-i="p3">Upkeep</h3><div class="amt"><small>$</small>15</div><div class="unit" data-i="p3u">a month, stop anytime</div><ul><li data-i="p3a">Keeps your car page and guide online</li><li data-i="p3b">Text us a change and we update them</li><li data-i="p3c">New photos once a year</li></ul><a class="btn g" href="#ask" data-want="upkeep" data-i="p3c2">Ask about upkeep</a></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="e.h">What you keep from each trip</h2>
+<p class="sub" data-i="e.p">You pick one of Turo's three plans. The more you keep, the more you pay if the car gets damaged.</p>
+<div class="keep">
+<div class="kr"><h3 data-i="e1">More earnings</h3><div class="bar"><b style="width:90%">90%</b></div><p data-i="e1d">You pay up to $2,750 of a damage bill</p></div>
+<div class="kr"><h3 data-i="e2">Balanced</h3><div class="bar"><b style="width:80%">80%</b></div><p data-i="e2d">You pay up to $1,500 of a damage bill</p></div>
+<div class="kr"><h3 data-i="e3">More peace of mind</h3><div class="bar"><b style="width:70%">70%</b></div><p data-i="e3d">You pay up to $250 of a damage bill</p></div>
+</div>
+<p class="fine" style="margin-top:20px"><span data-i="e.s">Share of the trip price. Checked December 2026 on</span> <a href="https://help.turo.com/en_us/earnings-plans-in-brief-us-hosts-ryy_U4gE9" data-i="e.l">Turo's plan page</a></p>
+</div></section>
+
+<section class="band price" style="background:#eaf3f5"><div class="wrap">
+<h2 data-i="h.h">How it works</h2>
+<ol class="steps">
+<li><h3 data-i="h1t">Tell us about it</h3><span data-i="h1d">Year, make, model, miles and your town.</span></li>
+<li><h3 data-i="h2t">We come to you</h3><span data-i="h2d">We take photos in daylight, right after a wash. Plan on about an hour.</span></li>
+<li><h3 data-i="h3t">You check it</h3><span data-i="h3d">Within 3 days you get the photos, the text and your page. Tell us what to fix.</span></li>
+<li><h3 data-i="h4t">You turn it on</h3><span data-i="h4d">You publish from your own account, set the price and say yes or no to trips.</span></li>
+</ol>
+</div></section>
+
+<section class="band who"><div class="wrap">
+<h2 data-i="w.h">Who does what</h2>
+<div class="split">
+<div><h3 data-i="w1">We make</h3><ul><li data-i="w1a">Photos</li><li data-i="w1b">Text and translations</li><li data-i="w1c">Renter guide and car page</li></ul></div>
+<div><h3 data-i="w2">You run</h3><ul><li data-i="w2a">Your account, prices and dates</li><li data-i="w2b">Keys, cleaning and handoffs</li><li data-i="w2c">Renters, insurance and damage claims</li></ul></div>
+</div>
+<p class="note" data-i="w.n">We're an independent local service, not part of Turo. We don't rent out cars, hold keys or handle trip money.</p>
+</div></section>
+
+<section class="band"><div class="wrap rules">
+<div><h2 data-i="r.h">Before you list</h2><p class="sub" data-i="r.p">Three things that save trouble later. We go through them with you. This is a checklist, not legal or insurance advice.</p><p class="fine" data-i="r.d">Checked December 2026</p></div>
+<ul>
+<li><h3 data-i="r1">Call your car insurer</h3><p><span data-i="r1d">Turo wants a policy that lists the car, and says not to expect your own insurer to cover a trip. Ask if renting it out changes or cancels your policy, and get the answer in writing.</span> <a href="https://help.turo.com/en_us/legal-and-insurance-considerations-for-sharing-your-car-H1cQrNgVq" data-i="r1l">Turo's insurance page</a></p></li>
+<li><h3 data-i="r2">Read your loan or lease</h3><p data-i="r2d">Some don't allow car sharing. If you still owe on the car, ask the lender first.</p></li>
+<li><h3 data-i="r3">Plan handoffs away from the airport</h3><p><span data-i="r3d">Martha's Vineyard Airport doesn't allow Turo on its property. In summer 2026 it told Turo businesses that cars left there would be towed.</span> <a href="https://mvyairport.com/ground-transportation/" data-i="r3l">Airport rules</a></p></li>
+</ul>
+</div></section>
+
+<section class="band forms" id="ask"><div class="wrap">
+<h2 data-i="f.h">Tell us about your car</h2>
+<p style="color:#d5e9df;max-width:60ch" data-i="f.p">It takes about a minute. We'll text or call you within a day.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Car listing setup: new OWNER request">
+<input type="hidden" name="from_name" value="Island Web Co cars">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="r-name" data-i="name">Your name</label><input id="r-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="r-phone" data-i="phone">Phone or WhatsApp</label><input id="r-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="r-car" data-i="car">Year, make and model</label><input id="r-car" name="car" required data-ph="car.ph" placeholder="2019 Toyota RAV4"></div>
+<div class="f"><label for="r-miles" data-i="miles">Miles, about</label><input id="r-miles" name="miles" inputmode="numeric" required></div>
+<div class="f"><label for="r-town" data-i="town">Town</label><select id="r-town" name="town" required><option value="" data-i="pick">Choose one</option><option>Oak Bluffs</option><option>Edgartown</option><option>Vineyard Haven (Tisbury)</option><option>West Tisbury</option><option>Chilmark</option><option>Aquinnah</option></select></div>
+<div class="f"><label for="r-now" data-i="now">Is it on Turo now?</label><select id="r-now" name="listed_now"><option value="Not yet" data-i="now1">Not yet</option><option value="Yes" data-i="now2">Yes</option></select></div>
+<div class="f w"><label for="r-want" data-i="want">What do you need?</label><select id="r-want" name="wants"><option value="full" data-i="want1">Full setup, $150</option><option value="photos" data-i="want2">Photos only, $75</option><option value="upkeep" data-i="want3">Upkeep, $15 a month</option><option value="not sure" data-i="want4">Not sure yet</option></select></div>
+<div class="f w"><label for="r-msg"><span data-i="msg">Anything we should know?</span> <span class="opt" data-i="optional">(optional)</span></label><textarea id="r-msg" name="message" data-ph="msg.ph" placeholder="More than one car, a loan or lease, when it's free for photos…"></textarea></div>
+<div class="w"><button class="btn p" type="submit" data-i="send">Send</button></div>
+<p class="fine w" data-i="fine">We only use your details to reply to you.</p>
+</form>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="q.h">Questions</h2>
+<div class="faq">
+<details><summary data-i="q1">How much can my car make?</summary><p data-i="a1">It depends on the car, the season and how often it's free. In December 2026, cars on Turo's island page averaged about $44 to $152 a day, before Turo's share. We can't promise trips.</p></details>
+<details><summary data-i="q2">Is there anything besides Turo?</summary><p data-i="a2">For regular cars, Turo is the main one. Getaround closed in the US in February 2025. Turo doesn't take campers or motorcycles, but a camper can go on Outdoorsy, which keeps 20% to 25%. Ask us about setting that up.</p></details>
+<details><summary data-i="q3">What if I want to rent out several cars?</summary><p data-i="a3">Talk to your town hall and an accountant first, because it may count as a business. The setup is the same for each car.</p></details>
+<details><summary data-i="q4">What happens to my page after 3 months?</summary><p data-i="a4">Keep it online with upkeep for $15 a month, or let it go. Your photos, text and Turo listing stay yours either way.</p></details>
+</div>
+<p style="margin-top:22px;color:var(--mut)"><span data-i="q.more">Rather talk? Text or WhatsApp</span> <a href="https://wa.me/15082122496">508-212-2496</a> · <a href="mailto:contact@islandwebmv.com">contact@islandwebmv.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a></span>
+<span data-i="ft">Turo is a trademark of its owner. We're not affiliated with it.</span>
+</div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"Preparação de anúncios de carros","kick":"Para donos de carros em Martha's Vineyard","h1":"Alugue o carro que você não está usando.","lead":"Tiramos as fotos, escrevemos o anúncio em inglês, português e espanhol, fazemos um guia para quem aluga e ajudamos você a abrir sua conta no Turo. A conta e o dinheiro continuam seus.","cta1":"Falar do meu carro","cta2":"Ver uma página de exemplo","k.h":"O Turo aceita o seu carro?","k.p":"Escolha três respostas para comparar com as regras básicas do Turo.","k1":"Ano do modelo","k2":"Milhas","k2a":"Menos de 130.000","k2b":"130.000 ou mais","k3":"Título (title)","k3a":"Limpo (clean)","k3b":"Salvage ou perda total","k3c":"Não sei","pick":"Escolha","m.wait":"A resposta aparece aqui.","m.ok":"Atende às regras básicas. O carro também precisa ter seguro, estar registrado no seu nome ou no de alguém que autorize o anúncio, e valer até $200.000. Você precisa ter 21 anos ou mais.","m.year":"O Turo aceita carros de até 12 anos. Alguns clássicos são aceitos, então pergunte se o seu for um deles.","m.mi":"O Turo exige menos de 130.000 milhas na hora de anunciar.","m.ti":"O Turo não aceita carros com título salvage ou perda total no histórico.","m.q":"Consulte o título primeiro. Um relatório de histórico do veículo mostra isso.","g.h":"O que você recebe","g.p":"Tudo o que um bom anúncio precisa, feito para o seu carro. E é tudo seu.","g1":"Fotos de todos os lados","g1d":"12 ou mais, por fora e por dentro. Fotos reais, sem nada adicionado ou removido, porque o Turo não aceita fotos alteradas.","g2":"Anúncio em três idiomas","g2d":"Descrição, itens do carro e suas regras em inglês, português e espanhol, prontos para colar no Turo.","gd1":"Gasolina","gd1v":"Regular","gd2":"Dirigir na praia","gd2v":"Não pode","gd3":"Devolução","gd3v":"Mesmo nível de gasolina","g3":"Um guia para quem aluga","g3d":"Como ligar, gasolina, estacionamento, areia e devolução em uma página só, para receber menos mensagens.","g4":"Uma página para seu carro","g4d":"Um link para mandar a amigos e hóspedes da casa, com botão para o seu anúncio no Turo.","ac":"No seu nome","ac2":"Pagamentos","ac2v":"No seu banco","ac3":"Preços e datas","ac3v":"Você decide","g5":"Ajuda para abrir sua conta","g5d":"Sentamos com você enquanto você abre a conta. A senha é sua, e o Turo paga direto a você.","p.h":"Um preço fechado por carro","p.p":"Um segundo carro na mesma visita sai por $100 na preparação completa. Nunca ficamos com parte das suas viagens.","p1":"Só fotos","p1u":"uma vez","p1a":"12 ou mais fotos","p1b":"Por fora, por dentro, porta-malas e extras","p1c":"Bom para anúncios que precisam de fotos melhores","p1c2":"Pedir fotos","p2":"Preparação completa","p2u":"uma vez","p2a":"Todas as fotos","p2b":"Texto do anúncio em inglês, português e espanhol","p2c":"Guia que abre em qualquer celular","p2d":"Página do seu carro, com 3 meses incluídos","p2e":"Ajuda para abrir a conta e a lista do dono","p2c2":"Pedir a preparação completa","p3":"Manutenção","p3u":"por mês, pare quando quiser","p3a":"Mantém a página e o guia no ar","p3b":"Mande a mudança por mensagem e nós atualizamos","p3c":"Fotos novas uma vez por ano","p3c2":"Perguntar sobre manutenção","e.h":"Quanto fica com você em cada viagem","e.p":"Você escolhe um dos três planos do Turo. Quanto mais você fica, mais paga se o carro for danificado.","e1":"Mais ganhos","e1d":"Você paga até $2.750 de um conserto","e2":"Equilibrado","e2d":"Você paga até $1.500 de um conserto","e3":"Mais tranquilidade","e3d":"Você paga até $250 de um conserto","e.s":"Parte do preço da viagem. Verificado em dezembro de 2026 na","e.l":"página de planos do Turo","h.h":"Como funciona","h1t":"Conte sobre o carro","h1d":"Ano, marca, modelo, milhas e sua cidade.","h2t":"Vamos até você","h2d":"Tiramos as fotos de dia, logo depois de uma lavagem. Reserve cerca de uma hora.","h3t":"Você confere","h3d":"Em até 3 dias você recebe as fotos, o texto e a página. Diga o que mudar.","h4t":"Você ativa","h4d":"Você publica na sua conta, define o preço e aceita ou recusa as viagens.","w.h":"Quem faz o quê","w1":"Nós fazemos","w1a":"Fotos","w1b":"Textos e traduções","w1c":"Guia e página do carro","w2":"Você cuida","w2a":"Da sua conta, preços e datas","w2b":"Das chaves, limpeza e entregas","w2c":"De quem aluga, do seguro e dos danos","w.n":"Somos um serviço local independente, sem ligação com o Turo. Não alugamos carros, não guardamos chaves e não recebemos dinheiro das viagens.","r.h":"Antes de anunciar","r.p":"Três passos que evitam problemas depois. Passamos por eles com você. É uma lista de verificação, não orientação jurídica ou de seguros.","r.d":"Verificado em dezembro de 2026","r1":"Ligue para o seguro do carro","r1d":"O Turo exige um seguro que inclua o carro e avisa para não contar com a sua seguradora durante uma viagem. Pergunte se alugar o carro muda ou cancela seu seguro, e peça a resposta por escrito.","r1l":"Página de seguros do Turo","r2":"Leia seu financiamento ou leasing","r2d":"Alguns não permitem compartilhar o carro. Se ainda deve o carro, pergunte antes ao banco.","r3":"Combine entregas longe do aeroporto","r3d":"O aeroporto de Martha's Vineyard não permite o Turo na sua área. No verão de 2026, avisou empresas do Turo que carros deixados lá seriam rebocados.","r3l":"Regras do aeroporto","f.h":"Conte sobre seu carro","f.p":"Leva cerca de um minuto. Respondemos por mensagem ou ligação em até um dia.","name":"Seu nome","phone":"Telefone ou WhatsApp","car":"Ano, marca e modelo","car.ph":"2019 Toyota RAV4","miles":"Milhas, mais ou menos","town":"Cidade","now":"Já está no Turo?","now1":"Ainda não","now2":"Sim","want":"Do que você precisa?","want1":"Preparação completa, $150","want2":"Só fotos, $75","want3":"Manutenção, $15 por mês","want4":"Ainda não sei","msg":"Algo que devemos saber?","optional":"(opcional)","msg.ph":"Mais de um carro, financiamento ou leasing, quando está livre para as fotos…","send":"Enviar","fine":"Usamos seus dados só para responder a você.","q.h":"Perguntas","q1":"Quanto meu carro pode render?","a1":"Depende do carro, da época e de quantos dias está livre. Em dezembro de 2026, os carros na página do Turo para a ilha tinham média de $44 a $152 por dia, antes da parte do Turo. Não podemos prometer viagens.","q2":"Existe algo além do Turo?","a2":"Para carros comuns, o Turo é o principal. O Getaround fechou nos EUA em fevereiro de 2025. O Turo não aceita campers nem motos, mas um camper pode ir para o Outdoorsy, que fica com 20% a 25%. Pergunte sobre essa preparação.","q3":"E se eu quiser alugar vários carros?","a3":"Fale antes com a prefeitura (town hall) e um contador, porque pode contar como empresa. A preparação é igual para cada carro.","q4":"O que acontece com a página depois de 3 meses?","a4":"Mantenha no ar com a manutenção de $15 por mês, ou deixe sair. As fotos, os textos e o anúncio no Turo continuam seus.","q.more":"Prefere conversar? Mensagem ou WhatsApp","ft":"Turo é marca do seu proprietário. Não temos ligação com a empresa."},
+es:{"by":"Preparación de anuncios de carros","kick":"Para dueños de carros en Martha's Vineyard","h1":"Alquila el carro que no estás usando.","lead":"Tomamos las fotos, escribimos el anuncio en inglés, portugués y español, hacemos una guía para quien alquila y te ayudamos a abrir tu cuenta de Turo. La cuenta y el dinero siguen siendo tuyos.","cta1":"Hablar de mi carro","cta2":"Ver una página de ejemplo","k.h":"¿Turo acepta tu carro?","k.p":"Elige tres respuestas para compararlo con las reglas básicas de Turo.","k1":"Año del modelo","k2":"Millas","k2a":"Menos de 130,000","k2b":"130,000 o más","k3":"Título (title)","k3a":"Limpio (clean)","k3b":"Salvage o pérdida total","k3c":"No sé","pick":"Elige","m.wait":"La respuesta aparece aquí.","m.ok":"Cumple las reglas básicas. El carro también debe tener seguro, estar registrado a tu nombre o al de alguien que te autorice, y valer $200,000 o menos. Debes tener 21 años o más.","m.year":"Turo acepta carros de hasta 12 años. Algunos clásicos se permiten, así que pregúntanos si el tuyo lo es.","m.mi":"Turo pide menos de 130,000 millas al anunciarlo.","m.ti":"Turo no acepta carros con título salvage o pérdida total en su historial.","m.q":"Revisa el título primero. Un informe de historial del vehículo lo muestra.","g.h":"Lo que recibes","g.p":"Todo lo que necesita un buen anuncio, hecho para tu carro. Y todo es tuyo.","g1":"Fotos de todos los lados","g1d":"12 o más, por fuera y por dentro. Fotos reales, sin agregar ni quitar nada, porque Turo no permite fotos alteradas.","g2":"Anuncio en tres idiomas","g2d":"Descripción, características y tus reglas en inglés, portugués y español, listas para pegar en Turo.","gd1":"Gasolina","gd1v":"Regular","gd2":"Manejar en la playa","gd2v":"No se permite","gd3":"Devolución","gd3v":"Mismo nivel de gasolina","g3":"Una guía para quien alquila","g3d":"Cómo encenderlo, gasolina, estacionamiento, arena y devolución en una sola página, para que te escriban menos.","g4":"Una página para tu carro","g4d":"Un enlace para compartir con amigos y huéspedes, con un botón a tu anuncio en Turo.","ac":"A tu nombre","ac2":"Pagos","ac2v":"A tu banco","ac3":"Precios y fechas","ac3v":"Tú decides","g5":"Ayuda para abrir tu cuenta","g5d":"Nos sentamos contigo mientras la abres. La contraseña es tuya y Turo te paga directamente.","p.h":"Un precio fijo por carro","p.p":"Un segundo carro en la misma visita sale en $100 con la preparación completa. Nunca tomamos parte de tus viajes.","p1":"Solo fotos","p1u":"una vez","p1a":"12 o más fotos","p1b":"Exterior, interior, maletero y extras","p1c":"Bueno para anuncios que necesitan mejores fotos","p1c2":"Pedir fotos","p2":"Preparación completa","p2u":"una vez","p2a":"Todas las fotos","p2b":"Texto del anuncio en inglés, portugués y español","p2c":"Guía que abre en cualquier teléfono","p2d":"Página de tu carro, con 3 meses incluidos","p2e":"Ayuda para abrir la cuenta y la lista del dueño","p2c2":"Pedir la preparación completa","p3":"Mantenimiento","p3u":"al mes, cancela cuando quieras","p3a":"Mantiene la página y la guía en línea","p3b":"Envíanos el cambio por mensaje y lo actualizamos","p3c":"Fotos nuevas una vez al año","p3c2":"Preguntar por mantenimiento","e.h":"Lo que te quedas de cada viaje","e.p":"Eliges uno de los tres planes de Turo. Cuanto más te quedas, más pagas si el carro se daña.","e1":"Más ganancias","e1d":"Pagas hasta $2,750 de una reparación","e2":"Equilibrado","e2d":"Pagas hasta $1,500 de una reparación","e3":"Más tranquilidad","e3d":"Pagas hasta $250 de una reparación","e.s":"Parte del precio del viaje. Verificado en diciembre de 2026 en la","e.l":"página de planes de Turo","h.h":"Cómo funciona","h1t":"Cuéntanos del carro","h1d":"Año, marca, modelo, millas y tu pueblo.","h2t":"Vamos a donde estés","h2d":"Tomamos las fotos de día, justo después de lavarlo. Calcula cerca de una hora.","h3t":"Tú revisas","h3d":"En 3 días recibes las fotos, el texto y tu página. Dinos qué cambiar.","h4t":"Tú lo activas","h4d":"Publicas desde tu cuenta, pones el precio y aceptas o rechazas los viajes.","w.h":"Quién hace qué","w1":"Nosotros hacemos","w1a":"Fotos","w1b":"Textos y traducciones","w1c":"Guía y página del carro","w2":"Tú manejas","w2a":"Tu cuenta, precios y fechas","w2b":"Llaves, limpieza y entregas","w2c":"Quien alquila, el seguro y los daños","w.n":"Somos un servicio local independiente, sin relación con Turo. No alquilamos carros, no guardamos llaves ni manejamos dinero de los viajes.","r.h":"Antes de anunciar","r.p":"Tres pasos que evitan problemas después. Los repasamos contigo. Es una lista de verificación, no asesoría legal ni de seguros.","r.d":"Verificado en diciembre de 2026","r1":"Llama a tu seguro","r1d":"Turo pide una póliza que incluya el carro y avisa que no cuentes con tu aseguradora durante un viaje. Pregunta si alquilarlo cambia o cancela tu póliza, y pide la respuesta por escrito.","r1l":"Página de seguros de Turo","r2":"Lee tu préstamo o leasing","r2d":"Algunos no permiten compartir el carro. Si todavía lo debes, pregunta primero al banco.","r3":"Planea entregas lejos del aeropuerto","r3d":"El aeropuerto de Martha's Vineyard no permite Turo en su propiedad. En el verano de 2026 avisó a negocios de Turo que remolcaría los carros que dejaran allí.","r3l":"Reglas del aeropuerto","f.h":"Cuéntanos de tu carro","f.p":"Toma cerca de un minuto. Te escribimos o llamamos en un día.","name":"Tu nombre","phone":"Teléfono o WhatsApp","car":"Año, marca y modelo","car.ph":"2019 Toyota RAV4","miles":"Millas, más o menos","town":"Pueblo","now":"¿Ya está en Turo?","now1":"Todavía no","now2":"Sí","want":"¿Qué necesitas?","want1":"Preparación completa, $150","want2":"Solo fotos, $75","want3":"Mantenimiento, $15 al mes","want4":"Aún no sé","msg":"¿Algo que debamos saber?","optional":"(opcional)","msg.ph":"Más de un carro, préstamo o leasing, cuándo está libre para las fotos…","send":"Enviar","fine":"Solo usamos tus datos para responderte.","q.h":"Preguntas","q1":"¿Cuánto puede ganar mi carro?","a1":"Depende del carro, la temporada y cuántos días está libre. En diciembre de 2026, los carros en la página de Turo para la isla promediaban entre $44 y $152 al día, antes de la parte de Turo. No podemos prometer viajes.","q2":"¿Hay algo además de Turo?","a2":"Para carros comunes, Turo es el principal. Getaround cerró en Estados Unidos en febrero de 2025. Turo no acepta campers ni motos, pero un camper puede ir en Outdoorsy, que se queda con el 20% al 25%. Pregúntanos por esa preparación.","q3":"¿Y si quiero alquilar varios carros?","a3":"Habla primero con el ayuntamiento (town hall) y un contador, porque puede contar como negocio. La preparación es igual para cada carro.","q4":"¿Qué pasa con mi página después de 3 meses?","a4":"Mantenla en línea con el mantenimiento de $15 al mes, o déjala ir. Tus fotos, textos y anuncio en Turo siguen siendo tuyos.","q.more":"¿Prefieres hablar? Mensaje o WhatsApp","ft":"Turo es marca de su dueño. No tenemos relación con la empresa."}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+document.querySelectorAll('[data-want]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('r-want').value=a.dataset.want}));
+const $=i=>document.getElementById(i),yr=$('k-year'),Y=new Date().getFullYear();for(let y=Y+1;y>=2005;y--)yr.add(new Option(y,y));yr.add(new Option('≤ 2004','2004'));
+const chk=()=>{const y=yr.value,m=$('k-mi').value,t=$('k-ti').value,all=y&&m&&t,s={year:y&&+y<Y-12,mi:m==='n',ti:t==='n',q:t==='q'};const bad=s.year||s.mi||s.ti;
+s.ok=all&&!bad&&!s.q;s.wait=!bad&&!s.q&&!all;for(const k in s)$('m-'+k).hidden=!s[k];$('k-res').className='res'+(bad?' n':s.ok?' y':'')};
+['k-year','k-mi','k-ti'].forEach(i=>$(i).addEventListener('change',chk));chk();
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>
