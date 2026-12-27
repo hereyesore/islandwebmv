@@ -1,0 +1,7 @@
+/* Sailboat mouse cursor. The hotspot (10 2) is the tip of the sail. Links and buttons swap the two colors. Touch screens ignore it. */
+:root{--boat:url(/cursor.png) 10 2,auto;--boat-link:url(/cursor-link.png) 10 2,pointer}
+@supports (cursor:-webkit-image-set(url(/cursor.png) 1x) 10 2,auto){:root{--boat:-webkit-image-set(url(/cursor.png) 1x,url(/cursor-2x.png) 2x) 10 2,auto;--boat-link:-webkit-image-set(url(/cursor-link.png) 1x,url(/cursor-link-2x.png) 2x) 10 2,pointer}}
+@supports (cursor:image-set(url(/cursor.png) 1x) 10 2,auto){:root{--boat:image-set(url(/cursor.png) 1x,url(/cursor-2x.png) 2x) 10 2,auto;--boat-link:image-set(url(/cursor-link.png) 1x,url(/cursor-link-2x.png) 2x) 10 2,pointer}}
+html{cursor:var(--boat)}
+a[href],button,select,summary{cursor:var(--boat-link)}
+input[type=checkbox],input[type=radio],label,option{cursor:inherit}

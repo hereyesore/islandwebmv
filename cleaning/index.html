@@ -5,6 +5,7 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
 <link rel="canonical" href="https://islandwebmv.com/cleaning/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -26,9 +27,9 @@ a{color:inherit}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
 .logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
 .seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
-.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:pointer}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
 .seg button.on{background:#fff;color:var(--g)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
 .btn.p{background:var(--co);color:#fff;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
 .btn.p:hover{background:var(--co2)}
 .btn.l{background:var(--lime);color:var(--g)}
@@ -61,7 +62,7 @@ section.band{padding:clamp(48px,7vw,92px) 0}
 .side li span{color:var(--mut);font-size:15px}
 .forms{background:var(--g2);color:#fff}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 22px}
-.tabs button{font:700 16px "Plus Jakarta Sans",sans-serif;min-height:50px;padding:0 22px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.tabs button{font:700 16px "Plus Jakarta Sans",sans-serif;min-height:50px;padding:0 22px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:var(--boat-link,pointer)}
 .tabs button[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:var(--g)}
 form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px}
 form[hidden]{display:none}
@@ -75,7 +76,7 @@ input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6
 textarea{min-height:96px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;background:#f6f9f7;border:1.5px solid var(--ln);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.chips label{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;background:#f6f9f7;border:1.5px solid var(--ln);border-radius:999px;padding:0 14px;min-height:44px;cursor:var(--boat-link,pointer)}
 .chips input{width:18px;height:18px;min-height:0;padding:0;accent-color:var(--g)}
 .chips label:has(input:checked){background:var(--lime);border-color:var(--g3)}
 .fine{font-size:14px;color:var(--mut);margin:0}
@@ -83,7 +84,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);back
 .sr{position:absolute;left:-9999px}
 .faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
 details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
-summary{cursor:pointer;font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
 details[open] summary::after{content:"–"}
 details p{color:var(--mut);padding-bottom:16px;margin:0}
