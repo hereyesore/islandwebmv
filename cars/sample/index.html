@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunny, the island 4x4 (sample car page) · Island Web Co</title>
+<meta name="description" content="A sample of the page Island Web Co makes for a Martha's Vineyard car on Turo. This car is made up.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Sample car page: Sunny, the island 4x4">
+<meta property="og:description" content="What your car's own page could look like. English · Português · Español.">
+<meta property="og:image" content="https://islandwebmv.com/cars/share.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--b:#0f6073;--b2:#12303c;--sand:#fff1c2;--co:#ffcb3d;--ink:#14242f;--mut:#51626d;--ln:#d9e0e4;--hy:#dff0f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Bowlby One","Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,70px)}h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin-bottom:14px}
+h3{font-size:17px;margin:0 0 4px}p{margin:0 0 12px}a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,20px)}
+.demo{background:#00463c;color:#fff;font-size:15px}
+.demo .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-block:12px}
+.demo span{flex:1 1 280px}.demo a{font-weight:600;padding:6px 0}
+.nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--ln)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.nav b{font:400 20px "Bowlby One","Arial Black",sans-serif;margin-right:auto;color:var(--b)}
+.nav nav{display:flex;gap:20px}.nav nav a{text-decoration:none;font-weight:500;font-size:15px}
+.seg{display:flex;background:#edf2f5;border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:var(--b2);background:none;border:0;border-radius:999px;padding:0 11px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:var(--b);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.pics{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;margin:22px auto 0;max-width:1240px;padding:0 max(2vw,16px)}
+.pics img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+.pics img:first-child{grid-row:span 2;border-radius:22px 12px 12px 22px}.pics img:nth-child(3){border-top-right-radius:22px}.pics img:nth-child(5){border-bottom-right-radius:22px}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding-block:clamp(32px,5vw,56px) clamp(44px,6vw,72px);align-items:start}
+.where{color:var(--b);font-weight:600;margin:0 0 8px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;padding:0;margin:16px 0 22px;font-weight:600}
+.big{font-size:18.5px;max-width:60ch}
+.book{background:var(--b);color:#fff;border-radius:22px;padding:28px}
+.book h2{font-size:26px;margin-bottom:8px}.book p{color:#dbe8f1}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;font-weight:700;margin-top:10px;background:#fff;color:var(--b2);text-decoration:none}
+.btn.c{background:var(--co);color:#12303c}
+.book small{display:block;margin-top:14px;font-size:14px;color:#dbe8f1}
+.rooms{background:var(--sand);padding:clamp(44px,6vw,76px) 0}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:22px}
+.rg p{color:var(--mut);margin:0}
+.has{columns:3;gap:28px;list-style:none;margin:34px 0 0;padding:26px 0 0;border-top:1px solid #ecd68c}
+.has li{break-inside:avoid;padding:5px 0 5px 26px;position:relative}
+.has li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:6px;border:solid var(--b);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.guide{padding:clamp(44px,6vw,76px) 0}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;margin-top:18px}
+.gg div{padding:18px 0;border-top:1px solid var(--ln)}.gg p{margin:0;color:var(--mut)}
+.isl{background:var(--hy);padding:clamp(44px,6vw,76px) 0}
+.isl .rg{grid-template-columns:repeat(3,minmax(0,1fr))}.isl .rg p{color:#46545f}
+footer{background:var(--b2);color:#dbe8f1;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}footer a{color:#fff}
+@media(max-width:860px){.top,.gg{grid-template-columns:minmax(0,1fr)}.rg,.isl .rg{grid-template-columns:minmax(0,1fr);gap:18px}.has{columns:2}.nav nav{display:none}}
+@media(max-width:640px){.pics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-inline:20px;scroll-padding-inline:20px}.pics img,.pics img:first-child{flex:0 0 86%;height:auto;scroll-snap-align:start;border-radius:18px!important}.has{columns:1}}
+</style></head><body>
+<div class="demo"><div class="wrap"><span data-i="demo">Sample page. This car is made up, and the drawings stand where your photos would go.</span><a href="/cars/" data-i="demo2">Get one for your car</a></div></div>
+<header class="nav"><div class="wrap"><b>Sunny</b>
+<nav aria-label="Main"><a href="#car" data-i="n1">The car</a><a href="#guide" data-i="n2">Renter guide</a><a href="#island" data-i="n3">Driving the island</a></nav>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div></div></header>
+<main>
+<div class="pics" tabindex="0" role="region" aria-label="Photos"><img src="/cars/sample/img/side.svg" alt="Yellow four-door 4x4 with a surfboard on the roof, on a beach road by a lighthouse"><img src="/cars/sample/img/front.svg" alt="Front of the 4x4 in a cottage driveway"><img src="/cars/sample/img/dash.svg" alt="Dashboard with a map screen and the ocean ahead"><img src="/cars/sample/img/seats.svg" alt="Back seat with three belts"><img src="/cars/sample/img/trunk.svg" alt="Open trunk with a cooler, beach chair and towels"></div>
+<div class="wrap top">
+<div><p class="where" data-i="where">Vineyard Haven, Martha's Vineyard</p><h1 data-i="h1">Sunny, the island 4x4</h1>
+<ul class="facts"><li data-i="f1">Seats 5</li><li data-i="f2">Automatic</li><li data-i="f3">4x4</li><li data-i="f4">2021</li></ul>
+<p class="big" data-i="d1">A bright yellow four-door with room for five, a week of groceries and everyone's beach chairs. Easy to drive and very easy to find in a parking lot.</p>
+<p data-i="d2">There's a roof rack for boards, a cooler in the back, and a phone cable up front. It's cleaned before every trip.</p></div>
+<aside class="book"><h2 data-i="b.h">Dates and prices</h2><p data-i="b.p">See the calendar and book on Turo.</p>
+<span class="btn c">Turo</span>
+<small data-i="b.n">On your page, this button opens your own listing.</small></aside>
+</div>
+<section class="rooms" id="car"><div class="wrap"><h2 data-i="r.h">What's in the car</h2>
+<ul class="has" style="margin-top:8px;border:0;padding-top:0"><li data-i="a1">Bluetooth and backup camera</li><li data-i="a2">Air conditioning</li><li data-i="a3">Phone cable and mount</li><li data-i="a4">Roof rack</li><li data-i="a5">Cooler and 2 beach chairs</li><li data-i="a6">Car seat, if you ask first</li><li data-i="a7">Spare tire and jack</li><li data-i="a8">Paper island map</li><li data-i="a9">Beach towels</li></ul></div></section>
+<section class="guide" id="guide"><div class="wrap"><h2 data-i="g.h">Renter guide</h2><p style="color:var(--mut);max-width:60ch" data-i="g.p">Open this on your phone at pickup.</p>
+<div class="gg"><div><h3 data-i="g1">Pickup</h3><p data-i="g1d">Your host sends the meeting spot and key steps in the Turo app.</p></div>
+<div><h3 data-i="g2">Before you drive</h3><p data-i="g2d">Take photos in the app: every side, the inside, the gas gauge and the miles.</p></div>
+<div><h3 data-i="g3">Gas</h3><p data-i="g3d">Regular only. Bring it back at the level you got it.</p></div>
+<div><h3 data-i="g4">Sand and wet towels</h3><p data-i="g4d">Shake everything out first. There's a bag for wet things in the trunk.</p></div>
+<div><h3 data-i="g5">Where it can't go</h3><p data-i="g5d">Please stay on roads. No driving on the beach, and no smoking inside.</p></div>
+<div><h3 data-i="g6">Bringing it back</h3><p data-i="g6d">Same spot, windows up, photos again in the app. If something breaks, message your host there.</p></div></div></div></section>
+<section class="isl" id="island"><div class="wrap"><h2 data-i="i.h">Driving the island</h2>
+<div class="rg"><div><h3 data-i="i1">From the ferry</h3><p data-i="i1d">Boats land in Vineyard Haven all year and in Oak Bluffs in season. Check which dock is on your ticket.</p></div><div><h3 data-i="i2">Not at the airport</h3><p data-i="i2d">Turo cars aren't allowed on airport property. Flying in? Take a taxi or the VTA bus to the pickup spot.</p></div><div><h3 data-i="i3">A good first drive</h3><p data-i="i3d">Head west to the Aquinnah cliffs and Gay Head Light. Leave time to stop in Menemsha on the way back.</p></div></div></div></section>
+</main>
+<footer><div class="wrap"><span data-i="ft">Independent page, not made by Turo</span><span><span data-i="ft2">Page by</span> <a href="/cars/">Island Web Co</a></span></div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"demo":"Página de exemplo. Este carro é inventado, e os desenhos estão no lugar das suas fotos.","demo2":"Quero uma para meu carro","n1":"O carro","n2":"Guia","n3":"Dirigindo na ilha","where":"Vineyard Haven, Martha's Vineyard","h1":"Sunny, o 4x4 da ilha","f1":"5 lugares","f2":"Automático","f3":"4x4","f4":"2021","d1":"Um quatro portas amarelo com espaço para cinco, as compras da semana e as cadeiras de praia de todo mundo. Fácil de dirigir e muito fácil de achar no estacionamento.","d2":"Tem rack no teto para pranchas, cooler atrás e cabo de celular na frente. É limpo antes de cada viagem.","b.h":"Datas e preços","b.p":"Veja o calendário e reserve no Turo.","b.n":"Na sua página, este botão abre o seu anúncio.","r.h":"O que tem no carro","a1":"Bluetooth e câmera de ré","a2":"Ar-condicionado","a3":"Cabo e suporte de celular","a4":"Rack de teto","a5":"Cooler e 2 cadeiras de praia","a6":"Cadeirinha, se pedir antes","a7":"Estepe e macaco","a8":"Mapa da ilha em papel","a9":"Toalhas de praia","g.h":"Guia de quem aluga","g.p":"Abra no celular na hora de pegar o carro.","g1":"Retirada","g1d":"Seu anfitrião manda o local e como pegar a chave pelo app do Turo.","g2":"Antes de dirigir","g2d":"Tire fotos no app: todos os lados, o interior, o nível de gasolina e as milhas.","g3":"Gasolina","g3d":"Só regular. Devolva no mesmo nível em que recebeu.","g4":"Areia e toalhas molhadas","g4d":"Sacuda tudo antes. Há uma sacola para coisas molhadas no porta-malas.","g5":"Onde não pode ir","g5d":"Fique nas estradas, por favor. Não dirija na praia e não fume dentro.","g6":"Devolução","g6d":"Mesmo local, vidros fechados, fotos de novo no app. Se algo quebrar, avise seu anfitrião por lá.","i.h":"Dirigindo na ilha","i1":"Chegando de balsa","i1d":"Os barcos chegam em Vineyard Haven o ano todo e em Oak Bluffs na temporada. Veja qual porto está na sua passagem.","i2":"No aeroporto, não","i2d":"Carros do Turo não são permitidos na área do aeroporto. Vem de avião? Pegue um táxi ou o ônibus da VTA até o local de retirada.","i3":"Um bom primeiro passeio","i3d":"Vá para o oeste até as falésias de Aquinnah e o farol Gay Head. Deixe tempo para parar em Menemsha na volta.","ft":"Página independente, não feita pelo Turo","ft2":"Página feita por"},
+es:{"demo":"Página de ejemplo. Este carro es inventado, y los dibujos están donde irían tus fotos.","demo2":"Quiero una para mi carro","n1":"El carro","n2":"Guía","n3":"Manejar en la isla","where":"Vineyard Haven, Martha's Vineyard","h1":"Sunny, el 4x4 de la isla","f1":"5 asientos","f2":"Automático","f3":"4x4","f4":"2021","d1":"Un cuatro puertas amarillo con espacio para cinco, las compras de la semana y las sillas de playa de todos. Fácil de manejar y muy fácil de encontrar en el estacionamiento.","d2":"Tiene portaequipaje en el techo para tablas, una hielera atrás y cable para el teléfono adelante. Se limpia antes de cada viaje.","b.h":"Fechas y precios","b.p":"Mira el calendario y reserva en Turo.","b.n":"En tu página, este botón abre tu propio anuncio.","r.h":"Lo que trae el carro","a1":"Bluetooth y cámara de reversa","a2":"Aire acondicionado","a3":"Cable y soporte de teléfono","a4":"Portaequipaje de techo","a5":"Hielera y 2 sillas de playa","a6":"Silla de niño, si la pides antes","a7":"Llanta de repuesto y gato","a8":"Mapa de la isla en papel","a9":"Toallas de playa","g.h":"Guía para quien alquila","g.p":"Ábrela en tu teléfono al recoger el carro.","g1":"Recogida","g1d":"Tu anfitrión te envía el lugar y los pasos de la llave en la app de Turo.","g2":"Antes de manejar","g2d":"Toma fotos en la app: todos los lados, el interior, el nivel de gasolina y las millas.","g3":"Gasolina","g3d":"Solo regular. Devuélvelo con el mismo nivel.","g4":"Arena y toallas mojadas","g4d":"Sacude todo primero. Hay una bolsa para cosas mojadas en el maletero.","g5":"Por dónde no puede ir","g5d":"Quédate en las calles, por favor. No manejes en la playa ni fumes adentro.","g6":"Devolución","g6d":"Mismo lugar, ventanas cerradas, fotos otra vez en la app. Si algo se rompe, avisa a tu anfitrión por ahí.","i.h":"Manejar en la isla","i1":"Desde el ferry","i1d":"Los barcos llegan a Vineyard Haven todo el año y a Oak Bluffs en temporada. Revisa qué muelle dice tu boleto.","i2":"En el aeropuerto, no","i2d":"Los carros de Turo no se permiten en el aeropuerto. ¿Llegas en avión? Toma un taxi o el autobús VTA hasta el lugar de recogida.","i3":"Un buen primer paseo","i3d":"Ve al oeste hasta los acantilados de Aquinnah y el faro Gay Head. Deja tiempo para parar en Menemsha al regreso.","ft":"Página independiente, no hecha por Turo","ft2":"Página hecha por"}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>
