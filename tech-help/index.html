@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tech help at home on Martha's Vineyard · Island Web Co</title>
+<meta name="description" content="Wi-Fi, TVs, printers and guest instructions set up at your Martha's Vineyard house, in English, Portuguese and Spanish. $75 an hour.">
+<meta property="og:title" content="Wi-Fi and TVs working before your guests arrive">
+<meta property="og:description" content="We come to the house, get it working and leave simple instructions. $75 an hour.">
+<meta property="og:image" content="https://islandwebmv.com/img/share.jpg">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="stylesheet" href="/menu.css">
+<link rel="canonical" href="https://islandwebmv.com/tech-help/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--cot:#c33d29;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.025em;text-wrap:pretty}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
+.btn.p{background:var(--co);color:#2a0a04;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:#ff8370}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.g{background:var(--g);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,5vw,68px) 0 clamp(48px,6vw,84px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:18px;color:#d5e9df;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative;padding-bottom:clamp(44px,6vw,78px)}
+.art>img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.strip{position:absolute;left:6%;right:6%;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;padding:8px;border-radius:18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.band{padding:clamp(52px,7vw,96px) 0}
+.price{background:var(--lime)}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.plan.pop{background:var(--g);color:#fff}
+.amt{font:800 60px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:12px 0 4px;color:var(--g)}
+.pop .amt{color:#fff;font-size:76px}
+.amt small{font-size:.45em;vertical-align:.75em;margin-right:3px;letter-spacing:0}
+.unit{color:var(--mut);font-size:15px}.pop .unit{color:var(--lime2)}
+.plan ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border:solid var(--co);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.plan .btn{margin-top:auto}
+.also{margin-top:22px;max-width:80ch;color:#33473f}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans",sans-serif;color:var(--co);margin-bottom:10px}
+.steps span{color:var(--mut)}
+.who{background:var(--g2);color:#fff}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.split div{border-radius:24px;padding:28px;background:rgba(255,255,255,.07)}
+.split div+div{background:var(--lime);color:var(--ink)}
+.split ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
+.note{margin:24px 0 0;max-width:74ch;color:#d5e9df}
+.rules{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{padding:18px 0;border-bottom:1px solid var(--ln)}.rules li:first-child{padding-top:0}
+.rules li p{color:var(--mut);margin:0}
+.forms{background:var(--g);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px;margin-top:26px}
+.f{display:grid;gap:6px;align-content:start}
+.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid #c9d6d0;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g2);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:940px){.hero .wrap,.rules{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){form,.split{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn,.plan .btn{width:100%}.steps{grid-template-columns:minmax(0,1fr);gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px}.steps li::before{grid-row:span 2;font-size:32px}}
+.chk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.box{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.res{grid-column:1/-1;border-radius:14px;padding:16px 18px;background:#f0f4f2;color:var(--mut)}
+.res p{margin:0}.res p+p{margin-top:8px}
+.res.y{background:var(--lime);color:#17382b}.res.n{background:#ffe3dc;color:#5a1a0e}
+@media(max-width:940px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.box{grid-template-columns:minmax(0,1fr)}}
+.looks{columns:2;column-gap:56px;list-style:none;padding:0;margin:26px 0 0;max-width:1000px}
+.looks li{break-inside:avoid;padding:13px 0 13px 30px;border-bottom:1px solid var(--ln);position:relative;font-weight:500}
+.looks li::before{content:"";position:absolute;left:3px;top:20px;width:13px;height:7px;border:solid var(--cot);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.cost{display:flex;flex-wrap:wrap;gap:20px 56px;align-items:center}
+.cost .amt{margin:0;font-size:clamp(72px,9vw,112px)}.cost div{max-width:56ch}.cost p{margin:0;color:#33473f}
+.ck{display:flex;gap:12px;align-items:center;font-weight:500}.ck input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--g)}
+@media(max-width:640px){.looks{columns:1}}
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.solo .art{padding:0}
+@media(max-width:940px){.steps.three{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Island Web&nbsp;Co<small data-i="by">Tech help</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+<script src="/menu.js"></script>
+
+<main>
+<section class="hero solo"><div class="wrap">
+<div>
+<h1 data-i="h1">Wi-Fi and TVs working before your guests arrive.</h1>
+<p class="lead" data-i="lead">We come to the house, get everything connected and leave a simple guest card in English, Portuguese and Spanish. Not a rental? We help at home too.</p>
+<div class="ctas"><a class="btn p" href="#ask" data-i="cta1">Tell us what's not working</a><a class="btn o" href="https://wa.me/15082122496" data-i="cta2">Text or WhatsApp us</a></div>
+</div>
+<div class="art"><img src="/img/tech.svg" alt=""></div>
+</div></section>
+
+<section class="band price" id="price"><div class="wrap cost">
+<div class="amt"><small>$</small>75</div>
+<div><h2 data-i="p.h">An hour, at your house</h2><p data-i="p.p">1-hour minimum. We tell you how long it should take before we come. If you need to buy something, like a Wi-Fi extender, you see the price first.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="l.h">What we set up</h2>
+<ul class="looks">
+<li data-i="l1">Wi-Fi that reaches every room</li>
+<li data-i="l2">Smart TVs and streaming</li>
+<li data-i="l3">Printers</li>
+<li data-i="l4">Phones, tablets and laptops</li>
+<li data-i="l5">Video calls</li>
+<li data-i="l6">A guest card with the Wi-Fi password and TV steps</li>
+</ul>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 data-i="h.h">How it goes</h2>
+<ol class="steps three">
+<li><h3 data-i="h1t">Tell us the problem</h3><span data-i="h1d">A photo of the box, the screen or the error helps.</span></li>
+<li><h3 data-i="h2t">We come by</h3><span data-i="h2d">You, or someone you choose, lets us in.</span></li>
+<li><h3 data-i="h3t">You try it</h3><span data-i="h3d">We test everything with you and write down how it works. You type your own passwords.</span></li>
+</ol>
+</div></section>
+
+<section class="band who"><div class="wrap">
+<h2 data-i="n.h">Plug-in setup only</h2>
+<p class="note" style="margin-top:8px" data-i="n.p">We don't run new wires, open walls, or install security cameras or alarms. That work needs a licensed person, and we'll tell you if that's what you need.</p>
+</div></section>
+
+<section class="band forms" id="ask"><div class="wrap">
+<h2 data-i="a.h">Tell us what's not working</h2>
+<p class="lead" data-i="a.p">We'll text you back within a day. Please don't send passwords here.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Tech help: new request">
+<input type="hidden" name="from_name" value="Island Web Co tech help">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="f-name" data-i="name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="f-phone" data-i="phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="f-town" data-i="town">Town</label><select id="f-town" name="town" required><option value="" data-i="pick">Choose one</option><option value="Oak Bluffs">Oak Bluffs</option><option value="Edgartown">Edgartown</option><option value="Vineyard Haven (Tisbury)">Vineyard Haven (Tisbury)</option><option value="West Tisbury">West Tisbury</option><option value="Chilmark">Chilmark</option><option value="Aquinnah">Aquinnah</option></select></div>
+<div class="f"><label for="f-what" data-i="what">What do you need?</label><select id="f-what" name="help_with" required><option value="" data-i="pick">Choose one</option><option value="wifi" data-i="w1">Wi-Fi</option><option value="tv" data-i="w2">TV or streaming</option><option value="printer" data-i="w3">Printer</option><option value="phone or computer" data-i="w4">Phone, tablet or computer</option><option value="guest card" data-i="w5">Guest card</option><option value="more than one" data-i="w6">More than one thing</option></select></div>
+<div class="f w"><label for="f-date" data-i="date">Do you need it by a date? (optional)</label><input id="f-date" name="needed_by" type="date"></div>
+<div class="f w"><label for="f-msg" data-i="msg">What happens now?</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+<div class="w"><button class="btn p" type="submit" data-i="send">Send request</button></div>
+<p class="fine w" data-i="fine">Your details are only used to answer you.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a></span>
+<span data-i="ft">Martha's Vineyard, Massachusetts</span>
+</div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"Ajuda com tecnologia","h1":"Wi-Fi e TVs funcionando antes de os hóspedes chegarem.","lead":"Vamos até a casa, conectamos tudo e deixamos um cartão simples para os hóspedes em inglês, português e espanhol. Não é casa de aluguel? Também ajudamos na sua casa.","cta1":"Contar o que não funciona","cta2":"Fale com a gente no WhatsApp","p.h":"Por hora, na sua casa","p.p":"Mínimo de 1 hora. Dizemos quanto tempo deve levar antes de ir. Se precisar comprar algo, como um repetidor de Wi-Fi, você vê o preço antes.","l.h":"O que configuramos","l1":"Wi-Fi que chega em todos os quartos","l2":"Smart TVs e streaming","l3":"Impressoras","l4":"Celulares, tablets e notebooks","l5":"Chamadas de vídeo","l6":"Um cartão para hóspedes com a senha do Wi-Fi e como usar a TV","h.h":"Como funciona","h1t":"Conte o problema","h1d":"Uma foto do aparelho, da tela ou do erro ajuda.","h2t":"Vamos até você","h2d":"Você, ou alguém que você escolher, abre a porta.","h3t":"Você testa","h3d":"Testamos tudo com você e anotamos como funciona. Você digita suas próprias senhas.","n.h":"Só o que liga na tomada","n.p":"Não passamos fios novos, não abrimos paredes e não instalamos câmeras de segurança ou alarmes. Esse trabalho precisa de um profissional licenciado, e avisamos se for o seu caso.","a.h":"Conte o que não funciona","a.p":"Respondemos por mensagem em até um dia. Por favor, não envie senhas por aqui.","name":"Seu nome","phone":"Telefone ou WhatsApp","town":"Cidade","pick":"Escolha uma","what":"Do que você precisa?","w1":"Wi-Fi","w2":"TV ou streaming","w3":"Impressora","w4":"Celular, tablet ou computador","w5":"Cartão para hóspedes","w6":"Mais de uma coisa","date":"Precisa até alguma data? (opcional)","msg":"O que acontece agora?","send":"Enviar pedido","fine":"Seus dados só são usados para te responder.","ft":"Martha's Vineyard, Massachusetts"},
+es:{"by":"Ayuda con tecnología","h1":"Wi-Fi y TV funcionando antes de que lleguen tus huéspedes.","lead":"Vamos a la casa, conectamos todo y dejamos una tarjeta sencilla para los huéspedes en inglés, portugués y español. ¿No es de alquiler? También ayudamos en tu casa.","cta1":"Contar qué no funciona","cta2":"Escríbenos por WhatsApp","p.h":"Por hora, en tu casa","p.p":"Mínimo 1 hora. Te decimos cuánto debería tardar antes de ir. Si hay que comprar algo, como un repetidor de Wi-Fi, ves el precio antes.","l.h":"Qué configuramos","l1":"Wi-Fi que llega a todos los cuartos","l2":"Smart TV y streaming","l3":"Impresoras","l4":"Teléfonos, tabletas y computadoras","l5":"Videollamadas","l6":"Una tarjeta para huéspedes con la clave del Wi-Fi y cómo usar la TV","h.h":"Cómo funciona","h1t":"Cuéntanos el problema","h1d":"Una foto del aparato, la pantalla o el error ayuda.","h2t":"Vamos a la casa","h2d":"Tú, o alguien que elijas, nos abre la puerta.","h3t":"Tú lo pruebas","h3d":"Probamos todo contigo y anotamos cómo funciona. Tú escribes tus propias claves.","n.h":"Solo lo que se enchufa","n.p":"No pasamos cables nuevos, no abrimos paredes y no instalamos cámaras de seguridad ni alarmas. Ese trabajo necesita a alguien con licencia, y te avisamos si es tu caso.","a.h":"Cuéntanos qué no funciona","a.p":"Te respondemos por mensaje en un día. Por favor, no envíes claves por aquí.","name":"Tu nombre","phone":"Teléfono o WhatsApp","town":"Pueblo","pick":"Elige uno","what":"¿Qué necesitas?","w1":"Wi-Fi","w2":"TV o streaming","w3":"Impresora","w4":"Teléfono, tableta o computadora","w5":"Tarjeta para huéspedes","w6":"Más de una cosa","date":"¿Lo necesitas para una fecha? (opcional)","msg":"¿Qué pasa ahora?","send":"Enviar solicitud","fine":"Tus datos solo se usan para responderte.","ft":"Martha's Vineyard, Massachusetts"}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>

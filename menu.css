@@ -1,10 +1,6 @@
 /* Site menu, added to every service page by /menu.js */
 header.nav .logo span{white-space:nowrap}
-.sm-links{display:flex;gap:2px;margin:0}
-.sm-links a{color:#d6e8df;text-decoration:none;font:500 15px Inter,system-ui,sans-serif;padding:11px 12px;border-radius:10px;white-space:nowrap}
-.sm-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
-.sm-links a[aria-current]{color:#fff;box-shadow:inset 0 -3px 0 #ff6f59;border-radius:0}
-.sm-btn{display:none;align-items:center;gap:9px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#ff6f59;color:#2a0a04;font:700 15px "Plus Jakarta Sans",Inter,sans-serif;cursor:var(--boat-link,pointer)}
+.sm-btn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#ff6f59;color:#2a0a04;font:700 15px "Plus Jakarta Sans",Inter,sans-serif;cursor:var(--boat-link,pointer)}
 .sm-btn i{width:18px;height:12px;border:solid currentColor;border-width:2.5px 0;position:relative;flex:none}
 .sm-btn i:before{content:"";position:absolute;left:0;right:0;top:50%;height:2.5px;margin-top:-1.25px;background:currentColor}
 .sm-btn[aria-expanded=true] i{border-color:transparent}
@@ -24,7 +20,11 @@ footer .wrap.sm-foot{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1
 .sm-foot li{break-inside:avoid}
 .sm-foot a{display:inline-block;padding:7px 0;color:#d5e9df;text-decoration:none}
 .sm-foot a:hover{color:#fff;text-decoration:underline}
-@media(max-width:1080px){.sm-links{display:none}.sm-btn{display:inline-flex}}
+@media(min-width:760px){
+.sm-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px;padding:22px max(4vw,20px,calc((100% - 1200px)/2 + 20px)) 28px}
+.sm-panel a,.sm-panel a:last-child{border:0;border-radius:14px;padding:13px 16px}
+.sm-panel a:hover{background:#eef6e2}
+}
 @media(max-width:520px){
 header.nav .logo span{white-space:normal;font-size:16px;width:min-content}
 header.nav .wrap{gap:8px}
@@ -35,4 +35,4 @@ footer .wrap.sm-foot{grid-template-columns:minmax(0,1fr)}
 .sm-foot ul{columns:1}
 }
 .sm-btn em{font-style:normal}
-@media print{.sm-btn,.sm-panel,.sm-links{display:none}}
+@media print{.sm-btn,.sm-panel{display:none}}
