@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oak Bluffs rental registration help · Island Web Co</title>
+<meta name="description" content="Oak Bluffs short-term rentals will have to register with the town every year. Join the list and we'll text you when the form opens and help you file.">
+<meta property="og:title" content="Oak Bluffs rentals will have to register">
+<meta property="og:description" content="Join the list. We'll text you when the form opens and help you file.">
+<meta property="og:image" content="https://islandwebmv.com/img/share.jpg">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="stylesheet" href="/menu.css">
+<link rel="canonical" href="https://islandwebmv.com/rental-registration/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--cot:#c33d29;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.025em;text-wrap:pretty}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
+.btn.p{background:var(--co);color:#2a0a04;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:#ff8370}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.g{background:var(--g);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,5vw,68px) 0 clamp(48px,6vw,84px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:18px;color:#d5e9df;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative;padding-bottom:clamp(44px,6vw,78px)}
+.art>img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.strip{position:absolute;left:6%;right:6%;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;padding:8px;border-radius:18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.band{padding:clamp(52px,7vw,96px) 0}
+.price{background:var(--lime)}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.plan.pop{background:var(--g);color:#fff}
+.amt{font:800 60px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:12px 0 4px;color:var(--g)}
+.pop .amt{color:#fff;font-size:76px}
+.amt small{font-size:.45em;vertical-align:.75em;margin-right:3px;letter-spacing:0}
+.unit{color:var(--mut);font-size:15px}.pop .unit{color:var(--lime2)}
+.plan ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border:solid var(--co);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.plan .btn{margin-top:auto}
+.also{margin-top:22px;max-width:80ch;color:#33473f}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans",sans-serif;color:var(--co);margin-bottom:10px}
+.steps span{color:var(--mut)}
+.who{background:var(--g2);color:#fff}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.split div{border-radius:24px;padding:28px;background:rgba(255,255,255,.07)}
+.split div+div{background:var(--lime);color:var(--ink)}
+.split ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
+.note{margin:24px 0 0;max-width:74ch;color:#d5e9df}
+.rules{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{padding:18px 0;border-bottom:1px solid var(--ln)}.rules li:first-child{padding-top:0}
+.rules li p{color:var(--mut);margin:0}
+.forms{background:var(--g);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px;margin-top:26px}
+.f{display:grid;gap:6px;align-content:start}
+.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid #c9d6d0;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g2);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:940px){.hero .wrap,.rules{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){form,.split{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn,.plan .btn{width:100%}.steps{grid-template-columns:minmax(0,1fr);gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px}.steps li::before{grid-row:span 2;font-size:32px}}
+.chk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.box{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.res{grid-column:1/-1;border-radius:14px;padding:16px 18px;background:#f0f4f2;color:var(--mut)}
+.res p{margin:0}.res p+p{margin-top:8px}
+.res.y{background:var(--lime);color:#17382b}.res.n{background:#ffe3dc;color:#5a1a0e}
+@media(max-width:940px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.box{grid-template-columns:minmax(0,1fr)}}
+.looks{columns:2;column-gap:56px;list-style:none;padding:0;margin:26px 0 0;max-width:1000px}
+.looks li{break-inside:avoid;padding:13px 0 13px 30px;border-bottom:1px solid var(--ln);position:relative;font-weight:500}
+.looks li::before{content:"";position:absolute;left:3px;top:20px;width:13px;height:7px;border:solid var(--cot);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.know>div{background:#fff;border-radius:24px;padding:28px}.know ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:9px}
+.know>div+div{background:transparent;box-shadow:inset 0 0 0 2px #a9c98a}
+.src{margin:20px 0 0;font-size:15px;color:#33473f}
+@media(max-width:700px){.know{grid-template-columns:minmax(0,1fr)}}
+.cost{display:flex;flex-wrap:wrap;gap:20px 56px;align-items:center}
+.cost .amt{margin:0;font-size:clamp(72px,9vw,112px)}.cost div{max-width:56ch}.cost p{margin:0;color:#33473f}
+.ck{display:flex;gap:12px;align-items:center;font-weight:500}.ck input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--g)}
+@media(max-width:640px){.looks{columns:1}}
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.solo .art{padding:0}
+@media(max-width:940px){.steps.three{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Island Web&nbsp;Co<small data-i="by">Rental registration</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+<script src="/menu.js"></script>
+
+<main>
+<section class="hero solo"><div class="wrap">
+<div>
+<span class="kick" data-i="kick">Waiting list</span>
+<h1 data-i="h1">Oak Bluffs rentals will have to register every year.</h1>
+<p class="lead" data-i="lead">Voters approved it on December 1, 2026. Join the list and we'll text you when the town opens the form, then help you file it.</p>
+<div class="ctas"><a class="btn p" href="#ask" data-i="cta1">Join the list</a><a class="btn o" href="https://wa.me/15082122496" data-i="cta2">Text or WhatsApp us</a></div>
+</div>
+<div class="art"><img src="/img/register.svg" alt=""></div>
+</div></section>
+
+<section class="band price"><div class="wrap">
+<h2 data-i="k.h">Where it stands</h2>
+<div class="know">
+<div><h3 data-i="k1">What we know</h3><ul><li data-i="k1a">Every short-term rental in Oak Bluffs will have to register with the town.</li><li data-i="k1b">It repeats every year.</li><li data-i="k1c">It's separate from the state's own registration.</li></ul></div>
+<div><h3 data-i="k2">What the town hasn't said yet</h3><ul><li data-i="k2a">When it starts</li><li data-i="k2b">What the form asks for</li><li data-i="k2c">If owners need a local contact</li></ul></div>
+</div>
+<p class="src"><span data-i="k.d">Checked December 27, 2026.</span> <a href="https://www.mvtimes.com/2026/12/01/oak-bluffs-voters-approve-short-term-rental-registry/" data-i="k.s">Read the MV Times story</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="h.h">How it goes</h2>
+<ol class="steps three">
+<li><h3 data-i="h1t">Join the list</h3><span data-i="h1d">It's free, and you don't have to use us later.</span></li>
+<li><h3 data-i="h2t">We text you when it opens</h3><span data-i="h2d">You get the town's link and a price for our help.</span></li>
+<li><h3 data-i="h3t">We fill it in with you</h3><span data-i="h3d">You check everything and sign it. The registration stays in your name.</span></li>
+</ol>
+</div></section>
+
+<section class="band who"><div class="wrap">
+<h2 data-i="n.h">What we don't do</h2>
+<p class="note" style="margin-top:8px" data-i="n.p">We don't give legal or tax advice, hold keys, check inside houses or find guests. We're not part of the town. If Oak Bluffs ends up asking for a local contact, ask us then and we'll tell you if we can be yours.</p>
+</div></section>
+
+<section class="band forms" id="ask"><div class="wrap">
+<h2 data-i="a.h">Join the list</h2>
+<p class="lead" data-i="a.p">Rental in Tisbury or West Tisbury? Those towns already have their own registration. Pick your town and we'll text you back.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Rental registration: new WAITING LIST sign-up">
+<input type="hidden" name="from_name" value="Island Web Co registration">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="f-name" data-i="name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="f-phone" data-i="phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="f-town" data-i="town">Town</label><select id="f-town" name="town" required><option value="Oak Bluffs">Oak Bluffs</option><option value="Edgartown">Edgartown</option><option value="Vineyard Haven (Tisbury)">Vineyard Haven (Tisbury)</option><option value="West Tisbury">West Tisbury</option><option value="Chilmark">Chilmark</option><option value="Aquinnah">Aquinnah</option></select></div>
+<div class="f"><label for="f-num" data-i="num">How many rentals?</label><select id="f-num" name="rentals"><option value="1">1</option><option value="2">2</option><option value="3 or more" data-i="n3">3 or more</option></select></div>
+<div class="f w"><label for="f-off" data-i="off">Do you live on the island?</label><select id="f-off" name="lives_on_island" required><option value="" data-i="pick">Choose one</option><option value="yes" data-i="yes">Yes</option><option value="part of the year" data-i="part">Part of the year</option><option value="no" data-i="no">No</option></select></div>
+<div class="f w"><label for="f-msg" data-i="msg">Anything else? (optional)</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+<div class="w"><button class="btn p" type="submit" data-i="send">Join the list</button></div>
+<p class="fine w" data-i="fine">Your details are only used to answer you.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a></span>
+<span data-i="ft">Martha's Vineyard, Massachusetts</span>
+</div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"Registro de aluguel","kick":"Lista de espera","h1":"As casas de aluguel de Oak Bluffs vão ter que se registrar todo ano.","lead":"Os eleitores aprovaram em 1º de dezembro de 2026. Entre na lista: avisamos por mensagem quando a cidade abrir o formulário e ajudamos você a preencher.","cta1":"Entrar na lista","cta2":"Fale com a gente no WhatsApp","k.h":"Como está agora","k1":"O que sabemos","k1a":"Toda casa de aluguel de curta duração em Oak Bluffs vai ter que se registrar na cidade.","k1b":"O registro se repete todo ano.","k1c":"É separado do registro do estado.","k2":"O que a cidade ainda não disse","k2a":"Quando começa","k2b":"O que o formulário vai pedir","k2c":"Se o dono precisa de um contato local","k.d":"Verificado em 27 de dezembro de 2026.","k.s":"Leia a matéria do MV Times (em inglês)","h.h":"Como funciona","h1t":"Entre na lista","h1d":"É grátis, e você não é obrigado a usar nosso serviço depois.","h2t":"Avisamos quando abrir","h2d":"Você recebe o link da cidade e o preço da nossa ajuda.","h3t":"Preenchemos com você","h3d":"Você confere tudo e assina. O registro fica no seu nome.","n.h":"O que não fazemos","n.p":"Não damos orientação jurídica ou fiscal, não guardamos chaves, não verificamos casas por dentro e não procuramos hóspedes. Não fazemos parte da prefeitura. Se Oak Bluffs exigir um contato local, pergunte e dizemos se podemos ser o seu.","a.h":"Entrar na lista","a.p":"Sua casa fica em Tisbury ou West Tisbury? Essas cidades já têm registro próprio. Escolha a cidade e respondemos por mensagem.","name":"Seu nome","phone":"Telefone ou WhatsApp","town":"Cidade","pick":"Escolha uma","num":"Quantas casas de aluguel?","n3":"3 ou mais","off":"Você mora na ilha?","yes":"Sim","part":"Parte do ano","no":"Não","msg":"Mais alguma coisa? (opcional)","send":"Entrar na lista","fine":"Seus dados só são usados para te responder.","ft":"Martha's Vineyard, Massachusetts"},
+es:{"by":"Registro de alquiler","kick":"Lista de espera","h1":"Las casas de alquiler de Oak Bluffs tendrán que registrarse cada año.","lead":"Los votantes lo aprobaron el 1 de diciembre de 2026. Únete a la lista: te avisamos por mensaje cuando el pueblo abra el formulario y te ayudamos a llenarlo.","cta1":"Unirme a la lista","cta2":"Escríbenos por WhatsApp","k.h":"Cómo está ahora","k1":"Lo que sabemos","k1a":"Toda casa de alquiler a corto plazo en Oak Bluffs tendrá que registrarse en el pueblo.","k1b":"El registro se repite cada año.","k1c":"Es aparte del registro del estado.","k2":"Lo que el pueblo aún no ha dicho","k2a":"Cuándo empieza","k2b":"Qué pide el formulario","k2c":"Si el dueño necesita un contacto local","k.d":"Verificado el 27 de diciembre de 2026.","k.s":"Lee la nota de MV Times (en inglés)","h.h":"Cómo funciona","h1t":"Únete a la lista","h1d":"Es gratis, y no tienes que usar nuestro servicio después.","h2t":"Te avisamos cuando abra","h2d":"Recibes el enlace del pueblo y el precio de nuestra ayuda.","h3t":"Lo llenamos contigo","h3d":"Tú revisas todo y firmas. El registro queda a tu nombre.","n.h":"Lo que no hacemos","n.p":"No damos asesoría legal ni de impuestos, no guardamos llaves, no revisamos casas por dentro y no buscamos huéspedes. No somos parte del pueblo. Si Oak Bluffs termina pidiendo un contacto local, pregúntanos y te decimos si podemos ser el tuyo.","a.h":"Unirme a la lista","a.p":"¿Tu casa está en Tisbury o West Tisbury? Esos pueblos ya tienen su propio registro. Elige tu pueblo y te respondemos por mensaje.","name":"Tu nombre","phone":"Teléfono o WhatsApp","town":"Pueblo","pick":"Elige una","num":"¿Cuántas casas de alquiler?","n3":"3 o más","off":"¿Vives en la isla?","yes":"Sí","part":"Parte del año","no":"No","msg":"¿Algo más? (opcional)","send":"Unirme a la lista","fine":"Tus datos solo se usan para responderte.","ft":"Martha's Vineyard, Massachusetts"}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>
