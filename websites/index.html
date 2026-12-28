@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Websites & Google listings on Martha's Vineyard · Island Web Co</title>
+<meta name="description" content="Island Web Co builds bilingual websites, fixes Google listings and sets up booking and auto-replies for Martha's Vineyard businesses. English, Português, Español. Text or WhatsApp 508-212-2496.">
+<meta property="og:title" content="Island Web Co · Martha's Vineyard">
+<meta property="og:description" content="Websites and Google listings that bring island customers to your door. English · Português · Español.">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="stylesheet" href="/menu.css">
+<link rel="canonical" href="https://islandwebmv.com/websites/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--ink:#0d1a17;--mut:#52625d;--ln:#e3ebe7;--bg:#fbfcfa;--card:#fff;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.02;font-weight:800}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.05;font-weight:800}
+h3{font-size:19px;line-height:1.25;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.k{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 "Plus Jakarta Sans",sans-serif;color:var(--g3);background:#e9f3ee;border-radius:999px;padding:8px 14px;margin-bottom:18px}
+.k:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--co)}
+.lead{font-size:18px;color:var(--mut);max-width:58ch;margin-top:16px}
+section{padding:clamp(72px,10vw,128px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;border:0;cursor:var(--boat-link,pointer);transition:transform .2s,background .2s,box-shadow .2s}
+.btn.p{background:var(--co);color:#fff;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:var(--co2);transform:translateY(-2px)}
+.btn.s{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn.s:hover{background:rgba(255,255,255,.16)}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px;border-radius:8px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+@media(max-width:640px){.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}}
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,#0d6b5a 0,transparent 60%),radial-gradient(900px 500px at -10% 110%,#0a5446 0,transparent 55%),var(--g);color:#fff;padding:clamp(56px,8vw,104px) 0 clamp(80px,10vw,132px);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center}
+@media(max-width:940px){.hero .wrap{grid-template-columns:1fr}}
+.hero .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .lead{color:#cfe3d9}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;color:#cfe3d9;font-size:14.5px}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--lime)}
+/* devices */
+.stage{position:relative;height:clamp(420px,46vw,520px)}
+.browser{position:absolute;left:0;top:4%;width:86%;background:#fff;border-radius:16px;box-shadow:0 40px 80px -24px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);overflow:hidden;transform:rotate(-1.5deg)}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#f1f4f2;border-bottom:1px solid #e3e9e6}
+.bbar i{width:9px;height:9px;border-radius:50%;background:#d5dcd8}
+.bbar b{margin-left:10px;flex:1;background:#fff;border-radius:6px;font:500 11px Inter;color:#6b7a75;padding:4px 10px}
+.site{color:#2a1b14}
+.site .top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:800 13px "Plus Jakarta Sans";color:#7a3313}
+.site .top small{font:600 10px Inter;color:#8b6b5c;display:flex;gap:10px}
+.site .bn{display:grid;grid-template-columns:1.2fr 1fr;min-height:170px;background:#fff4ea}
+.site .bn div:first-child{padding:18px 16px}
+.site .bn h4{margin:0 0 8px;font:800 21px/1.05 "Plus Jakarta Sans";color:#2a1b14}
+.site .bn p{font-size:10.5px;color:#7b5f52;margin-bottom:12px}
+.site .pill{display:inline-block;background:#c2410c;color:#fff;font:700 10px Inter;padding:7px 12px;border-radius:999px}
+.site .ph{background:radial-gradient(circle at 35% 40%,#f6b04a 0 24%,transparent 25%),radial-gradient(circle at 68% 62%,#fde3a7 0 22%,transparent 23%),radial-gradient(circle at 70% 25%,#c2410c 0 12%,transparent 13%),#f8cfb3}
+.site .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 16px 16px}
+.site .row div{background:#fbefe6;border-radius:8px;height:46px;padding:7px 8px;font:700 9.5px Inter;color:#7a3313}
+.phone{position:absolute;right:2%;bottom:0;width:min(240px,46%);height:410px;overflow:hidden;justify-content:flex-end;background:#0b1916;border:9px solid #1b302b;border-radius:38px;padding:40px 10px 18px;box-shadow:0 40px 80px -20px rgba(0,0,0,.6);transform:rotate(3deg);display:flex;flex-direction:column;gap:8px}
+.phone:before{content:"";width:70px;height:18px;background:#1b302b;border-radius:0 0 12px 12px;align-self:center;margin:-14px 0 4px}
+.phone .lbl{position:absolute;top:0;left:0;right:0;padding:14px 10px 8px;background:#0b1916;z-index:1;font:600 10.5px Inter;color:#8fb3a6;text-align:center}
+.msg{max-width:88%;padding:8px 11px;border-radius:14px;font-size:11.5px;line-height:1.38;display:none}
+.msg.show{display:block;animation:pop .45s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.msg small{display:block;font-size:9.5px;opacity:.7;margin-bottom:2px}
+.m-sys{align-self:center;background:#3a1d18;color:#ffb3a6;font-size:10.5px;border-radius:999px;text-align:center}
+.m-out{align-self:flex-end;background:var(--lime);color:#10201b;border-bottom-right-radius:4px}
+.m-in{align-self:flex-start;background:#fff;color:#10201b;border-bottom-left-radius:4px}
+.m-tr{align-self:flex-end;background:#174339;color:#e6f5c8;border-bottom-right-radius:4px}
+.badge{position:absolute;left:4%;bottom:4%;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:var(--sh);display:flex;gap:12px;align-items:center;font-size:13px}
+.badge b{display:block;font:800 22px "Plus Jakarta Sans";color:var(--g)}
+.badge svg{width:34px;height:34px}
+@media(max-width:560px){.stage{height:430px;margin-top:8px}.browser{width:92%;top:0}.phone{width:58%;height:340px}.badge{display:none}}
+/* strip */
+.strip{background:#fff;border-bottom:1px solid var(--ln);padding:28px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;justify-content:space-between}
+.strip p{font:700 14px "Plus Jakarta Sans";color:var(--mut)}
+.strip ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.strip li{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--g);background:#f1f7f3;border-radius:999px;padding:8px 14px}
+.strip li svg{width:16px;height:16px}
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:48px}
+.head .lead{margin:0}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1020px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+.svc{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:26px;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,30,25,.06),0 24px 48px -16px rgba(0,40,32,.25)}
+.ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--g);color:var(--lime);margin-bottom:20px}
+.ico svg{width:26px;height:26px}
+.svc p{color:var(--mut);margin-top:10px;font-size:15.5px}
+/* work */
+.work{background:var(--g2);color:#fff;position:relative;overflow:hidden}
+.work .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.work .lead{color:#b9d3c8}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:980px){.grid3{grid-template-columns:1fr;max-width:520px}}
+.shot{background:#0d2a25;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:14px;transition:transform .3s}
+.shot:hover{transform:translateY(-6px)}
+.shot .scr{border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:4/3.1;position:relative}
+.shot .scr{aspect-ratio:4/3.2;background:#fff;cursor:var(--boat,default)}
+.pg{position:absolute;left:0;top:0;width:1200px;transform-origin:0 0;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.pg .in{transition:transform 7s cubic-bezier(.45,.05,.35,1)}
+.shot:hover .pg .in,.shot:focus-within .pg .in{transform:translateY(var(--sy,0))}
+@media (hover:none){.pg .in{animation:pgscroll 16s ease-in-out 1.5s infinite}}
+@keyframes pgscroll{0%,12%{transform:none}50%,62%{transform:translateY(var(--sy,0))}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.pg .in{transition:none;animation:none}}
+.shot .hint{display:flex;align-items:center;gap:6px;color:#7fa596;font-size:12.5px;margin-top:4px}
+.shot .hint:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime)}
+.pg a{color:inherit;text-decoration:none}
+.pg h1,.pg h2,.pg h3,.pg p{margin:0}
+
+/* ---------- Bakery ---------- */
+.bk{background:#fbf6ee;color:#2b1d14}
+.bk .ann{background:#2b1d14;color:#f3e3cc;text-align:center;font:500 15px Inter;padding:11px;letter-spacing:.02em}
+.bk .xnav{display:flex;align-items:center;justify-content:space-between;padding:26px 64px}
+.bk .lg{font:600 30px/1 Fraunces,Georgia,serif;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}
+.bk .lg svg{width:40px;height:40px}
+.bk .xnav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0;font:500 16px Inter;color:#5b4636}
+.bk .xcta{background:#b4461d;color:#fff;font:600 16px Inter;padding:14px 24px;border-radius:999px}
+.bk .xhero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;padding:34px 64px 70px;align-items:center}
+.bk .eyb{font:600 14px Inter;letter-spacing:.16em;text-transform:uppercase;color:#b4461d}
+.bk h1{font:500 78px/1.0 Fraunces,Georgia,serif;letter-spacing:-.025em;margin:18px 0 22px}
+.bk h1 em{font-style:italic;color:#b4461d}
+.bk .xhero p{font-size:19px;line-height:1.6;color:#5b4636;max-width:30em}
+.bk .btns{display:flex;gap:14px;margin-top:30px}
+.bk .ghost{border:1.5px solid #2b1d14;padding:14px 24px;border-radius:999px;font:600 16px Inter}
+.bk .meta{display:flex;gap:30px;margin-top:34px;font-size:15px;color:#5b4636}
+.bk .meta b{display:block;font:600 22px Fraunces,serif;color:#2b1d14}
+.bk .art{position:relative;height:540px;border-radius:220px 220px 28px 28px;overflow:hidden;background:radial-gradient(120% 90% at 70% 10%,#f6c68e,#d98245 55%,#8a3d17)}
+.bk .art svg{position:absolute;inset:0;width:100%;height:100%}
+.bk .stamp{position:absolute;left:-26px;bottom:60px;width:150px;height:150px;border-radius:50%;background:#fbf6ee;display:grid;place-items:center;text-align:center;font:600 15px/1.25 Fraunces,serif;color:#b4461d;box-shadow:0 20px 40px -20px rgba(43,29,20,.5)}
+.bk .wrapart{position:relative}
+.bk .sec{padding:70px 64px}
+.bk .sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px}
+.bk h2{font:500 50px/1.05 Fraunces,serif;letter-spacing:-.02em}
+.bk .tabs{display:flex;gap:10px}.bk .tabs span{padding:10px 18px;border-radius:999px;border:1px solid #e3d3bd;font:500 15px Inter}.bk .tabs span:first-child{background:#2b1d14;color:#fff;border-color:#2b1d14}
+.bk .menu{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.bk .item .ph{height:210px;border-radius:20px;position:relative;overflow:hidden}
+.bk .item .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.bk .item h3{font:600 21px Fraunces,serif;margin-top:16px;display:flex;justify-content:space-between}
+.bk .item h3 span{font:600 17px Inter;color:#b4461d}
+.bk .item p{font-size:15px;color:#7a6452;margin-top:6px}
+.bk .tag{position:absolute;top:14px;left:14px;background:#fbf6ee;font:600 12px Inter;padding:6px 11px;border-radius:999px;color:#b4461d}
+.bk .band{margin:0 64px;background:#2b1d14;color:#f3e3cc;border-radius:30px;padding:54px 60px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:50px}
+.bk .band h2{color:#fff;font-size:42px}
+.bk .band dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 22px;font-size:16px}
+.bk .band dt{color:#c9a986}.bk .band dd{margin:0;color:#fff}
+.bk .hol{background:#b4461d;border-radius:20px;padding:24px;font-size:16px;line-height:1.55}
+.bk .hol b{display:block;font:600 22px Fraunces,serif;margin-bottom:6px}
+.bk .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.bk .rev{background:#fff;border:1px solid #efe2cf;border-radius:22px;padding:28px}
+.bk .st{color:#d98a2b;letter-spacing:3px;font-size:18px}
+.bk .rev p{font:400 19px/1.5 Fraunces,serif;margin:12px 0 16px}
+.bk .rev small{font-size:14px;color:#7a6452}
+.bk .xft{padding:40px 64px 60px;display:flex;justify-content:space-between;color:#7a6452;font-size:15px;border-top:1px solid #eadcc7;margin-top:40px}
+
+/* ---------- Cleaning ---------- */
+.cl{background:#fff;color:#0b1b2e}
+.cl .xnav{display:flex;align-items:center;justify-content:space-between;padding:24px 64px}
+.cl .lg{display:flex;align-items:center;gap:12px;font:800 26px "Plus Jakarta Sans";letter-spacing:-.02em}
+.cl .lg i{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#1d6cf2,#13b5c8);display:grid;place-items:center}
+.cl .lg i svg{width:22px;height:22px}
+.cl .xnav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font:500 16px Inter;color:#4a5b70}
+.cl .lang{display:flex;border:1px solid #dbe4ef;border-radius:999px;padding:4px;font:600 13px Inter}
+.cl .lang span{padding:6px 11px;border-radius:999px}.cl .lang span:first-child{background:#0b1b2e;color:#fff}
+.cl .nr{display:flex;gap:14px;align-items:center}
+.cl .call{background:#1d6cf2;color:#fff;font:700 16px "Plus Jakarta Sans";padding:13px 22px;border-radius:12px}
+.cl .xhero{margin:6px 24px 0;border-radius:32px;background:linear-gradient(180deg,#eef5ff,#f7fbff);padding:56px 40px 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:30px;overflow:hidden}
+.cl .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #dbe4ef;border-radius:999px;padding:8px 14px;font:600 14px Inter;color:#1d6cf2}
+.cl h1{font:800 68px/1.02 "Plus Jakarta Sans";letter-spacing:-.035em;margin:22px 0 20px}
+.cl h1 span{background:linear-gradient(90deg,#1d6cf2,#13b5c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cl .xhero p{font-size:19px;line-height:1.6;color:#4a5b70;max-width:28em}
+.cl .qf{margin-top:30px;background:#fff;border-radius:20px;box-shadow:0 30px 60px -30px rgba(11,27,46,.35);padding:12px;display:grid;grid-template-columns:1fr 1fr auto;gap:10px;max-width:560px}
+.cl .qf div{border:1px solid #e3eaf3;border-radius:12px;padding:10px 14px;font-size:13px;color:#7b8a9c}
+.cl .qf div b{display:block;font:600 16px Inter;color:#0b1b2e;margin-top:2px}
+.cl .qf u{text-decoration:none;background:#0b1b2e;color:#fff;font:700 16px "Plus Jakarta Sans";border-radius:12px;display:grid;place-items:center;padding:0 22px}
+.cl .proof{display:flex;gap:26px;margin:26px 0 50px;font-size:15px;color:#4a5b70;align-items:center}
+.cl .av{display:flex}.cl .av i{width:34px;height:34px;border-radius:50%;border:3px solid #f3f8ff;margin-left:-10px}.cl .av i:first-child{margin:0}
+.cl .house{position:relative;align-self:end}
+.cl .house svg{width:100%;display:block}
+.cl .chip{position:absolute;background:#fff;border-radius:16px;box-shadow:0 20px 40px -18px rgba(11,27,46,.35);padding:14px 18px;font-size:14px;color:#4a5b70;display:flex;gap:12px;align-items:center}
+.cl .chip b{display:block;font:700 17px "Plus Jakarta Sans";color:#0b1b2e}
+.cl .chip i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:18px}
+.cl .sec{padding:80px 64px}
+.cl .eyb{font:700 14px Inter;letter-spacing:.12em;text-transform:uppercase;color:#1d6cf2}
+.cl h2{font:800 46px/1.08 "Plus Jakarta Sans";letter-spacing:-.03em;margin:12px 0 36px;max-width:16em}
+.cl .xsvcs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cl .xsvc{border:1px solid #e3eaf3;border-radius:24px;padding:30px}
+.cl .xsvc.on{background:#0b1b2e;color:#fff;border-color:#0b1b2e}
+.cl .xsvc .ic{width:52px;height:52px;border-radius:16px;background:#eef5ff;display:grid;place-items:center;margin-bottom:22px}
+.cl .xsvc.on .ic{background:rgba(255,255,255,.1)}
+.cl .xsvc h3{font:700 22px "Plus Jakarta Sans"}
+.cl .xsvc p{font-size:16px;line-height:1.55;color:#5d6d80;margin:10px 0 22px}.cl .xsvc.on p{color:#b5c3d4}
+.cl .xsvc .pr{display:flex;justify-content:space-between;align-items:end;border-top:1px solid #e3eaf3;padding-top:18px;font-size:14px;color:#7b8a9c}
+.cl .xsvc.on .pr{border-color:rgba(255,255,255,.14);color:#b5c3d4}
+.cl .xsvc .pr b{font:800 28px "Plus Jakarta Sans";color:#0b1b2e}.cl .xsvc.on .pr b{color:#fff}
+.cl .xsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;background:#f5f8fc;border-radius:28px;padding:40px}
+.cl .xstep b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#1d6cf2;color:#fff;font:700 16px Inter}
+.cl .xstep h3{font:700 20px "Plus Jakarta Sans";margin:16px 0 8px}.cl .xstep p{font-size:15.5px;color:#5d6d80;line-height:1.55}
+.cl .cta2{margin:0 64px 70px;border-radius:28px;background:linear-gradient(120deg,#1d6cf2,#13b5c8);color:#fff;padding:50px 56px;display:flex;justify-content:space-between;align-items:center}
+.cl .cta2 h2{color:#fff;margin:0;font-size:40px}
+.cl .cta2 u{text-decoration:none;background:#fff;color:#0b1b2e;font:700 18px "Plus Jakarta Sans";padding:18px 30px;border-radius:14px}
+
+/* ---------- Salon ---------- */
+.sl{background:#f6efe9;color:#231a1c}
+.sl .xnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:30px 64px;border-bottom:1px solid #e4d6cc}
+.sl .xnav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font:500 14px Inter;letter-spacing:.14em;text-transform:uppercase}
+.sl .lg{font:500 38px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;text-align:center}
+.sl .lg small{display:block;font:500 11px Inter;letter-spacing:.42em;margin-top:6px;color:#9b7f73}
+.sl .bk2{justify-self:end;background:#231a1c;color:#f6efe9;font:500 14px Inter;letter-spacing:.14em;text-transform:uppercase;padding:15px 26px}
+.sl .xhero{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;padding:70px 64px 80px;align-items:center}
+.sl h1{font:400 92px/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+.sl h1 em{font-style:italic;color:#a3605a}
+.sl .xhero p{font-size:18px;line-height:1.7;color:#6b5a55;max-width:27em;margin:28px 0 34px}
+.sl .row{display:flex;gap:16px;align-items:center}
+.sl .b1{background:#a3605a;color:#fff;font:500 14px Inter;letter-spacing:.14em;text-transform:uppercase;padding:18px 30px}
+.sl .b2{font:500 14px Inter;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid #231a1c;padding-bottom:4px}
+.sl .arches{position:relative;height:560px}
+.sl .arch{position:absolute;border-radius:999px 999px 0 0;overflow:hidden}
+.sl .arch svg{width:100%;height:100%;display:block}
+.sl .a1{left:0;top:0;width:58%;height:100%}
+.sl .a2{right:0;bottom:0;width:38%;height:62%;border:10px solid #f6efe9}
+.sl .slot{position:absolute;left:46%;top:36px;background:#fff;padding:18px 20px;box-shadow:0 30px 60px -30px rgba(35,26,28,.4);font-size:13px;color:#6b5a55;width:230px}
+.sl .slot b{display:block;font:500 22px "Cormorant Garamond",serif;color:#231a1c;margin-bottom:10px}
+.sl .slot div{display:flex;flex-wrap:wrap;gap:6px}
+.sl .slot span{border:1px solid #e4d6cc;padding:6px 9px;font:500 12px Inter}
+.sl .slot span.on{background:#231a1c;color:#fff;border-color:#231a1c}
+.sl .sec{padding:80px 64px}
+.sl .k2{font:500 13px Inter;letter-spacing:.3em;text-transform:uppercase;color:#a3605a}
+.sl h2{font:400 58px/1 "Cormorant Garamond",serif;margin:14px 0 40px}
+.sl h2 em{font-style:italic}
+.sl .pl{display:grid;grid-template-columns:1fr 1fr;gap:20px 80px}
+.sl .pl h3{font:500 15px Inter;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #231a1c;padding-bottom:12px;margin-bottom:8px}
+.sl .li{display:flex;align-items:baseline;gap:12px;padding:12px 0;font-size:17px}
+.sl .li i{flex:1;border-bottom:1px dotted #bfa89d;transform:translateY(-4px)}
+.sl .li b{font:500 22px "Cormorant Garamond",serif}
+.sl .li small{display:block;font-size:13.5px;color:#8f7b73;margin-top:2px}
+.sl .quote{background:#231a1c;color:#f6efe9;text-align:center;padding:90px 140px}
+.sl .quote p{font:italic 400 40px/1.25 "Cormorant Garamond",serif}
+.sl .quote small{display:block;margin-top:22px;font:500 13px Inter;letter-spacing:.3em;text-transform:uppercase;color:#c9a99b}
+.sl .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:0 64px 80px}
+.sl .gal div{height:260px;overflow:hidden}.sl .gal svg{width:100%;height:100%;display:block}
+
+.shot figcaption{padding:16px 6px 6px}
+.shot figcaption b{display:block;font:700 17px "Plus Jakarta Sans"}
+.shot figcaption span{color:#9fc0b3;font-size:14px}
+figure{margin:0}
+/* mini sites */
+/* before/after */
+.ba{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.ba{grid-template-columns:1fr}}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:relative}
+@media(max-width:560px){.cmp{grid-template-columns:1fr}}
+.lst{background:#fff;border:1px solid var(--ln);border-radius:22px;padding:22px;box-shadow:var(--sh)}
+.lst.after{border:2px solid var(--g)}
+.lst .tag{display:inline-block;font:800 12px "Plus Jakarta Sans";padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.before .tag{background:#fdecea;color:#b4321f}.after .tag{background:var(--g);color:var(--lime)}
+.gl{border-bottom:1px solid var(--ln);padding-bottom:14px;margin-bottom:12px}
+.gl b{font:700 15px "Plus Jakarta Sans";display:block}
+.gl .st{color:#f5a623;letter-spacing:2px;font-size:13px}
+.gl .st em{font-style:normal;color:var(--mut);letter-spacing:0;font-size:12.5px;margin-left:6px}
+.lst ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px}
+.lst li{display:flex;gap:10px;align-items:flex-start}
+.lst li svg{flex:none;width:18px;height:18px;margin-top:2px}
+.before li svg{color:#d9442e}.after li svg{color:#0b8a5f}
+.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+/* process */
+.proc{background:#fff;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s;position:relative}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{position:relative;padding:26px 24px;border-radius:22px;background:var(--bg);border:1px solid var(--ln)}
+.step:before{counter-increment:s;content:"0" counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans";color:var(--co);margin-bottom:18px;letter-spacing:-.03em}
+.step p{color:var(--mut);margin-top:8px;font-size:15.5px}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+@media(max-width:1060px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plans{grid-template-columns:1fr}}
+.plan{position:relative;background:#fff;border:1px solid var(--ln);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.plan.pop{background:var(--g);color:#fff;border-color:var(--g);transform:translateY(-8px)}
+.plan .bd{position:absolute;top:-13px;left:24px;background:var(--co);color:#fff;font:800 12px "Plus Jakarta Sans";padding:6px 12px;border-radius:999px}
+.plan .pr{font:800 42px/1 "Plus Jakarta Sans";letter-spacing:-.03em;margin:18px 0 4px}
+.plan .pr small{font-size:22px}
+.plan .u{font-size:14px;color:var(--mut)}
+.plan.pop .u{color:#b9d3c8}
+.plan ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:11px;font-size:15px}
+.plan li{display:flex;gap:10px}
+.plan li svg{flex:none;width:18px;height:18px;margin-top:3px;color:#0b8a5f}
+.plan.pop li svg{color:var(--lime)}
+.extra{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#fff;border:1px dashed #c8d7d0;border-radius:18px;padding:18px 22px;color:var(--mut);font-size:15px}
+.extra .btn{min-height:46px}
+/* paperwork */
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+@media(max-width:900px){.faq{grid-template-columns:1fr}}
+details{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:0 22px;margin-bottom:12px;transition:box-shadow .2s}
+details[open]{box-shadow:var(--sh)}
+summary{list-style:none;cursor:var(--boat-link,pointer);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:700 17px "Plus Jakarta Sans"}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#eef5f1;color:var(--g);font:700 20px/1 Inter;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:20px}
+/* contact */
+.contact{background:radial-gradient(900px 500px at 100% 0,#0d6b5a 0,transparent 60%),var(--g);color:#fff}
+.contact .k{background:rgba(230,245,200,.12);color:var(--lime)}
+.cg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(36px,5vw,72px);align-items:start}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+.contact .lead{color:#cfe3d9}
+.ways{display:grid;gap:12px;margin-top:32px}
+.way{display:flex;gap:16px;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:16px 18px;transition:background .2s}
+a.way:hover{background:rgba(255,255,255,.11)}
+.way .ico{margin:0;width:46px;height:46px;background:var(--lime);color:var(--g);border-radius:13px;flex:none}
+.way small{display:block;color:#a9c7bb;font-size:13px}
+.way b{font:700 18px "Plus Jakarta Sans";overflow-wrap:anywhere}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:14px 14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+form .f{display:grid;gap:6px}
+form .w{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+label{font:600 13.5px Inter;color:#33433e}
+input,select,textarea{font:16px Inter,sans-serif;padding:13px 14px;border:1.5px solid #d5e0db;border-radius:12px;width:100%;background:#fbfcfb;color:var(--ink);transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g);background:#fff;box-shadow:0 0 0 4px rgba(0,70,60,.12)}
+form .btn{width:100%;margin-top:4px}
+.fine{font-size:13px;color:var(--mut);text-align:center}
+/* footer */
+footer{background:#00241f;color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.msg{opacity:1;transform:none;transition:none}.svc,.shot,.btn{transition:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.6" fill="currentColor"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10.5h18" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6c0 1.7-1.3 3-3 3s-3-1.3-3-3c0 1.7-1.3 3-3 3s-3-1.3-3-3c0 1.7-1.3 3-3 3s-3-1.3-3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18" stroke="currentColor" stroke-width="2"/><circle cx="6.5" cy="6.5" r=".9" fill="currentColor"/><circle cx="9.5" cy="6.5" r=".9" fill="currentColor"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 8-7 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M13 21l4-9 4 9M14.5 18h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-mark" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol>
+</svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>Island Web&nbsp;Co<small data-i="by">Websites and Google</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+<script src="/menu.js"></script>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<div class="k" data-i="hero.kicker">Web studio · Martha's Vineyard</div>
+<h1 data-i="hero.h1">Websites and Google listings that bring island customers to your door.</h1>
+<p class="lead" data-i="hero.p">Island Web Co builds fast, bilingual websites, fixes Google listings and sets up booking and auto-replies for local businesses. Local, quick, and you only pay when it's done.</p>
+<div class="cta"><a class="btn p" href="#contact"><span data-i="hero.cta1">Get a free listing check</span><svg><use href="#i-arrow"/></svg></a><a class="btn s" href="#pricing" data-i="hero.cta2">See pricing</a></div>
+<div class="trust"><span><svg><use href="#i-pin"/></svg><span data-i="hero.t1">Year-round on the island</span></span><span><svg><use href="#i-globe"/></svg><span data-i="hero.t2">English · Português · Español</span></span><span><svg><use href="#i-card"/></svg><span data-i="hero.t3">Pay when it's done</span></span></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="browser"><div class="bbar"><i></i><i></i><i></i><b>yourbusiness.com</b></div>
+<div class="site"><div class="top">Harbor Light Bakery<small><span>Menu</span><span>Order</span><span>Visit</span></small></div>
+<div class="bn"><div><h4>Fresh bread & pastries, baked every morning</h4><p>Open daily 6 am · Holiday hours posted</p><span class="pill">Order for pickup</span></div><div class="ph"></div></div>
+<div class="row"><div>Croissants</div><div>Holiday cookies</div><div>Gift cards</div></div></div></div>
+<div class="phone" id="ph"><div class="lbl" data-i="mock.demo">Live demo: missed-call text back</div></div>
+<div class="badge"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#e6f5c8"/><path d="M12 21l5 5 11-12" stroke="#00463c" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>EN · PT · ES</b><span data-i="mock.badge">Every site in 3 languages</span></div></div>
+</div>
+</div></section>
+
+<div class="strip"><div class="wrap"><p data-i="strip.l">Built for the businesses that keep the island running</p>
+<ul><li><svg><use href="#i-store"/></svg><span data-i="strip.1">Restaurants &amp; cafés</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.2">Contractors</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.3">Cleaning crews</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.4">Salons &amp; barbers</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.5">Shops</span></li><li><svg><use href="#i-store"/></svg><span data-i="strip.6">Inns &amp; rentals</span></li></ul></div></div>
+
+<section id="services"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="sv.k">Services</div><h2 data-i="sv.h">Everything you need to get found and booked.</h2></div><p class="lead" data-i="sv.p">Most customers decide in seconds, on their phone. These four things decide whether they call you or the next place.</p></div>
+<div class="grid4">
+<article class="svc rv"><div class="ico"><svg><use href="#i-pin"/></svg></div><h3 data-i="sv1.t">Google listing tune-up</h3><p data-i="sv1.d">Correct and holiday hours, fresh photos, menu and booking links, the right categories, and replies to every review.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-web"/></svg></div><h3 data-i="sv2.t">Websites that work on phones</h3><p data-i="sv2.d">Fast, clean and bilingual, with call and map buttons, your hours, your menu or services, and a quote form.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-chat"/></svg></div><h3 data-i="sv3.t">Booking and auto-replies</h3><p data-i="sv3.d">Every missed call gets a text back with a booking link. Requests reach you translated into your language.</p></article>
+<article class="svc rv"><div class="ico"><svg><use href="#i-lang"/></svg></div><h3 data-i="sv4.t">Bilingual menus and posts</h3><p data-i="sv4.d">Menus, price lists and social posts in English, Portuguese and Spanish, so every customer feels welcome.</p></article>
+</div></div></section>
+
+<section class="work" id="work"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="wk.k">Sample designs</div><h2 data-i="wk.h">What your site could look like.</h2></div><p class="lead" data-i="wk.p">Concept designs with sample businesses. Yours gets your real name, photos, menu and reviews.</p></div>
+<div class="grid3">
+<figure class="shot rv" tabindex="0"><div class="scr"><div class="pg bk"><div class="in">
+<div class="ann">Holiday hours: open Dec 24 until 2 pm · Closed Dec 25 · Pre-order pies by Dec 22</div>
+<div class="xnav"><div class="lg"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#b4461d"/><path d="M8 24q12-16 24 0q-4-3-7-3q-5-6-10 0q-3 0-7 3z" fill="#fbf6ee"/></svg>Harbor Light</div>
+<ul><li>Menu</li><li>Order ahead</li><li>Catering</li><li>Visit</li></ul><span class="xcta">Order for pickup</span></div>
+<div class="xhero"><div><div class="eyb">Bakery &amp; café · Vineyard Haven</div><h1>Baked before <em>sunrise,</em> gone by noon.</h1>
+<p>Sourdough, laminated pastries and holiday cookies, made by hand every morning. Order ahead and skip the line.</p>
+<div class="btns"><span class="xcta">Order for pickup</span><span class="ghost">See today's menu</span></div>
+<div class="meta"><div><b>6 am</b>Opens daily</div><div><b>4.9 ★</b>212 reviews</div><div><b>15 min</b>Pickup ready</div></div></div>
+<div class="wrapart"><div class="art"><svg viewBox="0 0 560 540" preserveAspectRatio="xMidYMid slice"><defs>
+<radialGradient id="bkL" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f2c07e"/><stop offset=".55" stop-color="#c9773a"/><stop offset="1" stop-color="#7d3812"/></radialGradient>
+<linearGradient id="bkW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8683c"/><stop offset="1" stop-color="#6b3a1c"/></linearGradient>
+<linearGradient id="bkC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c47c"/><stop offset="1" stop-color="#b8601f"/></linearGradient>
+<linearGradient id="bkB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6a45c"/><stop offset=".5" stop-color="#c47533"/><stop offset="1" stop-color="#9a4f1d"/></linearGradient></defs>
+<ellipse cx="280" cy="455" rx="300" ry="95" fill="url(#bkW)"/><ellipse cx="280" cy="440" rx="290" ry="80" fill="#b27445"/>
+<g opacity=".25" stroke="#7a4220" stroke-width="2" fill="none"><path d="M30 430q250 -30 500 0"/><path d="M50 455q230 -25 460 0"/></g>
+<g transform="rotate(-16 300 300)"><rect x="70" y="250" width="420" height="58" rx="29" fill="url(#bkB)"/><g stroke="#f7d29a" stroke-width="6" stroke-linecap="round" opacity=".8"><path d="M130 262l30 34"/><path d="M200 262l30 34"/><path d="M270 262l30 34"/><path d="M340 262l30 34"/><path d="M410 262l30 34"/></g></g>
+<ellipse cx="330" cy="370" rx="150" ry="98" fill="url(#bkL)"/>
+<g fill="none" stroke="#f6d6a4" stroke-width="7" stroke-linecap="round" opacity=".85"><path d="M250 330q80 -40 160 0"/><path d="M240 365q90 -40 180 0"/><path d="M255 400q75 -30 150 0"/></g>
+<ellipse cx="330" cy="365" rx="150" ry="98" fill="#fff" opacity=".06"/>
+<g transform="translate(120 395) rotate(-12)"><path d="M-80 10q80 -90 160 0q-20 -20 -40 -18q-40 -40 -80 0q-20 -2 -40 18z" fill="url(#bkC)"/>
+<path d="M-60 -2q60 -70 120 0" fill="none" stroke="#8a4416" stroke-width="3" opacity=".5"/><path d="M-35 -30q35 -30 70 0" fill="none" stroke="#8a4416" stroke-width="3" opacity=".5"/></g>
+<g fill="#fff" opacity=".55"><circle cx="300" cy="320" r="2"/><circle cx="360" cy="340" r="1.6"/><circle cx="410" cy="360" r="2.2"/><circle cx="270" cy="390" r="1.5"/><circle cx="330" cy="300" r="1.8"/><circle cx="390" cy="410" r="1.5"/></g>
+<g fill="#fff" opacity=".14"><circle cx="460" cy="90" r="90"/><circle cx="90" cy="140" r="50"/></g></svg></div><div class="stamp">Fresh<br>since<br>6 am</div></div></div>
+<div class="sec"><div class="sh"><h2>From the oven today</h2><div class="tabs"><span>Pastries</span><span>Breads</span><span>Holiday</span><span>Coffee</span></div></div>
+<div class="menu">
+<div class="item"><div class="ph" style="background:#f3dcc0"><span class="tag">Bestseller</span><svg viewBox="0 0 260 210"><defs><radialGradient id="crG" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#f7c77f"/><stop offset=".6" stop-color="#d98a3e"/><stop offset="1" stop-color="#a4521c"/></radialGradient></defs><ellipse cx="75.3" cy="135.7" rx="26.0" ry="20.0" transform="rotate(-56 75.3 135.7)" fill="url(#crG)" stroke="#9a4c18" stroke-width="2.2" stroke-opacity=".45"/><ellipse cx="184.7" cy="135.7" rx="26.0" ry="20.0" transform="rotate(56 184.7 135.7)" fill="url(#crG)" stroke="#9a4c18" stroke-width="2.2" stroke-opacity=".45"/><ellipse cx="97.1" cy="118.6" rx="36.0" ry="30.0" transform="rotate(-29 97.1 118.6)" fill="url(#crG)" stroke="#9a4c18" stroke-width="2.2" stroke-opacity=".45"/><ellipse cx="162.9" cy="118.6" rx="36.0" ry="30.0" transform="rotate(29 162.9 118.6)" fill="url(#crG)" stroke="#9a4c18" stroke-width="2.2" stroke-opacity=".45"/><ellipse cx="130.0" cy="106.0" rx="44.0" ry="38.0" transform="rotate(0 130.0 106.0)" fill="url(#crG)" stroke="#9a4c18" stroke-width="2.2" stroke-opacity=".45"/><ellipse cx="130.0" cy="98.0" rx="20.0" ry="8.0" fill="#fff" opacity=".22"/></svg></div><h3>Butter croissant<span>$4.50</span></h3><p>72-hour laminated dough</p></div>
+<div class="item"><div class="ph" style="background:#e9d3bd"><svg viewBox="0 0 260 210"><ellipse cx="130" cy="120" rx="84" ry="60" fill="#b8682c"/><g fill="none" stroke="#f3d1a0" stroke-width="5" stroke-linecap="round"><path d="M85 100q45 -24 90 0"/><path d="M80 124q50 -24 100 0"/><path d="M90 146q40 -18 80 0"/></g></svg></div><h3>Country sourdough<span>$11</span></h3><p>Wild yeast, island sea salt</p></div>
+<div class="item"><div class="ph" style="background:#f1e0c9"><span class="tag">Weekends</span><svg viewBox="0 0 260 210"><circle cx="130" cy="112" r="66" fill="#c9803f"/><path d="M130 112m0 0a8 8 0 1 1 10 6a20 20 0 1 1 -26 -14a34 34 0 1 1 44 26a48 48 0 1 1 -64 -30" fill="none" stroke="#f6e3c4" stroke-width="7" stroke-linecap="round"/></svg></div><h3>Morning bun<span>$5</span></h3><p>Orange zest, cinnamon sugar</p></div>
+<div class="item"><div class="ph" style="background:#f5e6d3"><span class="tag">Holiday</span><svg viewBox="0 0 260 210"><circle cx="105" cy="115" r="52" fill="#d9a066"/><circle cx="170" cy="100" r="44" fill="#e2ad73"/><g fill="#5a2e14"><circle cx="90" cy="100" r="6"/><circle cx="118" cy="128" r="5"/><circle cx="96" cy="140" r="4"/><circle cx="165" cy="88" r="5"/><circle cx="182" cy="112" r="5"/></g><g fill="#c93b2c"><circle cx="126" cy="96" r="4"/><circle cx="160" cy="118" r="4"/></g></svg></div><h3>Cookie box<span>$24</span></h3><p>Twelve assorted, gift-wrapped</p></div>
+</div></div>
+<div class="band"><div><h2>Come say hi.</h2><p style="margin-top:16px;line-height:1.6;color:#d9c3a7">Main Street, Vineyard Haven. Parking out back.</p></div>
+<dl><dt>Mon–Fri</dt><dd>6 am – 2 pm</dd><dt>Sat–Sun</dt><dd>7 am – 3 pm</dd><dt>Phone</dt><dd>(508) 555-0118</dd></dl>
+<div class="hol"><b>Holiday week</b>Dec 24 open until 2 pm. Closed Dec 25 and Jan 1. Pie pre-orders close Dec 22.</div></div>
+<div class="sec"><div class="sh"><h2>Loved by locals</h2></div><div class="revs">
+<div class="rev"><div class="st">★★★★★</div><p>“The croissants are better than anything I had in Paris. Worth the early alarm.”</p><small>Maria S. · Oak Bluffs</small></div>
+<div class="rev"><div class="st">★★★★★</div><p>“Ordered ahead on the website, walked in, bag was waiting. Perfect.”</p><small>Tom R. · Tisbury</small></div>
+<div class="rev"><div class="st">★★★★★</div><p>“Our go-to for holiday cookie boxes. Everyone asks where they're from.”</p><small>Ana P. · Edgartown</small></div></div></div>
+<div class="xft"><span>© Harbor Light Bakery</span><span>Instagram · Facebook · Gift cards</span></div>
+</div></div></div><figcaption><b>Harbor Light Bakery</b><span data-i="wk1">Bakery & café · online orders, holiday hours, gift cards</span><div class="hint" data-i="wk.hint">Full page preview</div></figcaption></figure>
+<figure class="shot rv" tabindex="0"><div class="scr"><div class="pg cl"><div class="in">
+<div class="xnav"><div class="lg"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></i>IlhaPro</div>
+<ul><li>Services</li><li>Rentals</li><li>Pricing</li><li>Reviews</li></ul><div class="nr"><div class="lang"><span>EN</span><span>PT</span></div><span class="call">(508) 555-0142</span></div></div>
+<div class="xhero"><div><span class="pill">● Booking January now · 3 spots left this week</span>
+<h1>Come home to a <span>spotless</span> island house.</h1>
+<p>Weekly cleans, rental turnovers and move-outs across all six towns. Insured, background-checked and fluent in English and Portuguese.</p>
+<div class="qf"><div>Service<b>Move-out clean</b></div><div>Home size<b>3 bedrooms</b></div><u>Get my price</u></div>
+<div class="proof"><div class="av"><i style="background:#f5b88a"></i><i style="background:#9bc1f7"></i><i style="background:#c9a7f2"></i><i style="background:#8fd3c1"></i></div><span><b style="color:#0b1b2e">4.9 ★</b> from 128 island homeowners</span></div></div>
+<div class="house"><svg viewBox="0 0 520 420"><defs><pattern id="clS" width="26" height="16" patternUnits="userSpaceOnUse"><rect width="26" height="16" fill="#9fb0bf"/><path d="M0 15.5h26M13 0v8M0 8h26M6 8v8M19 8v8" stroke="#8798a8" stroke-width="1.2"/></pattern>
+<linearGradient id="clSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#f7fbff"/></linearGradient></defs>
+<circle cx="420" cy="80" r="46" fill="#fff" opacity=".8"/>
+<path d="M60 190 L260 60 L460 190 Z" fill="#5d6b78"/><path d="M60 190 L260 60 L460 190" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+<rect x="85" y="190" width="350" height="230" fill="url(#clS)"/>
+<rect x="320" y="80" width="34" height="70" fill="#7b5a4a"/><rect x="314" y="74" width="46" height="12" fill="#fff"/>
+<g fill="#eaf3ff" stroke="#fff" stroke-width="8"><rect x="120" y="225" width="70" height="80"/><rect x="330" y="225" width="70" height="80"/><circle cx="260" cy="140" r="26"/></g>
+<g stroke="#fff" stroke-width="4"><path d="M155 225v80M120 265h70M365 225v80M330 265h70M260 114v52M234 140h52"/></g>
+<rect x="225" y="290" width="70" height="130" fill="#1d6cf2"/><rect x="225" y="290" width="70" height="130" fill="none" stroke="#fff" stroke-width="8"/><circle cx="282" cy="358" r="4" fill="#fff"/>
+<rect x="85" y="186" width="350" height="10" fill="#fff"/>
+<g><circle cx="80" cy="395" r="40" fill="#5b8def"/><circle cx="120" cy="405" r="34" fill="#7aa5f5"/><circle cx="150" cy="410" r="26" fill="#9a7be6"/><circle cx="400" cy="400" r="38" fill="#5b8def"/><circle cx="440" cy="392" r="42" fill="#7aa5f5"/><circle cx="370" cy="412" r="24" fill="#9a7be6"/></g>
+<g fill="#3c8a5a"><ellipse cx="60" cy="418" rx="70" ry="12"/><ellipse cx="460" cy="418" rx="80" ry="12"/></g>
+<g fill="#fff"><path d="M470 140l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M60 110l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M205 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g></svg><div class="chip" style="left:6px;top:60px"><i style="background:#e8f7ee;color:#1a9d55">✓</i><div><b>Turnover done</b>Oak Bluffs · 11:40 am</div></div>
+<div class="chip" style="right:0;top:170px"><i style="background:#eef5ff;color:#1d6cf2">★</i><div><b>Insured</b>$2M liability</div></div></div></div>
+<div class="sec"><div class="eyb">What we do</div><h2>Three ways we keep island homes ready.</h2><div class="xsvcs">
+<div class="xsvc"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#1d6cf2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/></svg></div><h3>Weekly &amp; bi-weekly</h3><p>The same trusted team every visit, with your checklist and your products if you like.</p><div class="pr">from<b>$140</b></div></div>
+<div class="xsvc on"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#1d6cf2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><h3>Rental turnovers</h3><p>Linens, restock and photos sent to you before every check-in. Same-day available.</p><div class="pr">from<b>$165</b></div></div>
+<div class="xsvc"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#1d6cf2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-5h6v5"/></svg></div><h3>Move-in / move-out</h3><p>Inside cabinets, appliances and windows. Deposit-back checklist included.</p><div class="pr">from<b>$290</b></div></div></div></div>
+<div class="sec" style="padding-top:0"><div class="xsteps">
+<div class="xstep"><b>1</b><h3>Get a price in 60 seconds</h3><p>Pick the service and home size. No phone tag.</p></div>
+<div class="xstep"><b>2</b><h3>Pick a day that works</h3><p>Text reminders the day before, in English or Portuguese.</p></div>
+<div class="xstep"><b>3</b><h3>Come home to clean</h3><p>Photos when we finish. Not happy? We come back free.</p></div></div></div>
+<div class="cta2"><h2>Ready for a spotless week?</h2><u>Get my free quote</u></div>
+</div></div></div><figcaption><b>IlhaPro Cleaning</b><span data-i="wk2">Cleaning company · bilingual, quote form, call button</span><div class="hint" data-i="wk.hint">Full page preview</div></figcaption></figure>
+<figure class="shot rv" tabindex="0"><div class="scr"><div class="pg sl"><div class="in">
+<div class="xnav"><ul><li>Services</li><li>Bridal</li><li>Gallery</li></ul><div class="lg">Tide &amp; Thread<small>HAIR · NAILS · BRIDAL</small></div><span class="bk2">Book online</span></div>
+<div class="xhero"><div><div class="k2">Edgartown studio · Est. 2019</div><h1 style="margin-top:20px">Effortless hair for <em>island days</em> &amp; big nights.</h1>
+<p>Cuts, color, nails and bridal parties in a calm, light-filled studio. Book in a minute and get a reminder by text the day before.</p>
+<div class="row"><span class="b1">Book an appointment</span><span class="b2">View the price list</span></div></div>
+<div class="arches"><div class="arch a1"><svg viewBox="0 0 320 560" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="slA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c4b8"/><stop offset=".6" stop-color="#c98a7f"/><stop offset="1" stop-color="#7a4a46"/></linearGradient></defs>
+<rect width="320" height="560" fill="url(#slA)"/>
+<g fill="none" stroke-linecap="round"><path d="M-40 120 C 80 60, 160 220, 360 140" stroke="#f6e3dc" stroke-width="40" opacity=".35"/><path d="M-40 220 C 90 160, 180 330, 360 250" stroke="#5e3534" stroke-width="54" opacity=".35"/><path d="M-40 320 C 80 270, 190 430, 360 350" stroke="#f6e3dc" stroke-width="30" opacity=".3"/><path d="M-40 420 C 100 370, 170 520, 360 450" stroke="#5e3534" stroke-width="60" opacity=".3"/><path d="M-40 520 C 90 480, 200 600, 360 540" stroke="#f6e3dc" stroke-width="26" opacity=".25"/></g></svg></div><div class="arch a2"><svg viewBox="0 0 200 340" preserveAspectRatio="xMidYMid slice"><rect width="200" height="340" fill="#2f2326"/><g><circle cx="100" cy="190" r="70" fill="#a3605a"/><circle cx="100" cy="190" r="46" fill="#d9a59a"/><circle cx="100" cy="190" r="22" fill="#f6efe9"/></g><g fill="#f6efe9" opacity=".7"><circle cx="40" cy="80" r="3"/><circle cx="160" cy="60" r="2"/><circle cx="150" cy="300" r="2.5"/></g></svg></div>
+<div class="slot"><b>Thursday, Jan 8</b><div><span>10:00</span><span class="on">11:30</span><span>1:00</span><span>2:30</span><span>4:00</span></div></div></div></div>
+<div class="sec" style="padding-top:20px"><div class="k2">Services &amp; prices</div><h2>A little <em>something</em> for everyone.</h2><div class="pl">
+<div><h3>Hair</h3><div class="li"><div>Cut &amp; style<small>Wash, cut, blow-dry</small></div><i></i><b>$85</b></div><div class="li"><div>Balayage<small>Hand-painted, includes toner</small></div><i></i><b>$240</b></div><div class="li"><div>Blowout<small>Wash and style, 45 min</small></div><i></i><b>$55</b></div></div>
+<div><h3>Nails &amp; bridal</h3><div class="li"><div>Gel manicure<small>Shape, cuticle care, gel color</small></div><i></i><b>$50</b></div><div class="li"><div>Bridal hair trial<small>Includes photos to take home</small></div><i></i><b>$120</b></div><div class="li"><div>Bridal party<small>On-location, per person</small></div><i></i><b>from $150</b></div></div></div></div>
+<div class="quote"><p>“They did my whole bridal party at the inn and every single person looked like themselves, only better.”</p><small>Jess &amp; Kai · married in Edgartown</small></div>
+<div class="sec" style="padding-bottom:30px"><div class="k2">Recent work</div><h2>From the <em>studio</em></h2></div>
+<div class="gal"><div><svg viewBox="0 0 270 260" preserveAspectRatio="xMidYMid slice"><rect width="270" height="260" fill="#d9a59a"/><g fill="none" stroke="#f6efe9" stroke-width="14" opacity=".6"><path d="M-20 60q80-60 160 0t160 0"/><path d="M-20 120q80-60 160 0t160 0"/><path d="M-20 180q80-60 160 0t160 0"/><path d="M-20 240q80-60 160 0t160 0"/></g></svg></div><div><svg viewBox="0 0 270 260" preserveAspectRatio="xMidYMid slice"><rect width="270" height="260" fill="#efe2d8"/><g><rect x="50" y="90" width="44" height="110" rx="10" fill="#a3605a"/><rect x="62" y="60" width="20" height="34" rx="4" fill="#231a1c"/><rect x="113" y="100" width="44" height="100" rx="10" fill="#e3b7ad"/><rect x="125" y="70" width="20" height="34" rx="4" fill="#231a1c"/><rect x="176" y="80" width="44" height="120" rx="10" fill="#6d2f33"/><rect x="188" y="50" width="20" height="34" rx="4" fill="#231a1c"/></g></svg></div><div><svg viewBox="0 0 270 260" preserveAspectRatio="xMidYMid slice"><rect width="270" height="260" fill="#231a1c"/><g fill="#f6efe9"><circle cx="135" cy="120" r="30"/></g><g fill="#d9a59a"><circle cx="100" cy="100" r="26"/><circle cx="170" cy="100" r="26"/><circle cx="110" cy="155" r="26"/><circle cx="162" cy="155" r="26"/></g><circle cx="135" cy="128" r="14" fill="#a3605a"/><path d="M135 180v60" stroke="#6b8a6a" stroke-width="5"/></svg></div><div><svg viewBox="0 0 270 260" preserveAspectRatio="xMidYMid slice"><rect width="270" height="260" fill="#a3605a"/><g fill="none" stroke="#f6efe9" stroke-width="3" opacity=".7"><circle cx="135" cy="130" r="40"/><circle cx="135" cy="130" r="70"/><circle cx="135" cy="130" r="100"/><circle cx="135" cy="130" r="130"/></g></svg></div></div>
+</div></div></div><figcaption><b>Tide &amp; Thread Salon</b><span data-i="wk3">Salon · online booking, reminders, price list</span><div class="hint" data-i="wk.hint">Full page preview</div></figcaption></figure>
+</div>
+</div></div></section>
+
+<section><div class="wrap ba">
+<div class="rv"><div class="k" data-i="ba.k">Google listing</div><h2 data-i="ba.h">Small fixes, more calls.</h2><p class="lead" data-i="ba.p">Your Google listing is often the first thing people see, before your website. Here's what a typical tune-up changes.</p></div>
+<div class="rv"><div class="cmp">
+<div class="lst before"><span class="tag" data-i="ba.before">Before</span><div class="gl"><b>Harbor Light Bakery</b><span class="st">★★★☆☆<em>3.6 · 41</em></span></div><ul><li><svg><use href="#i-x"/></svg><span data-i="ba.b1">No holiday hours, so people show up to a locked door</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b2">A few old, dark photos</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b3">No website, menu or booking link</span></li><li><svg><use href="#i-x"/></svg><span data-i="ba.b4">Reviews left unanswered</span></li></ul></div>
+<div class="lst after"><span class="tag" data-i="ba.after">After</span><div class="gl"><b>Harbor Light Bakery</b><span class="st">★★★★★<em>4.8 · 126</em></span></div><ul><li><svg><use href="#i-check"/></svg><span data-i="ba.a1">Holiday hours set through New Year</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a2">Bright, current photos of the place and the food</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a3">Website, menu and booking buttons</span></li><li><svg><use href="#i-check"/></svg><span data-i="ba.a4">Every review answered, in the customer's language</span></li></ul></div>
+</div><p class="note" data-i="ba.note">Example listing</p></div>
+</div></section>
+
+<section class="proc" id="process"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="pr.k">Process</div><h2 data-i="pr.h">Four steps. No surprises.</h2></div></div>
+<div class="steps">
+<div class="step rv"><h3 data-i="pr1.t">Free check</h3><p data-i="pr1.d">I look at your Google listing and website and send you a short list of what's costing you customers.</p></div>
+<div class="step rv"><h3 data-i="pr2.t">Fixed price</h3><p data-i="pr2.d">You get one clear price by text before any work starts.</p></div>
+<div class="step rv"><h3 data-i="pr3.t">Build and review</h3><p data-i="pr3.d">I build it, show it to you on your phone, and change what you want.</p></div>
+<div class="step rv"><h3 data-i="pr4.t">Live and yours</h3><p data-i="pr4.d">It goes live, and you own everything: domain, listing and accounts.</p></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="head rv"><div><div class="k" data-i="pc.k">Pricing</div><h2 data-i="pc.h">Simple, fixed prices.</h2></div><p class="lead" data-i="pc.p">No contracts. Half upfront on jobs over $300, the rest when you're happy.</p></div>
+<div class="plans">
+<div class="plan rv"><h3 data-i="pc1.t">Listing tune-up</h3><div class="pr"><small>$</small>150</div><div class="u" data-i="pc1.u">one-time</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc1.f1">Hours, holiday hours, categories</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f2">New photos and links</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f3">Replies to reviews</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc1.f4">Optional upkeep $100/month</span></li></ul></div>
+<div class="plan pop rv"><span class="bd" data-i="pc2.b">Most popular</span><h3 data-i="pc2.t">Website</h3><div class="pr"><small>$</small>600</div><div class="u" data-i="pc2.u">one page</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc2.f1">Designed for phones first</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f2">Two or three languages</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f3">Call, map and quote buttons</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc2.f4">Hosting and updates $60/month</span></li></ul></div>
+<div class="plan rv"><h3 data-i="pc3.t">Growth site</h3><div class="pr"><small>$</small>1,200+</div><div class="u" data-i="pc3.u">up to 5 pages</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc3.f1">Online booking or quotes</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f2">Menu, gallery and reviews</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f3">Your own domain and email</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc3.f4">Google listing included</span></li></ul></div>
+<div class="plan rv"><h3 data-i="pc4.t">Never miss a call</h3><div class="pr"><small>$</small>400</div><div class="u" data-i="pc4.u">setup, then $120/month</div><ul><li><svg><use href="#i-check"/></svg><span data-i="pc4.f1">Auto text on every missed call</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f2">Booking link and reminders</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f3">Requests translated for you</span></li><li><svg><use href="#i-check"/></svg><span data-i="pc4.f4">Review requests after each job</span></li></ul></div>
+</div>
+<div class="extra rv"><span data-i="pc.extra">Also: bilingual menus or price lists $150 to $300 · social posts in two languages, 12 a month, $400/month.</span><a class="btn p" href="#contact" data-i="pc.cta">Start with a free check</a></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+<div class="rv"><div class="k" data-i="fq.k">FAQ</div><h2 data-i="fq.h">Questions people ask.</h2></div>
+<div class="rv">
+<details open><summary data-i="fq1.q">Do I need to know anything technical?</summary><p data-i="fq1.a">No. You send photos and answer a few questions by text. I handle the rest and show you everything before it goes live.</p></details>
+<details><summary data-i="fq2.q">Who owns the website?</summary><p data-i="fq2.a">You do. The domain, the Google listing and every account are in your name. If you ever stop working with me, everything stays yours.</p></details>
+<details><summary data-i="fq3.q">How long does it take?</summary><p data-i="fq3.a">A listing tune-up usually takes a day. A one-page website is usually ready within a week once I have your photos and info.</p></details>
+<details><summary data-i="fq4.q">Can my site be in Portuguese or Spanish?</summary><p data-i="fq4.a">Yes. Any mix of English, Portuguese and Spanish, with a language switch like the one on this page.</p></details>
+<details><summary data-i="fq5.q">I already have a website. Can you help?</summary><p data-i="fq5.a">Yes. I can fix what's broken, update hours and menus, or rebuild it if it's outdated. The free check tells you which makes sense.</p></details>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap cg">
+<div class="rv"><div class="k" data-i="ct.k">Contact</div><h2 data-i="ct.h">Let's get you more customers.</h2><p class="lead" data-i="ct.p">Send your business name and I'll reply within a day with a free check of your Google listing and website.</p>
+<div class="ways">
+<a class="way" href="https://wa.me/15082122496"><span class="ico"><svg><use href="#i-phone"/></svg></span><span><small data-i="ct.call">Text or WhatsApp</small><b>508-212-2496</b></span></a>
+<a class="way" href="mailto:contact@islandwebmv.com"><span class="ico"><svg><use href="#i-mail"/></svg></span><span><small data-i="ct.mail">Email</small><b>contact@islandwebmv.com</b></span></a>
+<div class="way"><span class="ico"><svg><use href="#i-pin"/></svg></span><span><small>Martha's Vineyard, MA</small><b data-i="ct.area">Serving all six towns, year-round</b></span></div>
+</div></div>
+<form class="rv" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="New request from islandwebmv.com">
+<input type="hidden" name="from_name" value="Island Web Co website">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" id="f-lang" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<div class="f"><label for="f-name" data-i="f.name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="f-biz" data-i="f.biz">Business name (if you have one)</label><input id="f-biz" name="business" autocomplete="organization"></div>
+<div class="f"><label for="f-phone" data-i="f.phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div class="f"><label for="f-email" data-i="f.email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+<div class="f w"><label for="f-need" data-i="f.need">What do you need?</label><select id="f-need" name="service"><option data-i="f.o1">Free Google listing check</option><option data-i="f.o2">Website</option><option data-i="f.o3">Missed-call text back and booking</option><option data-i="f.o4">Bilingual menu or social posts</option><option data-i="f.o6">Something else</option></select></div>
+<div class="f w"><label for="f-msg" data-i="f.msg">Message</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+<div class="w"><button class="btn p" type="submit"><span data-i="f.send">Send request</span><svg><use href="#i-arrow"/></svg></button></div>
+<p class="fine w" data-i="f.fine">I reply within a day. Your details are only used to answer you.</p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a></span>
+<span data-i="ft.made">Designed and built on the island.</span>
+</div></footer>
+
+<script>
+{
+const I18N={"en": {"hero.kicker": "Web studio · Martha's Vineyard", "hero.h1": "Websites and Google listings that bring island customers to your door.", "hero.p": "Island Web Co builds fast, bilingual websites, fixes Google listings and sets up booking and auto-replies for local businesses. Local, quick, and you only pay when it's done.", "hero.cta1": "Get a free listing check", "hero.cta2": "See pricing", "hero.t1": "Year-round on the island", "hero.t2": "English · Português · Español", "hero.t3": "Pay when it's done", "mock.badge": "Every site in 3 languages", "mock.demo": "Live demo: missed-call text back", "strip.l": "Built for the businesses that keep the island running", "strip.1": "Restaurants & cafés", "strip.2": "Contractors", "strip.3": "Cleaning crews", "strip.4": "Salons & barbers", "strip.5": "Shops", "strip.6": "Inns & rentals", "sv.k": "Services", "sv.h": "Everything you need to get found and booked.", "sv.p": "Most customers decide in seconds, on their phone. These four things decide whether they call you or the next place.", "sv1.t": "Google listing tune-up", "sv1.d": "Correct and holiday hours, fresh photos, menu and booking links, the right categories, and replies to every review.", "sv2.t": "Websites that work on phones", "sv2.d": "Fast, clean and bilingual, with call and map buttons, your hours, your menu or services, and a quote form.", "sv3.t": "Booking and auto-replies", "sv3.d": "Every missed call gets a text back with a booking link. Requests reach you translated into your language.", "sv4.t": "Bilingual menus and posts", "sv4.d": "Menus, price lists and social posts in English, Portuguese and Spanish, so every customer feels welcome.", "wk.k": "Sample designs", "wk.h": "What your site could look like.", "wk.p": "Concept designs with sample businesses. Yours gets your real name, photos, menu and reviews.", "wk1": "Bakery & café · online orders, holiday hours, gift cards", "wk2": "Cleaning company · bilingual, quote form, call button", "wk3": "Salon · online booking, reminders, price list", "ba.k": "Google listing", "ba.h": "Small fixes, more calls.", "ba.p": "Your Google listing is often the first thing people see, before your website. Here's what a typical tune-up changes.", "ba.before": "Before", "ba.after": "After", "ba.b1": "No holiday hours, so people show up to a locked door", "ba.b2": "A few old, dark photos", "ba.b3": "No website, menu or booking link", "ba.b4": "Reviews left unanswered", "ba.a1": "Holiday hours set through New Year", "ba.a2": "Bright, current photos of the place and the food", "ba.a3": "Website, menu and booking buttons", "ba.a4": "Every review answered, in the customer's language", "ba.note": "Example listing", "pr.k": "Process", "pr.h": "Four steps. No surprises.", "pr1.t": "Free check", "pr1.d": "I look at your Google listing and website and send you a short list of what's costing you customers.", "pr2.t": "Fixed price", "pr2.d": "You get one clear price by text before any work starts.", "pr3.t": "Build and review", "pr3.d": "I build it, show it to you on your phone, and change what you want.", "pr4.t": "Live and yours", "pr4.d": "It goes live, and you own everything: domain, listing and accounts.", "pc.k": "Pricing", "pc.h": "Simple, fixed prices.", "pc.p": "No contracts. Half upfront on jobs over $300, the rest when you're happy.", "pc1.t": "Listing tune-up", "pc1.u": "one-time", "pc1.f1": "Hours, holiday hours, categories", "pc1.f2": "New photos and links", "pc1.f3": "Replies to reviews", "pc1.f4": "Optional upkeep $100/month", "pc2.t": "Website", "pc2.b": "Most popular", "pc2.u": "one page", "pc2.f1": "Designed for phones first", "pc2.f2": "Two or three languages", "pc2.f3": "Call, map and quote buttons", "pc2.f4": "Hosting and updates $60/month", "pc3.t": "Growth site", "pc3.u": "up to 5 pages", "pc3.f1": "Online booking or quotes", "pc3.f2": "Menu, gallery and reviews", "pc3.f3": "Your own domain and email", "pc3.f4": "Google listing included", "pc4.t": "Never miss a call", "pc4.u": "setup, then $120/month", "pc4.f1": "Auto text on every missed call", "pc4.f2": "Booking link and reminders", "pc4.f3": "Requests translated for you", "pc4.f4": "Review requests after each job", "pc.extra": "Also: bilingual menus or price lists $150 to $300 · social posts in two languages, 12 a month, $400/month.", "pc.cta": "Start with a free check", "fq.k": "FAQ", "fq.h": "Questions people ask.", "fq1.q": "Do I need to know anything technical?", "fq1.a": "No. You send photos and answer a few questions by text. I handle the rest and show you everything before it goes live.", "fq2.q": "Who owns the website?", "fq2.a": "You do. The domain, the Google listing and every account are in your name. If you ever stop working with me, everything stays yours.", "fq3.q": "How long does it take?", "fq3.a": "A listing tune-up usually takes a day. A one-page website is usually ready within a week once I have your photos and info.", "fq4.q": "Can my site be in Portuguese or Spanish?", "fq4.a": "Yes. Any mix of English, Portuguese and Spanish, with a language switch like the one on this page.", "fq5.q": "I already have a website. Can you help?", "fq5.a": "Yes. I can fix what's broken, update hours and menus, or rebuild it if it's outdated. The free check tells you which makes sense.", "ct.k": "Contact", "ct.h": "Let's get you more customers.", "ct.p": "Send your business name and I'll reply within a day with a free check of your Google listing and website.", "ct.call": "Text or WhatsApp", "ct.mail": "Email", "ct.area": "Serving all six towns, year-round", "f.name": "Your name", "f.biz": "Business name (if you have one)", "f.phone": "Phone or WhatsApp", "f.email": "Email", "f.need": "What do you need?", "f.o1": "Free Google listing check", "f.o2": "Website", "f.o3": "Missed-call text back and booking", "f.o4": "Bilingual menu or social posts", "f.o6": "Something else", "f.msg": "Message", "f.send": "Send request", "f.fine": "I reply within a day. Your details are only used to answer you.", "ft.made": "Designed and built on the island.", "wk.hint": "Full page preview", "by": "Websites and Google"}, "pt": {"hero.kicker": "Estúdio web · Martha's Vineyard", "hero.h1": "Sites e perfis no Google que trazem clientes da ilha até a sua porta.", "hero.p": "A Island Web Co cria sites rápidos e bilíngues, arruma perfis no Google e monta agendamento e respostas automáticas para negócios locais. Local, rápido, e você só paga quando estiver pronto.", "hero.cta1": "Análise grátis do seu perfil", "hero.cta2": "Ver preços", "hero.t1": "O ano todo na ilha", "hero.t2": "English · Português · Español", "hero.t3": "Pague quando estiver pronto", "mock.badge": "Todo site em 3 idiomas", "mock.demo": "Demo ao vivo: resposta automática", "strip.l": "Feito para os negócios que fazem a ilha funcionar", "strip.1": "Restaurantes e cafés", "strip.2": "Construção e reformas", "strip.3": "Empresas de limpeza", "strip.4": "Salões e barbearias", "strip.5": "Lojas", "strip.6": "Pousadas e aluguéis", "sv.k": "Serviços", "sv.h": "Tudo o que você precisa para ser encontrado e receber pedidos.", "sv.p": "A maioria dos clientes decide em segundos, no celular. Essas quatro coisas decidem se ligam para você ou para o concorrente.", "sv1.t": "Ajuste do perfil no Google", "sv1.d": "Horário certo e de feriados, fotos novas, links de cardápio e agendamento, categorias certas e resposta a todas as avaliações.", "sv2.t": "Sites que funcionam no celular", "sv2.d": "Rápidos, bonitos e bilíngues, com botões de ligar e mapa, horário, cardápio ou serviços e formulário de orçamento.", "sv3.t": "Agendamento e respostas automáticas", "sv3.d": "Toda ligação perdida recebe uma mensagem com link de agendamento. Os pedidos chegam traduzidos para o seu idioma.", "sv4.t": "Cardápios e posts bilíngues", "sv4.d": "Cardápios, tabelas de preço e posts em inglês, português e espanhol, para todo cliente se sentir em casa.", "wk.k": "Modelos", "wk.h": "Como o seu site pode ficar.", "wk.p": "Modelos com empresas de exemplo. O seu leva seu nome, fotos, cardápio e avaliações de verdade.", "wk1": "Padaria e café · pedidos online, horário de feriados, vale-presente", "wk2": "Empresa de limpeza · bilíngue, orçamento, botão de ligar", "wk3": "Salão · agendamento online, lembretes, tabela de preços", "ba.k": "Perfil no Google", "ba.h": "Pequenos ajustes, mais ligações.", "ba.p": "Seu perfil no Google costuma ser a primeira coisa que as pessoas veem, antes do site. Veja o que um ajuste típico muda.", "ba.before": "Antes", "ba.after": "Depois", "ba.b1": "Sem horário de feriado, e o cliente encontra a porta fechada", "ba.b2": "Poucas fotos, velhas e escuras", "ba.b3": "Sem link de site, cardápio ou agendamento", "ba.b4": "Avaliações sem resposta", "ba.a1": "Horário de feriados até o Ano Novo", "ba.a2": "Fotos novas e claras do lugar e da comida", "ba.a3": "Botões de site, cardápio e agendamento", "ba.a4": "Toda avaliação respondida, no idioma do cliente", "ba.note": "Perfil de exemplo", "pr.k": "Processo", "pr.h": "Quatro passos. Sem surpresas.", "pr1.t": "Análise grátis", "pr1.d": "Eu analiso seu perfil no Google e seu site e te mando uma lista curta do que está te fazendo perder clientes.", "pr2.t": "Preço fechado", "pr2.d": "Você recebe um preço claro por mensagem antes de começar.", "pr3.t": "Faço e você aprova", "pr3.d": "Eu faço, te mostro no celular e mudo o que você quiser.", "pr4.t": "No ar e no seu nome", "pr4.d": "Vai ao ar, e tudo fica no seu nome: domínio, perfil e contas.", "pc.k": "Preços", "pc.h": "Preços simples e fechados.", "pc.p": "Sem contrato. Metade antes em serviços acima de $300, o resto quando você aprovar.", "pc1.t": "Ajuste do perfil", "pc1.u": "uma vez", "pc1.f1": "Horários, feriados, categorias", "pc1.f2": "Fotos e links novos", "pc1.f3": "Respostas às avaliações", "pc1.f4": "Manutenção opcional $100/mês", "pc2.t": "Site", "pc2.b": "Mais pedido", "pc2.u": "uma página", "pc2.f1": "Feito primeiro para celular", "pc2.f2": "Dois ou três idiomas", "pc2.f3": "Botões de ligar, mapa e orçamento", "pc2.f4": "Hospedagem e atualizações $60/mês", "pc3.t": "Site completo", "pc3.u": "até 5 páginas", "pc3.f1": "Agendamento ou orçamento online", "pc3.f2": "Cardápio, galeria e avaliações", "pc3.f3": "Domínio e e-mail próprios", "pc3.f4": "Perfil no Google incluso", "pc4.t": "Nunca perca uma ligação", "pc4.u": "instalação, depois $120/mês", "pc4.f1": "Mensagem automática em toda ligação perdida", "pc4.f2": "Link de agendamento e lembretes", "pc4.f3": "Pedidos traduzidos para você", "pc4.f4": "Pedido de avaliação após cada serviço", "pc.extra": "Também: cardápios ou tabelas bilíngues de $150 a $300 · posts em dois idiomas, 12 por mês, $400/mês.", "pc.cta": "Comece com uma análise grátis", "fq.k": "Dúvidas", "fq.h": "Perguntas frequentes.", "fq1.q": "Preciso entender de tecnologia?", "fq1.a": "Não. Você manda fotos e responde algumas perguntas por mensagem. Eu cuido do resto e te mostro tudo antes de publicar.", "fq2.q": "De quem é o site?", "fq2.a": "Seu. O domínio, o perfil no Google e todas as contas ficam no seu nome. Se um dia parar de trabalhar comigo, tudo continua seu.", "fq3.q": "Quanto tempo demora?", "fq3.a": "O ajuste do perfil costuma levar um dia. Um site de uma página fica pronto em geral em uma semana, depois que recebo fotos e informações.", "fq4.q": "Meu site pode ser em português ou espanhol?", "fq4.a": "Sim. Qualquer combinação de inglês, português e espanhol, com um seletor de idioma como o desta página.", "fq5.q": "Já tenho um site. Você pode ajudar?", "fq5.a": "Sim. Posso arrumar o que está quebrado, atualizar horários e cardápios ou refazer se estiver ultrapassado. A análise grátis mostra o que vale a pena.", "ct.k": "Contato", "ct.h": "Vamos trazer mais clientes para você.", "ct.p": "Mande o nome do seu negócio e eu respondo em até um dia com uma análise grátis do seu perfil no Google e do seu site.", "ct.call": "Mensagem ou WhatsApp", "ct.mail": "E-mail", "ct.area": "Atendo as seis cidades, o ano todo", "f.name": "Seu nome", "f.biz": "Nome do negócio (se tiver)", "f.phone": "Telefone ou WhatsApp", "f.email": "E-mail", "f.need": "Do que você precisa?", "f.o1": "Análise grátis do perfil no Google", "f.o2": "Site", "f.o3": "Resposta automática e agendamento", "f.o4": "Cardápio bilíngue ou posts", "f.o6": "Outra coisa", "f.msg": "Mensagem", "f.send": "Enviar pedido", "f.fine": "Respondo em até um dia. Seus dados só são usados para te responder.", "ft.made": "Criado e feito na ilha.", "wk.hint": "Prévia da página inteira", "by": "Sites e Google"}, "es": {"hero.kicker": "Estudio web · Martha's Vineyard", "hero.h1": "Sitios web y perfiles de Google que traen clientes de la isla a tu puerta.", "hero.p": "Island Web Co crea sitios web rápidos y bilingües, arregla perfiles de Google y configura reservas y respuestas automáticas para negocios locales. Local, rápido, y solo pagas cuando está listo.", "hero.cta1": "Revisión gratis de tu perfil", "hero.cta2": "Ver precios", "hero.t1": "Todo el año en la isla", "hero.t2": "English · Português · Español", "hero.t3": "Pagas cuando está listo", "mock.badge": "Cada sitio en 3 idiomas", "mock.demo": "Demo en vivo: respuesta automática", "strip.l": "Hecho para los negocios que mantienen viva la isla", "strip.1": "Restaurantes y cafés", "strip.2": "Construcción y reformas", "strip.3": "Empresas de limpieza", "strip.4": "Salones y barberías", "strip.5": "Tiendas", "strip.6": "Posadas y alquileres", "sv.k": "Servicios", "sv.h": "Todo lo que necesitas para que te encuentren y te reserven.", "sv.p": "La mayoría de los clientes decide en segundos, en el celular. Estas cuatro cosas deciden si te llaman a ti o al siguiente.", "sv1.t": "Ajuste del perfil de Google", "sv1.d": "Horario correcto y de días festivos, fotos nuevas, enlaces de menú y reservas, categorías correctas y respuesta a cada reseña.", "sv2.t": "Sitios que funcionan en el celular", "sv2.d": "Rápidos, limpios y bilingües, con botones de llamar y mapa, horario, menú o servicios y formulario de cotización.", "sv3.t": "Reservas y respuestas automáticas", "sv3.d": "Cada llamada perdida recibe un mensaje con enlace para reservar. Las solicitudes te llegan traducidas a tu idioma.", "sv4.t": "Menús y publicaciones bilingües", "sv4.d": "Menús, listas de precios y publicaciones en inglés, portugués y español, para que todo cliente se sienta bienvenido.", "wk.k": "Diseños de muestra", "wk.h": "Cómo podría verse tu sitio.", "wk.p": "Diseños de concepto con negocios de ejemplo. El tuyo lleva tu nombre, fotos, menú y reseñas reales.", "wk1": "Panadería y café · pedidos en línea, horario festivo, tarjetas de regalo", "wk2": "Empresa de limpieza · bilingüe, cotización, botón de llamar", "wk3": "Salón · reservas en línea, recordatorios, lista de precios", "ba.k": "Perfil de Google", "ba.h": "Pequeños ajustes, más llamadas.", "ba.p": "Tu perfil de Google suele ser lo primero que la gente ve, antes que tu sitio web. Esto es lo que cambia un ajuste típico.", "ba.before": "Antes", "ba.after": "Después", "ba.b1": "Sin horario festivo, y el cliente encuentra la puerta cerrada", "ba.b2": "Pocas fotos, viejas y oscuras", "ba.b3": "Sin enlace de sitio, menú o reservas", "ba.b4": "Reseñas sin responder", "ba.a1": "Horario festivo hasta Año Nuevo", "ba.a2": "Fotos nuevas y claras del lugar y la comida", "ba.a3": "Botones de sitio, menú y reservas", "ba.a4": "Cada reseña respondida, en el idioma del cliente", "ba.note": "Perfil de ejemplo", "pr.k": "Proceso", "pr.h": "Cuatro pasos. Sin sorpresas.", "pr1.t": "Revisión gratis", "pr1.d": "Reviso tu perfil de Google y tu sitio y te mando una lista corta de lo que te está costando clientes.", "pr2.t": "Precio fijo", "pr2.d": "Recibes un precio claro por mensaje antes de empezar.", "pr3.t": "Construyo y revisas", "pr3.d": "Lo construyo, te lo muestro en tu celular y cambio lo que quieras.", "pr4.t": "En línea y a tu nombre", "pr4.d": "Se publica, y todo queda a tu nombre: dominio, perfil y cuentas.", "pc.k": "Precios", "pc.h": "Precios simples y fijos.", "pc.p": "Sin contratos. La mitad por adelantado en trabajos de más de $300, el resto cuando estés contento.", "pc1.t": "Ajuste del perfil", "pc1.u": "pago único", "pc1.f1": "Horarios, festivos, categorías", "pc1.f2": "Fotos y enlaces nuevos", "pc1.f3": "Respuestas a reseñas", "pc1.f4": "Mantenimiento opcional $100/mes", "pc2.t": "Sitio web", "pc2.b": "Más pedido", "pc2.u": "una página", "pc2.f1": "Diseñado primero para celular", "pc2.f2": "Dos o tres idiomas", "pc2.f3": "Botones de llamar, mapa y cotización", "pc2.f4": "Hosting y actualizaciones $60/mes", "pc3.t": "Sitio completo", "pc3.u": "hasta 5 páginas", "pc3.f1": "Reservas o cotizaciones en línea", "pc3.f2": "Menú, galería y reseñas", "pc3.f3": "Dominio y correo propios", "pc3.f4": "Perfil de Google incluido", "pc4.t": "Nunca pierdas una llamada", "pc4.u": "instalación, luego $120/mes", "pc4.f1": "Mensaje automático en cada llamada perdida", "pc4.f2": "Enlace de reservas y recordatorios", "pc4.f3": "Solicitudes traducidas para ti", "pc4.f4": "Pedido de reseña después de cada trabajo", "pc.extra": "También: menús o listas de precios bilingües de $150 a $300 · publicaciones en dos idiomas, 12 al mes, $400/mes.", "pc.cta": "Empieza con una revisión gratis", "fq.k": "Preguntas", "fq.h": "Preguntas frecuentes.", "fq1.q": "¿Necesito saber de tecnología?", "fq1.a": "No. Me mandas fotos y respondes unas preguntas por mensaje. Yo me encargo del resto y te muestro todo antes de publicarlo.", "fq2.q": "¿De quién es el sitio?", "fq2.a": "Tuyo. El dominio, el perfil de Google y todas las cuentas quedan a tu nombre. Si algún día dejas de trabajar conmigo, todo sigue siendo tuyo.", "fq3.q": "¿Cuánto tarda?", "fq3.a": "El ajuste del perfil suele tomar un día. Un sitio de una página suele estar listo en una semana, cuando tengo tus fotos e información.", "fq4.q": "¿Mi sitio puede estar en español o portugués?", "fq4.a": "Sí. Cualquier combinación de inglés, español y portugués, con un selector de idioma como el de esta página.", "fq5.q": "Ya tengo un sitio. ¿Me puedes ayudar?", "fq5.a": "Sí. Puedo arreglar lo que está roto, actualizar horarios y menús o rehacerlo si está viejo. La revisión gratis te dice qué conviene.", "ct.k": "Contacto", "ct.h": "Consigamos más clientes para ti.", "ct.p": "Mándame el nombre de tu negocio y te respondo en un día con una revisión gratis de tu perfil de Google y tu sitio.", "ct.call": "Mensaje o WhatsApp", "ct.mail": "Correo", "ct.area": "Atiendo los seis pueblos, todo el año", "f.name": "Tu nombre", "f.biz": "Nombre del negocio (si tienes)", "f.phone": "Teléfono o WhatsApp", "f.email": "Correo electrónico", "f.need": "¿Qué necesitas?", "f.o1": "Revisión gratis del perfil de Google", "f.o2": "Sitio web", "f.o3": "Respuesta automática y reservas", "f.o4": "Menú bilingüe o publicaciones", "f.o6": "Otra cosa", "f.msg": "Mensaje", "f.send": "Enviar solicitud", "f.fine": "Respondo en un día. Tus datos solo se usan para responderte.", "ft.made": "Diseñado y hecho en la isla.", "wk.hint": "Vista de página completa", "by": "Sitios web y Google"}};
+const chat={en:[["sys","Missed call · (508) 555-0142 · 9:41 am"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: yourbusiness.com/book","Auto-reply"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","For you: customer wants a move-out clean on the 30th, 3 bedrooms, Oak Bluffs.","Owner's copy"],["out","Thanks! The 30th is open. Book here: yourbusiness.com/book",""]],
+pt:[["sys","Ligação perdida · (508) 555-0142 · 9:41"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: yourbusiness.com/book","Resposta automática, em inglês"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","Para você: cliente quer limpeza de mudança no dia 30, 3 quartos em Oak Bluffs.","Traduzido para o dono"],["out","Thanks! The 30th is open. Book here: yourbusiness.com/book",""]],
+es:[["sys","Llamada perdida · (508) 555-0142 · 9:41"],["out","Hi, this is IlhaPro Cleaning. Sorry we missed you, we're on a job. What can we help with? Book here: yourbusiness.com/book","Respuesta automática, en inglés"],["in","Hi! Move-out clean on the 30th, 3 bedrooms in Oak Bluffs?"],["tr","Para ti: el cliente quiere limpieza de mudanza el día 30, 3 habitaciones en Oak Bluffs.","Traducido para el dueño"],["out","Thanks! The 30th is open. Book here: yourbusiness.com/book",""]]};
+const fitPg=()=>document.querySelectorAll('.shot .scr').forEach(sc=>{const p=sc.querySelector('.pg');if(!p)return;const k=sc.clientWidth/1200;p.style.transform='scale('+k+')';const h=p.querySelector('.in').scrollHeight;p.style.setProperty('--sy',-Math.max(0,h-sc.clientHeight/k)+'px')});
+fitPg();addEventListener('resize',fitPg);if(document.fonts)document.fonts.ready.then(fitPg);addEventListener('load',fitPg);
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ph=document.getElementById('ph');let L='en',timers=[];
+const play=()=>{timers.forEach(clearTimeout);timers=[];ph.querySelectorAll('.msg').forEach(m=>m.remove());
+ chat[L].forEach((c,i)=>{const d=document.createElement('div');d.className='msg m-'+c[0];if(c[2]){const s=document.createElement('small');s.textContent=c[2];d.append(s)}d.append(c[1]);ph.append(d);timers.push(setTimeout(()=>d.classList.add('show'),red?0:500+i*1400))});
+ if(!red)timers.push(setTimeout(play,500+chat[L].length*1400+5000))};
+const set=l=>{if(!I18N[l])l='en';L=l;const t=I18N[l];
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=t[e.dataset.i];if(v!=null)e.textContent=v});
+ document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+ document.documentElement.lang=l==='pt'?'pt-BR':l;document.getElementById('f-lang').value=l;
+ try{localStorage.setItem('iwc-lang',l)}catch(_){}play()};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.l)});
+let start=new URLSearchParams(location.search).get('lang')||'';try{start=start||localStorage.getItem('iwc-lang')||''}catch(_){}
+if(!start){const n=(navigator.language||'en').slice(0,2);start=n==='pt'||n==='es'?n:'en'}
+set(start);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';red?el.classList.add('in'):io.observe(el)});
+}
+</script>
+</body></html>
