@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a painter or electrician on Martha's Vineyard · Island Web Co</title>
+<meta name="description" content="Tell us the job and we'll pass it to a local painter or licensed electrician on Martha's Vineyard. Free to ask, in English, Portuguese and Spanish.">
+<meta property="og:title" content="Find a painter or an electrician on Martha's Vineyard">
+<meta property="og:description" content="Tell us the job and a local pro contacts you with a price. Free to ask.">
+<meta property="og:image" content="https://islandwebmv.com/img/share.jpg">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/cursor.css">
+<link rel="stylesheet" href="/menu.css">
+<link rel="canonical" href="https://islandwebmv.com/find-a-pro/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#00362f;--g3:#0b5a4d;--lime:#e6f5c8;--lime2:#cfeaa6;--co:#ff6f59;--co2:#f25540;--cot:#c33d29;--ink:#0d1a17;--mut:#52625d;--ln:#dfe8e3;--bg:#fbfcfa;--sh:0 1px 2px rgba(0,30,25,.06),0 12px 32px -12px rgba(0,40,32,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.logo span{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.03;font-weight:800;margin:14px 0 18px;letter-spacing:-.025em;text-wrap:pretty}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,54,47,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}.logo span{font-weight:800;font-size:18px;line-height:1.1}.logo small{display:block;font:500 12px Inter;color:var(--lime2)}
+.seg{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.seg button{font:600 13px Inter;color:#fff;background:none;border:0;border-radius:999px;padding:0 12px;min-height:36px;cursor:var(--boat-link,pointer)}
+.seg button.on{background:#fff;color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:var(--boat-link,pointer);text-align:center}
+.btn.p{background:var(--co);color:#2a0a04;box-shadow:0 10px 24px -10px rgba(255,111,89,.8)}
+.btn.p:hover{background:#ff8370}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.g{background:var(--g);color:#fff}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.hero{background:var(--g);color:#fff;padding:clamp(36px,5vw,68px) 0 clamp(48px,6vw,84px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kick{display:inline-block;background:rgba(230,245,200,.14);color:var(--lime);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.lead{font-size:18px;color:#d5e9df;max-width:50ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.art{position:relative;padding-bottom:clamp(44px,6vw,78px)}
+.art>img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.strip{position:absolute;left:6%;right:6%;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff;padding:8px;border-radius:18px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.band{padding:clamp(52px,7vw,96px) 0}
+.price{background:var(--lime)}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:30px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
+.plan.pop{background:var(--g);color:#fff}
+.amt{font:800 60px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:12px 0 4px;color:var(--g)}
+.pop .amt{color:#fff;font-size:76px}
+.amt small{font-size:.45em;vertical-align:.75em;margin-right:3px;letter-spacing:0}
+.unit{color:var(--mut);font-size:15px}.pop .unit{color:var(--lime2)}
+.plan ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border:solid var(--co);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.plan .btn{margin-top:auto}
+.also{margin-top:22px;max-width:80ch;color:#33473f}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Plus Jakarta Sans",sans-serif;color:var(--co);margin-bottom:10px}
+.steps span{color:var(--mut)}
+.who{background:var(--g2);color:#fff}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.split div{border-radius:24px;padding:28px;background:rgba(255,255,255,.07)}
+.split div+div{background:var(--lime);color:var(--ink)}
+.split ul{margin:12px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
+.note{margin:24px 0 0;max-width:74ch;color:#d5e9df}
+.rules{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{padding:18px 0;border-bottom:1px solid var(--ln)}.rules li:first-child{padding-top:0}
+.rules li p{color:var(--mut);margin:0}
+.forms{background:var(--g);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;max-width:900px;margin-top:26px}
+.f{display:grid;gap:6px;align-content:start}
+.w{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+.opt{font-weight:500;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#f6f9f7;border:1.5px solid #c9d6d0;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g3);background:#fff;box-shadow:0 0 0 3px rgba(0,70,60,.15)}
+.fine{font-size:14px;color:var(--mut);margin:0}
+.sr{position:absolute;left:-9999px}
+.faq{display:grid;gap:12px;margin-top:24px;max-width:900px}
+details{background:#fff;border-radius:16px;box-shadow:var(--sh);padding:0 20px}
+summary{cursor:var(--boat-link,pointer);font:700 17px "Plus Jakarta Sans",sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--g3)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);padding-bottom:16px;margin:0}
+footer{background:var(--g2);color:#d5e9df;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+@media(max-width:940px){.hero .wrap,.rules{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){form,.split{grid-template-columns:minmax(0,1fr)}.logo small{display:none}.nav .wrap{gap:10px}.seg button{padding:0 9px}.ctas .btn,.plan .btn{width:100%}.steps{grid-template-columns:minmax(0,1fr);gap:20px}.steps li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px}.steps li::before{grid-row:span 2;font-size:32px}}
+.chk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.box{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.res{grid-column:1/-1;border-radius:14px;padding:16px 18px;background:#f0f4f2;color:var(--mut)}
+.res p{margin:0}.res p+p{margin-top:8px}
+.res.y{background:var(--lime);color:#17382b}.res.n{background:#ffe3dc;color:#5a1a0e}
+@media(max-width:940px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.box{grid-template-columns:minmax(0,1fr)}}
+.looks{columns:2;column-gap:56px;list-style:none;padding:0;margin:26px 0 0;max-width:1000px}
+.looks li{break-inside:avoid;padding:13px 0 13px 30px;border-bottom:1px solid var(--ln);position:relative;font-weight:500}
+.looks li::before{content:"";position:absolute;left:3px;top:20px;width:13px;height:7px;border:solid var(--cot);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.cost{display:flex;flex-wrap:wrap;gap:20px 56px;align-items:center}
+.cost .amt{margin:0;font-size:clamp(72px,9vw,112px)}.cost div{max-width:56ch}.cost p{margin:0;color:#33473f}
+.ck{display:flex;gap:12px;align-items:center;font-weight:500}.ck input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--g)}
+@media(max-width:640px){.looks{columns:1}}
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.solo .art{padding:0}
+@media(max-width:940px){.steps.three{grid-template-columns:minmax(0,1fr)}}
+.trades{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.trades div{background:#fff;border-radius:24px;box-shadow:var(--sh);padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.trades h3{font-size:26px}.trades p{color:var(--mut);margin-bottom:20px}.trades .btn{margin-top:auto}
+.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,72px);margin-top:30px}
+.tips p{color:#d5e9df;margin:0;max-width:54ch}.tips a{color:var(--lime);font-weight:600;display:inline-block;padding:8px 0}
+.pros{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}.pros div{max-width:62ch}.pros p{color:var(--mut);margin:0}
+@media(max-width:700px){.trades,.tips{grid-template-columns:minmax(0,1fr)}.trades .btn,.pros .btn{width:100%}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 50 58"><g transform="translate(-7 -3.6)"><path d="M24.5 6V42.5L33.8 34H48.5Z" fill="#fff" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/><path d="M8.5 49.5H55.5C53 56.5 47.5 60 40.5 60H23.5C16.5 60 11 56.5 8.5 49.5Z" fill="#ff6f59" stroke="#ff6f59" stroke-width="3" stroke-linejoin="round"/></g></symbol></svg>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Island Web&nbsp;Co<small data-i="by">Local pros</small></span></a>
+<div class="seg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</div></header>
+<script src="/menu.js"></script>
+
+<main>
+<section class="hero solo"><div class="wrap">
+<div>
+<h1 data-i="h1">Find a painter or an electrician.</h1>
+<p class="lead" data-i="lead">Tell us the job in English, Portuguese or Spanish. We'll pass it to a local pro we know, and they'll contact you with a price.</p>
+<div class="ctas"><a class="btn p" href="#ask" data-i="cta1">Tell us the job</a><a class="btn o" href="https://wa.me/15082122496" data-i="cta2">Text or WhatsApp us</a></div>
+</div>
+<div class="art"><img src="/img/pros.svg" alt=""></div>
+</div></section>
+
+<section class="band price" id="price"><div class="wrap cost">
+<div class="amt" data-i="p.a">Free</div>
+<div><h2 data-i="p.h">For you and for the pro</h2><p data-i="p.p">The pro sets the price. You hire them and pay them directly. We make the introduction, and we don't do the work or take a cut.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 data-i="t.h">What you can ask for</h2>
+<div class="trades">
+<div><h3 data-i="t1">Painting</h3><p data-i="t1d">One room, the whole house or the outside. Tell us which rooms or walls.</p><a class="btn g" href="#ask" data-want="Painting" data-i="t1b">Ask for a painter</a></div>
+<div><h3 data-i="t2">Electrical</h3><p data-i="t2d">Outlets, lights, fans and panels, by a licensed electrician. Sparks or a burning smell? Call 911 first.</p><a class="btn g" href="#ask" data-want="Electrical" data-i="t2b">Ask for an electrician</a></div>
+</div>
+<p class="also" data-i="t.p">Need another trade? Ask anyway. If we don't know the right person, we'll say so.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 data-i="h.h">How it goes</h2>
+<ol class="steps three">
+<li><h3 data-i="h1t">Tell us the job</h3><span data-i="h1d">What needs doing, which town and when. You can text us photos after.</span></li>
+<li><h3 data-i="h2t">We pass it on</h3><span data-i="h2d">It goes, with your phone number, to a pro who does that work.</span></li>
+<li><h3 data-i="h3t">You decide</h3><span data-i="h3d">They look at the job and give you a price. You say yes or no to them.</span></li>
+</ol>
+</div></section>
+
+<section class="band who"><div class="wrap">
+<h2 data-i="b.h">Before you say yes to a pro</h2>
+<div class="tips">
+<div><h3 data-i="b1">Check the license</h3><p data-i="b1d">Electricians need a state license. Painting the outside of a home its owner lives in needs a contractor registration.</p><a href="https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license" data-i="b1a">Look up an electrician</a><br><a href="https://contractorhub.mass.gov/s/hic-contractor-search" data-i="b1b">Look up a contractor</a></div>
+<div><h3 data-i="b2">Get it in writing</h3><p data-i="b2d">Massachusetts requires a written contract for home improvement work over $1,000.</p></div>
+<div><h3 data-i="b3">Keep the deposit small</h3><p data-i="b3d">Before home improvement work starts, a contractor can ask for up to one third of the price, or the cost of special-order materials if that's more.</p></div>
+<div><h3 data-i="b4">Ask about lead paint</h3><p data-i="b4d">In a house built before 1978, sanding or scraping old paint can need a lead-safe license.</p><a href="https://www.mass.gov/service-details/lead-safe-renovation-for-homeowners" data-i="b4a">See the state's rules</a></div>
+</div>
+</div></section>
+
+<section class="band forms" id="ask"><div class="wrap">
+<h2 data-i="a.h">Tell us the job</h2>
+<p class="lead" data-i="a.p">We'll text you back within a day.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="5d1467d8-cadc-4805-81e0-f2fe7cdac2ee">
+<input type="hidden" name="subject" value="Local pros: new job">
+<input type="hidden" name="from_name" value="Island Web Co local pros">
+<input type="hidden" name="redirect" value="https://islandwebmv.com/thanks.html">
+<input type="hidden" name="language" class="langf" value="en">
+<input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><label for="f-name" data-i="name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="f-phone" data-i="phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f"><label for="r-want" data-i="what">Who do you need?</label><select id="r-want" name="trade" required><option value="" data-i="pick">Choose one</option><option value="Painting" data-i="w1">A painter</option><option value="Electrical" data-i="w2">An electrician</option><option value="Something else" data-i="w3">Someone else</option></select></div>
+<div class="f"><label for="f-town" data-i="town">Town</label><select id="f-town" name="town" required><option value="" data-i="pick">Choose one</option><option value="Oak Bluffs">Oak Bluffs</option><option value="Edgartown">Edgartown</option><option value="Vineyard Haven (Tisbury)">Vineyard Haven (Tisbury)</option><option value="West Tisbury">West Tisbury</option><option value="Chilmark">Chilmark</option><option value="Aquinnah">Aquinnah</option></select></div>
+<div class="f w"><label for="f-when" data-i="when">When do you need it?</label><select id="f-when" name="when" required><option value="" data-i="pick">Choose one</option><option value="as soon as possible" data-i="d1">As soon as possible</option><option value="within a month" data-i="d2">In the next month</option><option value="planning ahead" data-i="d3">I'm planning ahead</option></select></div>
+<div class="f w"><label for="f-msg" data-i="msg">What needs doing?</label><textarea id="f-msg" name="job" rows="4" required></textarea></div>
+<label class="ck w"><input type="checkbox" name="ok_to_share" value="yes" required><span data-i="ok">You can share my name, number and job details with a pro who does this work.</span></label>
+<div class="w"><button class="btn p" type="submit" data-i="send">Send the job</button></div>
+<p class="fine w" data-i="fine">Leave out door codes and where you keep the key.</p>
+</form>
+</div></section>
+
+<section class="band" id="pros"><div class="wrap pros">
+<div><h2 data-i="j.h">Are you a painter or an electrician?</h2><p data-i="j.p">Text us your trade, the towns you cover and your license or registration number. Getting jobs from us is free.</p></div>
+<a class="btn g" href="https://wa.me/15082122496" data-i="j.b">Text or WhatsApp us</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 <a href="/">Island Web Co</a></span>
+<span data-i="ft">Martha's Vineyard, Massachusetts</span>
+</div></footer>
+<script>
+{
+const I18N={
+en:{},
+pt:{"by":"Profissionais da ilha","h1":"Encontre um pintor ou eletricista.","lead":"Conte o serviço em português, inglês ou espanhol. Passamos para um profissional da ilha que conhecemos, e ele entra em contato com o preço.","cta1":"Contar o serviço","cta2":"Fale com a gente no WhatsApp","p.a":"Grátis","p.h":"Para você e para o profissional","p.p":"O profissional define o preço. Você contrata e paga direto a ele. Nós fazemos a apresentação, não fazemos o serviço e não ficamos com nenhuma parte.","t.h":"O que você pode pedir","t1":"Pintura","t1d":"Um quarto, a casa toda ou a parte de fora. Conte quais cômodos ou paredes.","t1b":"Pedir um pintor","t2":"Elétrica","t2d":"Tomadas, luzes, ventiladores e quadros de luz, com eletricista licenciado. Faísca ou cheiro de queimado? Ligue primeiro para o 911.","t2b":"Pedir um eletricista","t.p":"Precisa de outro tipo de serviço? Pergunte mesmo assim. Se não conhecermos a pessoa certa, avisamos.","h.h":"Como funciona","h1t":"Conte o serviço","h1d":"O que precisa ser feito, em qual cidade e quando. Depois você pode mandar fotos.","h2t":"Nós passamos adiante","h2d":"Vai, com o seu telefone, para um profissional que faz esse serviço.","h3t":"Você decide","h3d":"Ele avalia o serviço e dá o preço. Você diz sim ou não direto a ele.","b.h":"Antes de fechar com um profissional","b1":"Confira a licença","b1d":"Eletricistas precisam de licença do estado. Para pintar por fora uma casa onde o dono mora, é preciso ter registro de empreiteiro.","b1a":"Consultar um eletricista","b1b":"Consultar um empreiteiro","b2":"Peça por escrito","b2d":"Massachusetts exige contrato por escrito para reformas acima de $1.000.","b3":"Dê uma entrada pequena","b3d":"Antes de começar uma reforma, o empreiteiro pode pedir até um terço do preço, ou o custo dos materiais sob encomenda, se for maior.","b4":"Pergunte sobre tinta com chumbo","b4d":"Em casas construídas antes de 1978, lixar ou raspar tinta velha pode exigir uma licença especial para trabalho com chumbo.","b4a":"Ver as regras do estado","a.h":"Conte o serviço","a.p":"Respondemos por mensagem em até um dia.","name":"Seu nome","phone":"Telefone ou WhatsApp","what":"De quem você precisa?","pick":"Escolha uma opção","w1":"Pintor","w2":"Eletricista","w3":"Outra pessoa","town":"Cidade","when":"Para quando?","d1":"O mais rápido possível","d2":"No próximo mês","d3":"Estou planejando com calma","msg":"O que precisa ser feito?","ok":"Vocês podem passar meu nome, telefone e os detalhes do serviço para um profissional que faz esse trabalho.","send":"Enviar o serviço","fine":"Não escreva códigos de porta nem onde fica a chave.","j.h":"Você é pintor ou eletricista?","j.p":"Mande por mensagem o que você faz, as cidades que atende e o número da sua licença ou registro. Receber serviços por aqui é de graça.","j.b":"Fale com a gente no WhatsApp","ft":"Martha's Vineyard, Massachusetts"},
+es:{"by":"Profesionales de la isla","h1":"Encuentra un pintor o un electricista.","lead":"Cuéntanos el trabajo en español, inglés o portugués. Se lo pasamos a un profesional de la isla que conocemos, y te contacta con un precio.","cta1":"Contar el trabajo","cta2":"Escríbenos por WhatsApp","p.a":"Gratis","p.h":"Para ti y para el profesional","p.p":"El profesional pone el precio. Tú lo contratas y le pagas directamente. Nosotros los presentamos, no hacemos el trabajo ni nos quedamos con una parte.","t.h":"Qué puedes pedir","t1":"Pintura","t1d":"Un cuarto, toda la casa o la parte de afuera. Dinos qué cuartos o paredes.","t1b":"Pedir un pintor","t2":"Electricidad","t2d":"Enchufes, luces, ventiladores y paneles, con un electricista con licencia. ¿Chispas u olor a quemado? Llama primero al 911.","t2b":"Pedir un electricista","t.p":"¿Necesitas otro oficio? Pregunta igual. Si no conocemos a la persona indicada, te lo decimos.","h.h":"Cómo funciona","h1t":"Cuéntanos el trabajo","h1d":"Qué hay que hacer, en qué pueblo y cuándo. Después puedes mandarnos fotos.","h2t":"Lo pasamos","h2d":"Va, con tu teléfono, a un profesional que hace ese trabajo.","h3t":"Tú decides","h3d":"Ve el trabajo y te da un precio. Tú le dices sí o no directamente.","b.h":"Antes de decirle que sí a un profesional","b1":"Revisa la licencia","b1d":"Los electricistas necesitan licencia del estado. Para pintar por fuera una casa donde vive el dueño hace falta un registro de contratista.","b1a":"Buscar a un electricista","b1b":"Buscar a un contratista","b2":"Pídelo por escrito","b2d":"Massachusetts exige un contrato por escrito para mejoras de la casa de más de $1,000.","b3":"Da un depósito pequeño","b3d":"Antes de empezar una mejora de la casa, el contratista puede pedir hasta un tercio del precio, o el costo de los materiales por encargo si es mayor.","b4":"Pregunta por la pintura con plomo","b4d":"En casas construidas antes de 1978, lijar o raspar pintura vieja puede exigir una licencia especial para trabajar con plomo.","b4a":"Ver las reglas del estado","a.h":"Cuéntanos el trabajo","a.p":"Te respondemos por mensaje en un día.","name":"Tu nombre","phone":"Teléfono o WhatsApp","what":"¿A quién necesitas?","pick":"Elige una opción","w1":"Un pintor","w2":"Un electricista","w3":"Otra persona","town":"Pueblo","when":"¿Para cuándo?","d1":"Lo antes posible","d2":"En el próximo mes","d3":"Estoy planeando con tiempo","msg":"¿Qué hay que hacer?","ok":"Pueden compartir mi nombre, teléfono y los detalles con un profesional que hace este trabajo.","send":"Enviar el trabajo","fine":"No escribas códigos de puertas ni dónde guardas la llave.","j.h":"¿Eres pintor o electricista?","j.p":"Mándanos un mensaje con tu oficio, los pueblos que cubres y tu número de licencia o registro. Recibir trabajos por aquí es gratis.","j.b":"Escríbenos por WhatsApp","ft":"Martha's Vineyard, Massachusetts"}};
+const els=[...document.querySelectorAll('[data-i]')],phs=[...document.querySelectorAll('[data-ph]')];
+els.forEach(e=>I18N.en[e.dataset.i]=e.textContent);
+phs.forEach(e=>I18N.en[e.dataset.ph]=e.placeholder);
+const setLang=l=>{if(!I18N[l])l='en';document.documentElement.lang=l;
+els.forEach(e=>e.textContent=I18N[l][e.dataset.i]??I18N.en[e.dataset.i]);
+phs.forEach(e=>e.placeholder=I18N[l][e.dataset.ph]??I18N.en[e.dataset.ph]);
+document.querySelectorAll('.seg button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('.langf').forEach(i=>i.value=l);
+try{localStorage.setItem('iwc-lang',l)}catch(e){}};
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+document.querySelectorAll('[data-want]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('r-want').value=a.dataset.want}));
+let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('iwc-lang')}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=['pt','es'].includes(n)?n:'en'}
+setLang(l);
+}
+</script>
+</body></html>
